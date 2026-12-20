@@ -1,0 +1,434 @@
+[
+ {
+  "id": "T001",
+  "who": "林小满",
+  "roleKey": "party-c7-basketball-a",
+  "kind": "say",
+  "text": "审判长，我方陈述完毕，请法庭记录。",
+  "chars": 17
+ },
+ {
+  "id": "T002",
+  "who": "林小满",
+  "roleKey": "party-c7-basketball-a",
+  "kind": "evidence",
+  "text": "以上是我方出示的证据，请法庭审查。",
+  "chars": 17
+ },
+ {
+  "id": "T003",
+  "who": "林小满",
+  "roleKey": "party-c7-basketball-a",
+  "kind": "debate",
+  "text": "审判长，以上是我方意见，请合议庭充分考虑。",
+  "chars": 21
+ },
+ {
+  "id": "T004",
+  "who": "周子航",
+  "roleKey": "party-c7-basketball-b",
+  "kind": "say",
+  "text": "审判长，我方陈述完毕，请法庭记录。",
+  "chars": 17
+ },
+ {
+  "id": "T005",
+  "who": "周子航",
+  "roleKey": "party-c7-basketball-b",
+  "kind": "evidence",
+  "text": "以上是我方出示的证据，请法庭审查。",
+  "chars": 17
+ },
+ {
+  "id": "T006",
+  "who": "周子航",
+  "roleKey": "party-c7-basketball-b",
+  "kind": "debate",
+  "text": "审判长，以上是我方意见，请合议庭充分考虑。",
+  "chars": 21
+ },
+ {
+  "id": "T007",
+  "who": "小杰",
+  "roleKey": "party-c7-extort-a",
+  "kind": "say",
+  "text": "审判长，我方陈述完毕，请法庭记录。",
+  "chars": 17
+ },
+ {
+  "id": "T008",
+  "who": "小杰",
+  "roleKey": "party-c7-extort-a",
+  "kind": "evidence",
+  "text": "以上是我方出示的证据，请法庭审查。",
+  "chars": 17
+ },
+ {
+  "id": "T009",
+  "who": "小杰",
+  "roleKey": "party-c7-extort-a",
+  "kind": "debate",
+  "text": "审判长，以上是我方意见，请合议庭充分考虑。",
+  "chars": 21
+ },
+ {
+  "id": "T010",
+  "who": "赵某",
+  "roleKey": "party-c7-extort-b",
+  "kind": "say",
+  "text": "审判长，我方陈述完毕，请法庭记录。",
+  "chars": 17
+ },
+ {
+  "id": "T011",
+  "who": "赵某",
+  "roleKey": "party-c7-extort-b",
+  "kind": "evidence",
+  "text": "以上是我方出示的证据，请法庭审查。",
+  "chars": 17
+ },
+ {
+  "id": "T012",
+  "who": "赵某",
+  "roleKey": "party-c7-extort-b",
+  "kind": "debate",
+  "text": "审判长，以上是我方意见，请合议庭充分考虑。",
+  "chars": 21
+ },
+ {
+  "id": "T013",
+  "who": "苏禾",
+  "roleKey": "party-c8-reputation-a",
+  "kind": "say",
+  "text": "审判长，我方陈述完毕，请法庭记录。",
+  "chars": 17
+ },
+ {
+  "id": "T014",
+  "who": "苏禾",
+  "roleKey": "party-c8-reputation-a",
+  "kind": "evidence",
+  "text": "以上是我方出示的证据，请法庭审查。",
+  "chars": 17
+ },
+ {
+  "id": "T015",
+  "who": "苏禾",
+  "roleKey": "party-c8-reputation-a",
+  "kind": "debate",
+  "text": "审判长，以上是我方意见，请合议庭充分考虑。",
+  "chars": 21
+ },
+ {
+  "id": "T016",
+  "who": "陆一鸣",
+  "roleKey": "party-c8-reputation-b",
+  "kind": "say",
+  "text": "审判长，我方陈述完毕，请法庭记录。",
+  "chars": 17
+ },
+ {
+  "id": "T017",
+  "who": "陆一鸣",
+  "roleKey": "party-c8-reputation-b",
+  "kind": "evidence",
+  "text": "以上是我方出示的证据，请法庭审查。",
+  "chars": 17
+ },
+ {
+  "id": "T018",
+  "who": "陆一鸣",
+  "roleKey": "party-c8-reputation-b",
+  "kind": "debate",
+  "text": "审判长，以上是我方意见，请合议庭充分考虑。",
+  "chars": 21
+ },
+ {
+  "id": "T019",
+  "who": "小凯",
+  "roleKey": "party-c8-fraud-a",
+  "kind": "say",
+  "text": "审判长，我方陈述完毕，请法庭记录。",
+  "chars": 17
+ },
+ {
+  "id": "T020",
+  "who": "小凯",
+  "roleKey": "party-c8-fraud-a",
+  "kind": "evidence",
+  "text": "以上是我方出示的证据，请法庭审查。",
+  "chars": 17
+ },
+ {
+  "id": "T021",
+  "who": "小凯",
+  "roleKey": "party-c8-fraud-a",
+  "kind": "debate",
+  "text": "审判长，以上是我方意见，请合议庭充分考虑。",
+  "chars": 21
+ },
+ {
+  "id": "T022",
+  "who": "周某",
+  "roleKey": "party-c8-fraud-b",
+  "kind": "say",
+  "text": "审判长，我方陈述完毕，请法庭记录。",
+  "chars": 17
+ },
+ {
+  "id": "T023",
+  "who": "周某",
+  "roleKey": "party-c8-fraud-b",
+  "kind": "evidence",
+  "text": "以上是我方出示的证据，请法庭审查。",
+  "chars": 17
+ },
+ {
+  "id": "T024",
+  "who": "周某",
+  "roleKey": "party-c8-fraud-b",
+  "kind": "debate",
+  "text": "审判长，以上是我方意见，请合议庭充分考虑。",
+  "chars": 21
+ },
+ {
+  "id": "T025",
+  "who": "王某（小宇之母）",
+  "roleKey": "party-c9-topup-a",
+  "kind": "say",
+  "text": "审判长，我方陈述完毕，请法庭记录。",
+  "chars": 17
+ },
+ {
+  "id": "T026",
+  "who": "王某（小宇之母）",
+  "roleKey": "party-c9-topup-a",
+  "kind": "evidence",
+  "text": "以上是我方出示的证据，请法庭审查。",
+  "chars": 17
+ },
+ {
+  "id": "T027",
+  "who": "王某（小宇之母）",
+  "roleKey": "party-c9-topup-a",
+  "kind": "debate",
+  "text": "审判长，以上是我方意见，请合议庭充分考虑。",
+  "chars": 21
+ },
+ {
+  "id": "T028",
+  "who": "游戏平台代理人",
+  "roleKey": "party-c9-topup-b",
+  "kind": "say",
+  "text": "审判长，我方陈述完毕，请法庭记录。",
+  "chars": 17
+ },
+ {
+  "id": "T029",
+  "who": "游戏平台代理人",
+  "roleKey": "party-c9-topup-b",
+  "kind": "evidence",
+  "text": "以上是我方出示的证据，请法庭审查。",
+  "chars": 17
+ },
+ {
+  "id": "T030",
+  "who": "游戏平台代理人",
+  "roleKey": "party-c9-topup-b",
+  "kind": "debate",
+  "text": "审判长，以上是我方意见，请合议庭充分考虑。",
+  "chars": 21
+ },
+ {
+  "id": "T031",
+  "who": "王某",
+  "roleKey": "party-c9-selfdefense-a",
+  "kind": "say",
+  "text": "审判长，我方陈述完毕，请法庭记录。",
+  "chars": 17
+ },
+ {
+  "id": "T032",
+  "who": "王某",
+  "roleKey": "party-c9-selfdefense-a",
+  "kind": "evidence",
+  "text": "以上是我方出示的证据，请法庭审查。",
+  "chars": 17
+ },
+ {
+  "id": "T033",
+  "who": "王某",
+  "roleKey": "party-c9-selfdefense-a",
+  "kind": "debate",
+  "text": "审判长，以上是我方意见，请合议庭充分考虑。",
+  "chars": 21
+ },
+ {
+  "id": "T034",
+  "who": "陈某",
+  "roleKey": "party-c9-selfdefense-b",
+  "kind": "say",
+  "text": "审判长，我方陈述完毕，请法庭记录。",
+  "chars": 17
+ },
+ {
+  "id": "T035",
+  "who": "陈某",
+  "roleKey": "party-c9-selfdefense-b",
+  "kind": "evidence",
+  "text": "以上是我方出示的证据，请法庭审查。",
+  "chars": 17
+ },
+ {
+  "id": "T036",
+  "who": "陈某",
+  "roleKey": "party-c9-selfdefense-b",
+  "kind": "debate",
+  "text": "审判长，以上是我方意见，请合议庭充分考虑。",
+  "chars": 21
+ },
+ {
+  "id": "T037",
+  "who": "王女士",
+  "roleKey": "party-c7-ebike-a",
+  "kind": "say",
+  "text": "审判长，我方陈述完毕，请法庭记录。",
+  "chars": 17
+ },
+ {
+  "id": "T038",
+  "who": "王女士",
+  "roleKey": "party-c7-ebike-a",
+  "kind": "evidence",
+  "text": "以上是我方出示的证据，请法庭审查。",
+  "chars": 17
+ },
+ {
+  "id": "T039",
+  "who": "王女士",
+  "roleKey": "party-c7-ebike-a",
+  "kind": "debate",
+  "text": "审判长，以上是我方意见，请合议庭充分考虑。",
+  "chars": 21
+ },
+ {
+  "id": "T040",
+  "who": "小宇",
+  "roleKey": "party-c7-ebike-b",
+  "kind": "say",
+  "text": "审判长，我方陈述完毕，请法庭记录。",
+  "chars": 17
+ },
+ {
+  "id": "T041",
+  "who": "小宇",
+  "roleKey": "party-c7-ebike-b",
+  "kind": "evidence",
+  "text": "以上是我方出示的证据，请法庭审查。",
+  "chars": 17
+ },
+ {
+  "id": "T042",
+  "who": "小宇",
+  "roleKey": "party-c7-ebike-b",
+  "kind": "debate",
+  "text": "审判长，以上是我方意见，请合议庭充分考虑。",
+  "chars": 21
+ },
+ {
+  "id": "T043",
+  "who": "小杨",
+  "roleKey": "party-c8-nickname-a",
+  "kind": "say",
+  "text": "审判长，我方陈述完毕，请法庭记录。",
+  "chars": 17
+ },
+ {
+  "id": "T044",
+  "who": "小杨",
+  "roleKey": "party-c8-nickname-a",
+  "kind": "evidence",
+  "text": "以上是我方出示的证据，请法庭审查。",
+  "chars": 17
+ },
+ {
+  "id": "T045",
+  "who": "小杨",
+  "roleKey": "party-c8-nickname-a",
+  "kind": "debate",
+  "text": "审判长，以上是我方意见，请合议庭充分考虑。",
+  "chars": 21
+ },
+ {
+  "id": "T046",
+  "who": "帅某",
+  "roleKey": "party-c8-nickname-b",
+  "kind": "say",
+  "text": "审判长，我方陈述完毕，请法庭记录。",
+  "chars": 17
+ },
+ {
+  "id": "T047",
+  "who": "帅某",
+  "roleKey": "party-c8-nickname-b",
+  "kind": "evidence",
+  "text": "以上是我方出示的证据，请法庭审查。",
+  "chars": 17
+ },
+ {
+  "id": "T048",
+  "who": "帅某",
+  "roleKey": "party-c8-nickname-b",
+  "kind": "debate",
+  "text": "审判长，以上是我方意见，请合议庭充分考虑。",
+  "chars": 21
+ },
+ {
+  "id": "T049",
+  "who": "陈女士",
+  "roleKey": "party-c7-card-a",
+  "kind": "say",
+  "text": "审判长，我方陈述完毕，请法庭记录。",
+  "chars": 17
+ },
+ {
+  "id": "T050",
+  "who": "陈女士",
+  "roleKey": "party-c7-card-a",
+  "kind": "evidence",
+  "text": "以上是我方出示的证据，请法庭审查。",
+  "chars": 17
+ },
+ {
+  "id": "T051",
+  "who": "陈女士",
+  "roleKey": "party-c7-card-a",
+  "kind": "debate",
+  "text": "审判长，以上是我方意见，请合议庭充分考虑。",
+  "chars": 21
+ },
+ {
+  "id": "T052",
+  "who": "朱某某",
+  "roleKey": "party-c7-card-b",
+  "kind": "say",
+  "text": "审判长，我方陈述完毕，请法庭记录。",
+  "chars": 17
+ },
+ {
+  "id": "T053",
+  "who": "朱某某",
+  "roleKey": "party-c7-card-b",
+  "kind": "evidence",
+  "text": "以上是我方出示的证据，请法庭审查。",
+  "chars": 17
+ },
+ {
+  "id": "T054",
+  "who": "朱某某",
+  "roleKey": "party-c7-card-b",
+  "kind": "debate",
+  "text": "审判长，以上是我方意见，请合议庭充分考虑。",
+  "chars": 21
+ }
+]

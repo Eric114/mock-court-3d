@@ -1,0 +1,349 @@
+/* ============================================================
+   base.css — 变量、重置、通用控件
+   ------------------------------------------------------------
+   两套色彩语境，对应课件的两个场景：
+
+   ① 纸（--bg / --surface / --ink）
+      选案例、选角色、庭前准备、学习报告 —— 案卷与文书，
+      用暖白宣纸底 + 墨字 + 朱印红，安静、耐看、投影不刺眼。
+
+   ② 堂（--hall / --hall-ink）
+      进入法庭后的顶栏、工作区、控制台 —— 法堂，
+      用近乎墨黑的暖深色打底，只用一线法徽金勾勒边界，
+      让三维场景成为唯一的光源，人自然安静下来。
+   ============================================================ */
+
+:root {
+  /* ============================================================
+     配色与字体完全对齐参考稿「法槌之下」：
+     深色法庭 + 暖木 + 黄铜 + 卷宗纸
+     ============================================================ */
+  --bg: #100c08;
+  --bg-2: #1b1410;
+  --panel: rgba(23, 18, 13, 0.88);
+  --panel-2: rgba(33, 26, 19, 0.92);
+  --paper: #f1e4cc;
+  --paper-2: #e6d5b7;
+
+  /* 纸面文字（在深色玻璃面板上） */
+  --ink: #efe4d1;
+  --ink-2: #c3b39a;
+  --ink-3: #9c8c76;
+  --ink-4: #6f6355;
+
+  /* 面与线 */
+  --surface: rgba(23, 18, 13, 0.88);
+  --surface-2: rgba(33, 26, 19, 0.92);
+  --line: rgba(201, 164, 92, 0.20);
+  --line-strong: rgba(201, 164, 92, 0.34);
+
+  /* 主色：法袍朱 + 法徽黄铜 */
+  --brand: #8e2f2f;
+  --brand-2: #b84a45;
+  --brand-soft: rgba(142, 47, 47, 0.20);
+  --brand-line: rgba(184, 74, 69, 0.45);
+  --gold: #c9a45c;
+  --gold-2: #e6c47e;
+  --gold-line: rgba(201, 164, 92, 0.40);
+  --gold-soft: rgba(201, 164, 92, 0.16);
+
+  /* 法堂语境（庭审界面沿用同一套深色） */
+  --hall: #100c08;
+  --hall-2: #1b1410;
+  --hall-3: #29211a;
+  --hall-line: rgba(201, 164, 92, 0.20);
+  --hall-line-2: rgba(201, 164, 92, 0.38);
+  --hall-ink: #efe4d1;
+  --hall-ink-2: #b7a58d;
+  --hall-ink-3: #8e7d69;
+
+  /* 语义色（深底上的亮度已调高） */
+  --ok: #7fae93;
+  --ok-soft: rgba(79, 122, 99, 0.22);
+  --warn: #cf9a55;
+  --warn-soft: rgba(169, 122, 55, 0.20);
+  --danger: #c96a5f;
+  --danger-soft: rgba(142, 47, 47, 0.24);
+  --info: #7fa3bd;
+  --info-soft: rgba(70, 111, 143, 0.22);
+
+  /* 分类色（相邻类别不共用色相，报告与图表使用） */
+  --m-mint: #6fbd9f;
+  --m-mint-bg: rgba(79, 122, 99, 0.22);
+  --m-peach: #d99a68;
+  --m-peach-bg: rgba(169, 122, 75, 0.20);
+  --m-lilac: #a294cc;
+  --m-lilac-bg: rgba(122, 108, 160, 0.22);
+  --m-butter: #d4b164;
+  --m-butter-bg: rgba(160, 130, 60, 0.20);
+  --m-sky: #7ba7d4;
+  --m-sky-bg: rgba(70, 111, 143, 0.22);
+
+  --radius: 18px;
+  --radius-sm: 8px;
+  --radius-lg: 22px;
+  --shadow: 0 24px 70px rgba(0, 0, 0, 0.5);
+  --shadow-1: 0 10px 30px rgba(0, 0, 0, 0.35);
+  --shadow-2: 0 24px 70px rgba(0, 0, 0, 0.5);
+
+  --font: "PingFang SC", "Microsoft YaHei UI", "Microsoft YaHei", "Source Han Sans SC", system-ui, -apple-system, sans-serif;
+  --font-serif: "Songti SC", "STSong", "Noto Serif SC", "SimSun", serif;
+  --font-mono: "SF Mono", "Cascadia Mono", Consolas, monospace;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  height: 100%;
+  font-family: var(--font);
+  color: var(--ink);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+body { overflow: hidden; }
+
+h1, h2, h3, h4, p, ul, ol, figure { margin: 0; }
+ul, ol { padding-left: 1.25em; }
+button { font-family: inherit; cursor: pointer; }
+input { font-family: inherit; }
+kbd {
+  font-family: var(--font-mono);
+  font-size: .82em;
+  padding: 1px 5px;
+  border: 1px solid var(--line-strong);
+  border-bottom-width: 2px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, .05);
+  color: var(--ink-2);
+}
+
+/* ---------- 按钮 ---------- */
+.primary-btn,
+.ghost-btn,
+.mini-btn,
+.icon-btn {
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  transition: background .2s, border-color .2s, color .2s, box-shadow .2s, transform .09s;
+  white-space: nowrap;
+}
+
+/* 主按钮像一枚盖章的朱红文书：深朱底 + 内金线 */
+.primary-btn {
+  background: linear-gradient(180deg, #9c3530 0%, #7c2420 100%);
+  color: #f6e7c8;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: .14em;
+  padding: 10px 22px;
+  box-shadow: inset 0 0 0 1px rgba(230, 196, 126, .30), 0 4px 16px rgba(0, 0, 0, .38);
+}
+.primary-btn:hover:not(:disabled) {
+  background: linear-gradient(180deg, #b0423c 0%, #8c2a25 100%);
+  box-shadow: inset 0 0 0 1px rgba(230, 196, 126, .46), 0 6px 20px rgba(0, 0, 0, .45);
+}
+.primary-btn:active:not(:disabled) { transform: translateY(1px); }
+.primary-btn:disabled {
+  background: rgba(255, 255, 255, .06);
+  color: #6f6355;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+.primary-btn.xl { padding: 14px 36px; font-size: 15px; letter-spacing: .18em; border-radius: var(--radius); }
+
+.ghost-btn {
+  background: var(--surface);
+  border-color: var(--line-strong);
+  color: var(--ink-2);
+  font-size: 13px;
+  letter-spacing: .06em;
+  padding: 9px 16px;
+}
+.ghost-btn:hover { border-color: var(--gold); color: var(--brand); background: var(--gold-soft); }
+.ghost-btn.xl { padding: 13px 26px; font-size: 14px; }
+
+.mini-btn {
+  background: transparent;
+  border-color: var(--line);
+  color: var(--ink-3);
+  font-size: 12px;
+  padding: 3px 9px;
+}
+.mini-btn:hover { color: var(--brand); border-color: var(--brand-line); background: var(--brand-soft); }
+.mini-btn.solid { background: var(--brand); border-color: var(--brand); color: #f8efdd; }
+.mini-btn.solid:hover { background: var(--brand-2); border-color: var(--brand-2); color: #fff; }
+
+.icon-btn {
+  background: transparent;
+  border-color: var(--line);
+  color: var(--ink-2);
+  font-size: 12.5px;
+  padding: 6px 12px;
+}
+.icon-btn:hover { background: var(--gold-soft); border-color: var(--gold-line); color: var(--gold); }
+.icon-btn.off { color: var(--ink-4); }
+
+/* ---------- 标签 ---------- */
+.tag {
+  display: inline-block;
+  font-size: 12px;
+  letter-spacing: .12em;
+  color: var(--gold);
+  background: var(--gold-soft);
+  border: 1px solid var(--gold-line);
+  border-radius: 3px;
+  padding: 4px 12px;
+}
+
+/* ---------- 滚动条 ---------- */
+.scroll { overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent; }
+.scroll::-webkit-scrollbar { width: 7px; height: 7px; }
+.scroll::-webkit-scrollbar-thumb { background: rgba(201,164,92,.28); border-radius: 4px; }
+.scroll::-webkit-scrollbar-track { background: transparent; }
+
+/* ---------- 提示浮层 ---------- */
+.toast-layer {
+  position: absolute;
+  top: 84px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+  pointer-events: none;
+  z-index: 30;
+}
+.toast {
+  background: rgba(23, 18, 13, .94);
+  color: var(--ink);
+  font-size: 13px;
+  letter-spacing: .02em;
+  padding: 9px 20px;
+  border-radius: 3px;
+  border: 1px solid rgba(205, 170, 106, .34);
+  animation: toast-in .28s ease-out;
+  backdrop-filter: blur(8px);
+}
+.toast.ok { border-color: rgba(120, 190, 150, .42); }
+.toast.warn { border-color: rgba(220, 160, 90, .46); }
+@keyframes toast-in {
+  from { opacity: 0; transform: translateY(-8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------- 弹层 ---------- */
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(16, 12, 8, .55);
+  padding: 24px;
+  backdrop-filter: blur(3px);
+}
+.modal[hidden] { display: none; }
+.modal-box {
+  background: linear-gradient(160deg, rgba(31, 24, 17, 0.97), rgba(17, 13, 9, 0.97));
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--gold);
+  border-radius: var(--radius-lg);
+  width: min(620px, 100%);
+  max-height: 86vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-2);
+  animation: modal-in .22s ease-out;
+}
+.modal-box.wide { width: min(900px, 100%); }
+@keyframes modal-in {
+  from { opacity: 0; transform: scale(.98) translateY(6px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+.modal-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 22px;
+  border-bottom: 1px solid var(--line);
+}
+.modal-head h3 {
+  font-family: var(--font-serif);
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: .12em;
+}
+.modal-body {
+  padding: 20px 22px 26px;
+  overflow-y: auto;
+  font-size: 14px;
+  line-height: 1.9;
+  color: var(--ink-2);
+}
+.modal-body h4 {
+  font-family: var(--font-serif);
+  font-size: 14px;
+  letter-spacing: .08em;
+  color: var(--ink);
+  margin: 20px 0 8px;
+  padding-left: 10px;
+  border-left: 2px solid var(--gold);
+}
+.modal-body h4:first-child { margin-top: 0; }
+.modal-body ul, .modal-body ol { margin: 0; }
+.modal-body li { margin-bottom: 6px; }
+.modal-body b { color: var(--ink); }
+
+/* 说明类弹层（回避小提示 / 查看案情）共用的排版 */
+.modal-body .gc-intro { margin: 0 0 10px; color: var(--ink); line-height: 1.95; }
+.modal-body .gc-list { margin: 0 0 12px; padding-left: 1.2em; color: var(--ink-2); line-height: 1.9; }
+.modal-body .gc-tip {
+  margin: 0;
+  padding: 10px 13px;
+  background: var(--gold-soft);
+  border-left: 2px solid var(--gold);
+  border-radius: 0 4px 4px 0;
+  color: var(--ink);
+  line-height: 1.85;
+}
+.modal-body .cf-brief { margin: 0 0 14px; color: var(--ink); line-height: 1.95; }
+.modal-body .cf-list { margin: 0 0 14px; padding-left: 1.25em; color: var(--ink-2); line-height: 1.9; }
+.modal-body .cf-role { margin: 0; color: var(--ink-2); line-height: 1.9; }
+
+/* ---------- 通用文本 ---------- */
+.hint-text { font-size: 12.5px; color: var(--ink-3); }
+.placeholder { font-size: 13px; color: var(--ink-4); line-height: 1.8; }
+
+/* ---------- 防伪水印 ----------
+   三处「知新」刻意做到"存在但看不见"：不透明度压到一成以下、字号小、不加底色，
+   正常投影和学生在小屏上使用时都察觉不到，只有截图拉亮、放大或查源码时能认出来。
+   pointer-events:none 保证任何情况下都不挡点击。 */
+.wm-sign {
+  position: fixed;
+  right: 16px;
+  bottom: 10px;
+  z-index: 90;
+  font-family: var(--font-serif);
+  font-size: 13px;
+  letter-spacing: .34em;
+  color: #f4eee2;
+  opacity: .065;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* 报告页署名：学生把报告截图发出去时，这一行就是出处。
+   选择器带上 p 才压得住 layout.css 里的 .screen-head p */
+.screen-head p.report-sign {
+  margin: 6px 0 0;
+  text-align: left;
+  font-family: var(--font-serif);
+  font-size: 11.5px;
+  letter-spacing: .22em;
+  color: rgba(201, 164, 92, .32);
+}

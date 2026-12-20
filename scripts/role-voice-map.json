@@ -1,0 +1,148 @@
+{
+  "judge": {
+    "voice": "Chinese (Mandarin)_Radio_Host",
+    "voiceName": "电台男主播",
+    "speed": 0.92,
+    "pitch": 0,
+    "castKey": "judge-r2a"
+  },
+  "clerk": {
+    "voice": "Chinese (Mandarin)_News_Anchor",
+    "voiceName": "新闻女声",
+    "speed": 1.02,
+    "pitch": 0,
+    "castKey": "clerk"
+  },
+  "party-c7-basketball-a": {
+    "voice": "clever_boy",
+    "voiceName": "聪明男童",
+    "speed": 1.02,
+    "pitch": 0,
+    "castKey": "p-basketball-a"
+  },
+  "party-c7-basketball-b": {
+    "voice": "clever_boy",
+    "voiceName": "聪明男童 · 降 1 个半音",
+    "speed": 1,
+    "pitch": -1,
+    "castKey": "p-basketball-b"
+  },
+  "party-c7-extort-a": {
+    "voice": "chunzhen_xuedi",
+    "voiceName": "纯真学弟",
+    "speed": 0.98,
+    "pitch": 0,
+    "castKey": "p-extort-a"
+  },
+  "party-c7-extort-b": {
+    "voice": "Chinese (Mandarin)_Pure-hearted_Boy",
+    "voiceName": "清澈邻家弟弟",
+    "speed": 1.06,
+    "pitch": 0,
+    "castKey": "p-extort-b"
+  },
+  "party-c8-reputation-a": {
+    "voice": "Chinese (Mandarin)_Soft_Girl",
+    "voiceName": "软软女孩",
+    "speed": 0.98,
+    "pitch": 0,
+    "castKey": "p-reputation-a"
+  },
+  "party-c8-reputation-b": {
+    "voice": "Chinese (Mandarin)_Gentle_Youth",
+    "voiceName": "温润青年",
+    "speed": 1.02,
+    "pitch": 0,
+    "castKey": "p-reputation-b"
+  },
+  "party-c8-fraud-a": {
+    "voice": "male-qn-qingse",
+    "voiceName": "青涩青年音色",
+    "speed": 1,
+    "pitch": 0,
+    "castKey": "p-fraud-a"
+  },
+  "party-c8-fraud-b": {
+    "voice": "male-qn-daxuesheng",
+    "voiceName": "青年大学生音色",
+    "speed": 0.96,
+    "pitch": 0,
+    "castKey": "p-fraud-b"
+  },
+  "party-c9-topup-a": {
+    "voice": "female-chengshu",
+    "voiceName": "成熟女性音色",
+    "speed": 0.97,
+    "pitch": 0,
+    "castKey": "p-topup-a"
+  },
+  "party-c9-topup-b": {
+    "voice": "Chinese (Mandarin)_Reliable_Executive",
+    "voiceName": "可靠高管",
+    "speed": 0.98,
+    "pitch": 0,
+    "castKey": "p-topup-b"
+  },
+  "party-c9-selfdefense-a": {
+    "voice": "Chinese (Mandarin)_Sincere_Adult",
+    "voiceName": "真诚青年",
+    "speed": 1,
+    "pitch": 0,
+    "castKey": "p-selfdefense-a"
+  },
+  "party-c9-selfdefense-b": {
+    "voice": "junlang_nanyou",
+    "voiceName": "俊朗男友",
+    "speed": 1,
+    "pitch": 0,
+    "castKey": "p-selfdefense-b"
+  },
+  "party-c7-ebike-a": {
+    "voice": "female-chengshu",
+    "voiceName": "成熟女性音色",
+    "speed": 0.98,
+    "pitch": 0,
+    "castKey": "p-ebike-a"
+  },
+  "party-c7-ebike-b": {
+    "voice": "clever_boy",
+    "voiceName": "聪明男童",
+    "speed": 1.04,
+    "pitch": 0,
+    "castKey": "p-ebike-b"
+  },
+  "party-c8-nickname-a": {
+    "voice": "chunzhen_xuedi",
+    "voiceName": "纯真学弟",
+    "speed": 1,
+    "pitch": 0,
+    "castKey": "p-nickname-a"
+  },
+  "party-c8-nickname-b": {
+    "voice": "Chinese (Mandarin)_Straightforward_Boy",
+    "voiceName": "率真弟弟",
+    "speed": 1.04,
+    "pitch": 0,
+    "castKey": "p-nickname-b"
+  },
+  "party-c7-card-a": {
+    "voice": "female-chengshu",
+    "voiceName": "成熟女性音色 · 略提调",
+    "speed": 0.96,
+    "pitch": 1,
+    "castKey": "p-card-a"
+  },
+  "party-c7-card-b": {
+    "voice": "male-qn-qingse",
+    "voiceName": "青涩青年音色",
+    "speed": 1,
+    "pitch": 0,
+    "castKey": "p-card-b"
+  },
+  "_default": {
+    "voice": "Chinese (Mandarin)_Gentleman",
+    "voiceName": "温润男声（兜底）",
+    "speed": 1,
+    "pitch": 0
+  }
+}

@@ -1,0 +1,13 @@
+# 工作草稿与分享包（体积大、非源码，保留在本地）
+稿本/
+
+# 产出物 / 临时文件
+output/
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
+
+# WorkBuddy 本地工作区数据（任务记忆、应用注册）
+.workbuddy/
+*.genie

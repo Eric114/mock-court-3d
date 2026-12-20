@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="description" content="法槌之下——面向初中七、八、九年级的3D模拟法庭交互式法治课堂课件">
+<title>法槌之下 · 初中模拟法庭 3D 交互课件</title>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/panels.css">
+<link rel="stylesheet" href="css/dialog.css">
+</head>
+<body>
+
+<div id="app">
+  <!-- 防伪水印（全站角落）：右下角一层几乎不可见的「知新」，
+       正常使用时察觉不到，转发后的截图放大仍可溯源 -->
+  <div class="wm-sign" aria-hidden="true">知新</div>
+
+  <!-- ============ 三维法庭（全屏底层，可拖拽旋转 / 滚轮缩放） ============ -->
+  <canvas id="scene" aria-label="三维模拟法庭场景"></canvas>
+  <div class="scene-vignette" aria-hidden="true"></div>
+  <div class="scene-grain" aria-hidden="true"></div>
+
+  <!-- ============ 顶栏 ============ -->
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">法</span>
+      <div class="brand-text">
+        <strong>法槌之下</strong>
+        <small>初中模拟法庭</small>
+      </div>
+    </div>
+
+    <nav class="stepper" id="stepper" aria-label="学习进度">
+      <span class="step" data-step="1"><i>1</i>选择案例</span>
+      <span class="step" data-step="2"><i>2</i>选择角色</span>
+      <span class="step" data-step="3"><i>3</i>庭前准备</span>
+      <span class="step" data-step="4"><i>4</i>开庭审理</span>
+      <span class="step" data-step="5"><i>5</i>学习报告</span>
+    </nav>
+
+    <div class="topbar-tools">
+      <button class="icon-btn" id="btn-follow" title="镜头自动跟随当前发言人">镜头：跟随</button>
+      <button class="icon-btn" id="btn-help" title="操作帮助（H）">帮助</button>
+      <button class="icon-btn" id="btn-audio" title="法庭环境音与音效开关">音效：开</button>
+      <button class="icon-btn" id="btn-sound" title="审判长台词朗读开关">旁白：开</button>
+      <button class="icon-btn" id="btn-exit" title="返回首页">退出</button>
+    </div>
+  </header>
+
+  <!-- ============ 工作区 ============ -->
+  <main class="workspace" id="workspace">
+
+    <!-- 左栏：庭审信息 -->
+    <aside class="rail rail-left" id="rail-left">
+      <section class="card">
+        <h3 class="card-title">本案信息</h3>
+        <div class="meta-list" id="case-meta">
+          <div class="meta-row"><span>案例</span><b id="meta-case">—</b></div>
+          <div class="meta-row"><span>类型</span><b id="meta-type">—</b></div>
+          <div class="meta-row"><span>你的角色</span><b id="meta-role">—</b></div>
+          <div class="meta-row"><span>难度</span><b id="meta-level">—</b></div>
+        </div>
+      </section>
+
+      <section class="card grow">
+        <h3 class="card-title">庭审流程</h3>
+        <ol class="flow-list" id="flow-list"></ol>
+      </section>
+
+      <section class="card">
+        <h3 class="card-title">现场席位</h3>
+        <div class="seat-list" id="seat-list"></div>
+      </section>
+    </aside>
+
+    <!-- 中栏：场景浮层（画布已全屏铺在底层，这里只放标签与控件） -->
+    <section class="viewport" id="viewport">
+      <div class="viewport-fallback" id="viewport-fallback" hidden>
+        <div class="fallback-inner">
+          <strong>3D 法庭场景未加载</strong>
+          <p>可能是网络受限，三维资源无法取得。庭审互动功能不受影响，可继续正常使用。</p>
+        </div>
+      </div>
+
+      <div class="scene-tag" id="scene-tag">第一审判庭</div>
+
+      <!-- 场景内顶部信息条：案例 / 环节 / 席位 + 机位 -->
+      <div class="scenebar" id="scenebar">
+        <div class="srow">
+          <span class="chip" id="chip-case">尚未开庭</span>
+          <span class="chip stage"><b id="stage-no">第 1 环节</b> · <span id="stage-name">开庭准备</span></span>
+          <span class="chip">席位：<b id="chip-seat-name">—</b></span>
+          <button class="chip casefile" id="btn-casefile" title="随时查看本案基本案情">查看案情</button>
+
+          <div class="camera-dock" id="camera-dock">
+            <button data-cam="wide" class="cam-btn active">全景</button>
+            <button data-cam="bench" class="cam-btn">审判席</button>
+            <button data-cam="plaintiff" class="cam-btn" id="cam-btn-a">原告方</button>
+            <button data-cam="defendant" class="cam-btn" id="cam-btn-b">被告方</button>
+            <button data-cam="witness" class="cam-btn">证人席</button>
+            <button data-cam="audience" class="cam-btn">旁听席</button>
+            <span class="scene-hint">拖动旋转 · 滚轮缩放</span>
+          </div>
+        </div>
+        <div class="stage-sub" id="stage-sub">
+          <span class="sn" id="stage-goal">目标：—</span>
+          <span class="sn" id="stage-next" hidden></span>
+        </div>
+      </div>
+
+      <!-- ============ 场景内对话卡：台词 / 发言 / 选择 / 反馈共用一张 ============ -->
+      <div class="dlg" id="dlg" data-s="idle" hidden>
+        <div class="dhead">
+          <div class="ava" id="dlg-ava">审</div>
+          <div class="who">
+            <b id="dlg-who">审判长</b>
+            <small id="dlg-sub">合议庭 · 审判席</small>
+          </div>
+          <div class="tools">
+            <span class="turn-chip" id="turn-chip"><span class="dot"></span><span id="turn-label">等待开庭</span></span>
+            <button class="pill" id="btn-assist" title="看这一句可以怎么说">要点提示</button>
+            <button class="pill" id="btn-skip" hidden>跳过这句</button>
+            <span class="timer" id="timer">00:00</span>
+          </div>
+        </div>
+
+        <p class="say" id="dlg-say" hidden></p>
+        <div class="ev-picked" id="dlg-picked" hidden></div>
+
+        <div class="inner" id="assist-panel" hidden></div>
+
+        <div class="opts" id="dlg-opts" hidden></div>
+
+        <div class="ev" id="dlg-evidence" hidden>
+          <div class="ev-bar">
+            <b>证据袋 · 本案全部证据材料</b>
+            <span class="ev-count" id="ev-count">已选 0 / 2</span>
+          </div>
+          <div class="ev-grid" id="ev-grid"></div>
+          <div class="ev-foot">
+            <span class="ev-note" id="ev-note">选你能说清「它证明了什么」的那两件</span>
+            <button class="ev-submit" id="btn-ev-submit" disabled>出示证据</button>
+          </div>
+        </div>
+
+        <div class="panel" id="feedback-layer" hidden></div>
+
+        <div class="inputrow" id="dlg-input" hidden>
+          <button class="micbtn" id="btn-mic" aria-label="语音输入">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="currentColor" d="M12 14a3 3 0 0 0 3-3V6a3 3 0 1 0-6 0v5a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-3.08A7 7 0 0 0 19 11h-2z"/>
+            </svg>
+            点击说话
+          </button>
+          <div class="field">
+            <textarea id="utterance" rows="2" placeholder="可以点左边说话，也可以直接打字：先说结论，再给理由……" autocomplete="off"></textarea>
+            <div class="field-foot">
+              <span id="utterance-hint">0 字</span>
+              <span id="mic-state">语音识别就绪</span>
+            </div>
+          </div>
+          <button class="submit" id="btn-submit" disabled>提交发言</button>
+        </div>
+
+        <div class="dfoot">
+          <span class="fhint" id="dlg-hint"></span>
+          <button class="retry" id="btn-retry" hidden>再试一次</button>
+          <button class="cont" id="btn-cont" hidden>继续</button>
+        </div>
+      </div>
+
+      <div class="toast-layer" id="toast-layer"></div>
+    </section>
+
+    <!-- 右栏：知识讲解 -->
+    <aside class="rail rail-right" id="rail-right">
+      <section class="card grow scroll" id="knowledge-card">
+        <div class="card-head">
+          <h3 class="card-title">法律知识窗</h3>
+          <button class="mini-btn" id="btn-knowledge-close" title="收起">收起</button>
+        </div>
+        <div class="knowledge-body" id="knowledge-body">
+          <p class="placeholder">庭审进行到关键节点时，这里会自动推送相关法律条文与通俗解读。</p>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <h3 class="card-title">术语速查</h3>
+          <button class="mini-btn" id="btn-glossary">全部</button>
+        </div>
+        <div class="glossary-mini" id="glossary-mini"></div>
+      </section>
+    </aside>
+  </main>
+
+  <!-- ============ 开始前提示窗：整块压在场景上方，不是浏览器弹窗 ============ -->
+  <!-- ============ 开始前提示窗：整块压在场景上方，不是浏览器弹窗 ============ -->
+</div>
+
+<div class="intro" id="intro" hidden>
+  <div class="mcard">
+    <div class="mhead">
+      <div class="kicker">QUICK START</div>
+      <h2>第一次上庭，先看三件事</h2>
+      <button class="xclose" id="btn-intro-close" aria-label="关闭">×</button>
+    </div>
+    <div class="mlist">
+      <div class="mrow">
+        <div class="no">01</div>
+        <div><b>听清楚再发言</b><p>审判长和书记员会推进流程。对话卡底部出现输入框时，才轮到你说话。</p></div>
+      </div>
+      <div class="mrow">
+        <div class="no">02</div>
+        <div><b>用「结论 + 证据 + 法律」说话</b><p>先说你的主张，再举出证据，最后说明法律依据。对话卡里会给出本环节的要点提示。</p></div>
+      </div>
+      <div class="mrow">
+        <div class="no">03</div>
+        <div><b>说错也没关系</b><p>每次发言都有反馈，可以重说一次。庭审结束后会生成能力雷达和改进建议。</p></div>
+      </div>
+    </div>
+    <div class="mfoot">
+      <label><input type="checkbox" id="intro-never"> 下次不再显示</label>
+      <button class="cont" id="btn-intro-go">开始庭审</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ 全屏界面层 ============ -->
+
+<!-- 1 首页 -->
+<section class="screen active" id="screen-welcome">
+  <div class="start-inner">
+    <div class="start-copy">
+      <div class="eyebrow"><span></span>道德与法治 · 项目式学习</div>
+      <h1><em>法槌</em>之下</h1>
+      <p class="start-sub">走进一间会回应你的法庭</p>
+      <p class="start-desc">选择案例与立场，站上原告席或被告席，用陈述、举证、质证与辩论完成一次完整的庭审。在真实的流程里，学会讲事实、讲证据、讲法律。</p>
+      <div class="feature-row">
+        <div><b>9</b><span>个精选案例</span></div>
+        <div><b>8</b><span>个庭审环节</span></div>
+        <div><b>3</b><span>级适龄难度</span></div>
+      </div>
+      <div class="welcome-foot">
+        <button class="primary-btn xl" id="btn-start">进入模拟法庭</button>
+        <button class="ghost-btn xl" id="btn-guide">先看怎么玩</button>
+        <p class="start-foot">适用于七—九年级 · 单次约 25—35 分钟 · 支持语音与键盘</p>
+      </div>
+    </div>
+
+    <div class="start-card">
+      <div class="seal" aria-hidden="true"><span>模</span><span>拟</span><span>法</span><span>庭</span></div>
+      <div class="start-card-head">
+        <small>TODAY'S DOCKET</small>
+        <h3>今日法庭</h3>
+      </div>
+      <div class="docket-list">
+        <div><span>案由</span><b>校园篮球受伤索赔案</b></div>
+        <div><span>立场</span><b>原告方 / 被告方</b></div>
+        <div><span>核心</span><b>自甘风险 · 过错责任</b></div>
+      </div>
+      <div class="docket-quote">"法律不保护躺在权利上睡觉的人，也不让正常生活动辄得咎。"</div>
+      <div class="start-card-foot">
+        <span class="live-dot"></span>法庭已就绪
+      </div>
+    </div>
+  </div>
+  <div class="start-bottom">
+    <span>教学虚构案例 · 不构成法律意见</span>
+    <span>建议使用 Edge / Chrome · 佩戴耳机效果更佳</span>
+  </div>
+</section>
+
+<!-- 2 选案例 -->
+<section class="screen" id="screen-cases">
+  <div class="screen-inner">
+    <div class="screen-head">
+      <div>
+        <small class="kicker">SELECT A CASE</small>
+        <h2>选择案例</h2>
+        <p>九个案例均改编自校园真实情境与公开典型案例，按统编版（2024）教材知识点定位；案情为教学虚构，判决为示范性教学结论。</p>
+      </div>
+      <div class="filter-row">
+        <div class="seg" id="filter-grade">
+          <button data-grade="all" class="on">全部年级</button>
+          <button data-grade="7">七年级</button>
+          <button data-grade="8">八年级</button>
+          <button data-grade="9">九年级</button>
+        </div>
+        <div class="seg" id="filter-type">
+          <button data-type="all" class="on">全部类型</button>
+          <button data-type="civil">民事</button>
+          <button data-type="criminal">刑事</button>
+        </div>
+      </div>
+    </div>
+    <div class="case-grid" id="case-grid"></div>
+    <div class="screen-foot">
+      <button class="ghost-btn" data-back="welcome">返回首页</button>
+      <span class="dock-hint" id="hint-cases">先点选一个案例</span>
+      <button class="primary-btn" id="btn-case-next" disabled>下一步：选择角色</button>
+    </div>
+  </div>
+</section>
+
+<!-- 3 选角色 -->
+<section class="screen" id="screen-role">
+  <div class="screen-inner narrow">
+    <div class="screen-head">
+      <div>
+        <small class="kicker">YOUR SIDE</small>
+        <h2>选择你的角色</h2>
+        <p id="role-subtitle">同一宗案件，站在不同位置，看到的事实与要承担的举证责任并不相同。</p>
+      </div>
+    </div>
+    <div class="role-grid" id="role-grid"></div>
+
+    <div class="level-box">
+      <h3>选择难度</h3>
+      <div class="level-grid" id="level-grid">
+        <button class="level-item" data-level="1">
+          <b>入门</b><span>七年级</span>
+          <p>提供具体示范与要点清单，可多次修改后提交。</p>
+        </button>
+        <button class="level-item on" data-level="2">
+          <b>进阶</b><span>八年级</span>
+          <p>给出要点方向与关键词提示，需自行组织语言。</p>
+        </button>
+        <button class="level-item" data-level="3">
+          <b>挑战</b><span>九年级</span>
+          <p>仅给任务目标，需完整论证并应对法官追问。</p>
+        </button>
+      </div>
+    </div>
+
+    <div class="screen-foot">
+      <button class="ghost-btn" data-back="cases">上一步</button>
+      <span class="dock-hint" id="hint-role">先选择你的角色</span>
+      <button class="primary-btn" id="btn-role-next" disabled>下一步：庭前准备</button>
+    </div>
+  </div>
+</section>
+
+<!-- 4 庭前准备 -->
+<section class="screen" id="screen-briefing">
+  <div class="screen-inner">
+    <div class="screen-head">
+      <div>
+        <small class="kicker">BEFORE THE HEARING</small>
+        <h2>庭前准备</h2>
+        <p>开庭前请先读清案情、明确诉求、熟悉法庭纪律。这些内容在庭审中随时可以回看。</p>
+      </div>
+      <div class="brief-actions">
+        <button class="ghost-btn" id="btn-brief-back">换一个角色</button>
+        <button class="primary-btn" id="btn-enter-court">进入法庭</button>
+      </div>
+    </div>
+
+    <div class="brief-grid">
+      <article class="brief-col">
+        <h3>一、案情摘要</h3>
+        <div id="brief-facts" class="prose"></div>
+        <h3>二、争议焦点</h3>
+        <ul id="brief-issues" class="issue-list"></ul>
+        <h3>三、法庭纪律</h3>
+        <ol class="rule-list">
+          <li>服从审判长指挥，经许可后发言，不得随意打断他人。</li>
+          <li>陈述事实、发表意见应当实事求是，不得侮辱、诽谤他人。</li>
+          <li>旁听人员不得录音、录像、摄影，不得鼓掌、喧哗。</li>
+          <li>对庭审活动有意见，可在庭后通过合法途径反映。</li>
+        </ol>
+      </article>
+
+      <article class="brief-col">
+        <h3>四、你的任务</h3>
+        <div id="brief-task" class="task-box"></div>
+        <h3>五、证据材料</h3>
+        <ul id="brief-evidence" class="evidence-list"></ul>
+      </article>
+
+      <article class="brief-col">
+        <h3>六、相关法条</h3>
+        <div id="brief-laws" class="law-list"></div>
+        <p class="law-tip">点击任一条文可查看完整原文与通俗解读。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 5 学习报告 -->
+<section class="screen" id="screen-report">
+  <div class="screen-inner">
+    <div class="screen-head">
+      <div>
+        <small class="kicker">AFTER THE HEARING</small>
+        <h2>学习报告</h2>
+        <p id="report-subtitle">—</p>
+        <p class="report-sign">知新 · 教学版</p>
+      </div>
+      <div class="brief-actions">
+        <button class="ghost-btn" id="btn-report-export">导出记录</button>
+        <button class="ghost-btn" id="btn-report-again">再练一次</button>
+        <button class="primary-btn" id="btn-report-home">返回首页</button>
+      </div>
+    </div>
+    <div class="report-grid" id="report-grid"></div>
+  </div>
+</section>
+
+<!-- 帮助弹层 -->
+<div class="modal" id="modal-help" hidden>
+  <div class="modal-box">
+    <div class="modal-head">
+      <h3>操作说明</h3>
+      <button class="mini-btn" id="btn-help-close">关闭</button>
+    </div>
+    <div class="modal-body">
+      <h4>1. 基本操作</h4>
+      <ul>
+        <li><b>转动视角</b>：在画面中按住鼠标左键拖动；滚轮缩放。</li>
+        <li><b>切换机位</b>：右下角「全景 / 审判席 / 原告席 / 被告席 / 证人席 / 旁听席」。</li>
+        <li><b>键盘</b>：<kbd>1</kbd>–<kbd>6</kbd> 切换机位，<kbd>T</kbd> 打开打字输入，<kbd>H</kbd> 打开本说明，<kbd>Esc</kbd> 关闭弹层。</li>
+      </ul>
+      <h4>2. 语音发言</h4>
+      <ul>
+        <li>点击麦克风开始说话，再次点击结束；识别结果会出现在输入条，确认无误后点「提交发言」。</li>
+        <li>不方便说话时，点「打字」按钮（或直接点输入条）改用键盘输入，两种方式评分规则完全一致。</li>
+        <li>浏览器不支持语音时，系统自动切换为文字模式，成绩评定规则不变。</li>
+      </ul>
+      <h4>3. 发言助手与评分</h4>
+      <ul>
+        <li>轮到你说时，右上角会自动弹出<b>「发言助手」</b>：法庭想听什么 → 可勾选的要点 → 关键词 → 整句示范。所有条目都能<b>点一下直接用</b>，不必自己从零组织语言。</li>
+        <li>助手关掉后再点控制台的<b>「怎么说」</b>可以重新打开。勾选要点后点「连成提纲」，会自动生成一段可以修改的发言稿。</li>
+        <li>系统台词太长时，点左下角<b>「跳过这句」</b>直接推进。</li>
+        <li>每次发言按<b>要点覆盖、表达规范、法条运用</b>即时评分，并给出改进建议；整场结束后汇总为<b>语言表达、法律知识、程序理解、证据意识、法治素养</b>五个维度。</li>
+      </ul>
+      <h4>4. 声音</h4>
+      <ul>
+        <li>顶栏<b>「音效」</b>控制法庭环境音、法槌声与回合提示音；<b>「旁白」</b>控制审判长台词的朗读。</li>
+        <li>两者默认都开启。若课堂需要安静，可随时关闭，庭审流程与评分不受影响。</li>
+      </ul>
+      <h4>5. 关于本案</h4>
+      <p>所有案例均为教学改编，人物、单位、数额均为虚构；判决结论为示范性教学结论，仅用于理解法律规则，不构成任何真实法律意见。</p>
+    </div>
+  </div>
+</div>
+
+<!-- 术语全表弹层 -->
+<div class="modal" id="modal-glossary" hidden>
+  <div class="modal-box wide">
+    <div class="modal-head">
+      <h3>庭审术语速查</h3>
+      <button class="mini-btn" id="btn-glossary-close">关闭</button>
+    </div>
+    <div class="modal-body" id="glossary-full"></div>
+  </div>
+</div>
+
+<!-- 法条弹层 -->
+<div class="modal" id="modal-law" hidden>
+  <div class="modal-box">
+    <div class="modal-head">
+      <h3 id="law-modal-title">法条</h3>
+      <button class="mini-btn" id="btn-law-close">关闭</button>
+    </div>
+    <div class="modal-body" id="law-modal-body"></div>
+  </div>
+</div>
+
+<!-- 数据层 -->
+<script src="js/data/knowledge.js"></script>
+<script src="js/data/cases.js"></script>
+<script src="js/data/evidence-meta.js"></script>
+<script src="js/data/closings.js"></script>
+<script src="js/data/hint-demos.js"></script>
+<script src="js/data/stages.js"></script>
+
+<!-- 核心逻辑 -->
+<script src="js/core/store.js"></script>
+<script src="js/core/evaluator.js"></script>
+<script src="js/core/engine.js"></script>
+
+<!-- 三维引擎（本地内置，教室断网时也能正常渲染，不依赖 CDN） -->
+<script src="js/lib/three.min.js"></script>
+
+<!-- 场景与语音 -->
+<script src="js/scene/court3d.js"></script>
+<script src="js/voice/prosody.js"></script>
+<script src="js/voice/clips.js"></script>
+<script src="assets/audio/clips.js"></script>
+<script src="js/voice/asr.js"></script>
+<script src="js/voice/audio.js"></script>
+
+<!-- 界面 -->
+<script src="js/ui/app.js"></script>
+<script src="js/ui/report.js"></script>
+
+<!-- 资源自检：这个 html 依赖同目录的 css / js / assets。
+     只把这一个文件发给别人时，22 个外部资源全部加载失败，页面就只剩文字。
+     检测到缺失时把原因直接写在屏幕上，别让人对着空白页面猜。 -->
+<script>
+(function () {
+  function missing() {
+    var list = [];
+    if (!window.CourtData) list.push('CourtData');
+    if (!window.CourtUI) list.push('CourtUI');
+    if (!window.THREE) list.push('THREE');
+    /* 用 :root 里 css/base.css 定义的变量判断样式表是否生效。
+       file:// 下 cssRules 会抛 SecurityError、link.sheet 加载失败时也不为 null，
+       只有计算样式可用；单文件版把 css 内联后同样能取到该变量。 */
+    var bg = '';
+    try {
+      bg = (getComputedStyle(document.documentElement).getPropertyValue('--bg') || '').trim();
+    } catch (e) { /* 取不到就按样式表缺失处理 */ }
+    if (!bg) list.push('css/ 样式表');
+    return list;
+  }
+  function check() {
+    var miss = missing();
+    if (!miss.length) return;
+    if (document.getElementById('missing-assets')) return;
+    var box = document.createElement('div');
+    box.id = 'missing-assets';
+    box.setAttribute('style',
+      'position:fixed;inset:0;z-index:9999;display:grid;place-items:center;padding:24px;' +
+      'background:#0c0905;color:#f0e5cf;font:15px/1.9 system-ui,"Microsoft YaHei",sans-serif;');
+    box.innerHTML =
+      '<div style="max-width:620px;padding:28px 32px;border-radius:14px;' +
+      'border:1px solid rgba(201,164,92,.55);background:linear-gradient(180deg,#1e1810,#110d08);' +
+      'box-shadow:0 18px 60px rgba(0,0,0,.6)">' +
+      '<div style="font-size:11px;letter-spacing:.24em;color:#c9a45c">RESOURCE CHECK</div>' +
+      '<h2 style="margin:10px 0 14px;font-size:21px;font-weight:500;letter-spacing:.04em">课件的资源没有加载</h2>' +
+      '<p style="margin:0 0 12px;color:#d8ccb4">这个页面需要同目录下的 <b>css / js / assets</b> 三个文件夹一起存在。' +
+      '单独发送这一个 html，或在微信、网盘里点「在线预览」，都会只剩文字、没有任何功能。</p>' +
+      '<p style="margin:0 0 12px;color:#d8ccb4">正确做法：</p>' +
+      '<ol style="margin:0 0 12px;padding-left:22px;color:#d8ccb4">' +
+      '<li>把<b>整个文件夹</b>一起压缩成 zip 发送，对方<b>先解压</b>再双击本文件；</li>' +
+      '<li>或直接发送「单文件版」html，一个文件双击即用；</li>' +
+      '<li>用 <b>Chrome / Edge</b> 打开，不要在线预览。</li></ol>' +
+      '<p style="margin:0;color:#8e8270;font-size:13px">未加载 ' + miss.length + ' 项：' +
+      miss.join('、') + '（net::ERR_FILE_NOT_FOUND）</p>' +
+      '</div>';
+    document.body.appendChild(box);
+  }
+  if (document.readyState === 'complete') setTimeout(check, 0);
+  else window.addEventListener('load', check);
+})();
+</script>
+</body>
+</html>

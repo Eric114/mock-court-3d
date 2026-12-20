@@ -1,0 +1,4775 @@
+[
+ {
+  "id": "L189",
+  "who": "书记员",
+  "roleKey": "clerk",
+  "text": "请旁听人员保持安静、关闭通讯工具。庭审期间未经法庭许可，不得录音、录像、摄影，不得随意走动或发言。全体起立，请审判长、审判员入庭。",
+  "chars": 65,
+  "cases": [
+   "c7-basketball",
+   "c7-extort",
+   "c8-reputation",
+   "c8-fraud",
+   "c9-topup",
+   "c9-selfdefense",
+   "c7-ebike",
+   "c8-nickname",
+   "c7-card"
+  ],
+  "count": 18
+ },
+ {
+  "id": "L190",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "请坐。现在开庭。",
+  "chars": 8,
+  "cases": [
+   "c7-basketball",
+   "c7-extort",
+   "c8-reputation",
+   "c8-fraud",
+   "c9-topup",
+   "c9-selfdefense",
+   "c7-ebike",
+   "c8-nickname",
+   "c7-card"
+  ],
+  "count": 18
+ },
+ {
+  "id": "L191",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "本庭今天依法公开审理原告林小满与被告周子航生命权、身体权、健康权纠纷一案。合议庭由三人组成，书记员担任记录，双方当事人及其法定代理人均已到庭核对身份，诉讼权利已书面告知。",
+  "chars": 85,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L003",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "当事人对合议庭组成人员、书记员是否申请回避？",
+  "chars": 22,
+  "cases": [
+   "c7-basketball",
+   "c7-extort",
+   "c8-reputation",
+   "c8-fraud",
+   "c9-topup",
+   "c9-selfdefense",
+   "c7-ebike",
+   "c8-nickname",
+   "c7-card"
+  ],
+  "count": 18
+ },
+ {
+  "id": "L214",
+  "who": "林小满",
+  "roleKey": "party-c7-basketball-a",
+  "text": "审判长，我不申请回避。",
+  "chars": 11,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L004",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "不申请回避，记录在案。",
+  "chars": 11,
+  "cases": [
+   "c7-basketball",
+   "c7-extort",
+   "c8-reputation",
+   "c8-fraud",
+   "c9-topup",
+   "c9-selfdefense",
+   "c7-ebike",
+   "c8-nickname",
+   "c7-card"
+  ],
+  "count": 18
+ },
+ {
+  "id": "L005",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "请说明申请回避的理由。……经审查，你提出的理由不属于法定回避情形，本庭决定驳回回避申请，庭审继续进行。如对决定不服，可以申请复议一次。",
+  "chars": 67,
+  "cases": [
+   "c7-basketball",
+   "c7-extort",
+   "c8-reputation",
+   "c8-fraud",
+   "c9-topup",
+   "c9-selfdefense",
+   "c7-ebike",
+   "c8-nickname",
+   "c7-card"
+  ],
+  "count": 18
+ },
+ {
+  "id": "L006",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在进入法庭调查。",
+  "chars": 9,
+  "cases": [
+   "c7-basketball",
+   "c7-extort",
+   "c8-reputation",
+   "c8-fraud",
+   "c9-topup",
+   "c9-selfdefense",
+   "c7-ebike",
+   "c8-nickname",
+   "c7-card"
+  ],
+  "count": 18
+ },
+ {
+  "id": "L007",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在由原告林小满陈述诉讼请求及事实理由。",
+  "chars": 20,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L008",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "请围绕请求的内容、事实依据与法律依据展开。",
+  "chars": 21,
+  "cases": [
+   "c7-basketball",
+   "c8-reputation",
+   "c9-topup",
+   "c7-ebike",
+   "c8-nickname"
+  ],
+  "count": 5
+ },
+ {
+  "id": "L215",
+  "who": "林小满",
+  "roleKey": "party-c7-basketball-a",
+  "text": "审判长，我方请求判令被告赔偿医疗费等损失一万二千三百六十元。事实是：争抢篮板落地时我左腕骨折，被告从侧后方冲撞，赛后自己说“冲得有点猛、没收住”，这就是过错。",
+  "chars": 79,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L009",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在由被告周子航进行答辩。",
+  "chars": 13,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L202",
+  "who": "委托诉讼代理人",
+  "roleKey": "attorney",
+  "text": "审判长，我是被告周子航的委托诉讼代理人，现就本案发表答辩意见。",
+  "chars": 31,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L011",
+  "who": "周子航",
+  "roleKey": "party-c7-basketball-b",
+  "text": "审判长，被告对林小满受伤表示遗憾，但不同意承担侵权责任。第一，篮球是对抗性运动，争抢篮板允许合理身体接触，林小满自愿报名参赛。第二，监控显示两人同时起跳、周子航手臂自然向上，教练也证实没有看到推人。第三，根据民法典第一千一百七十六条，自愿参加有一定风险的文体活动，其他参加者没有故意或重大过失的，不承担侵权责任。请求驳回原告全部诉讼请求。",
+  "chars": 169,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L012",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "本庭归纳本案争议焦点如下：（一）周子航在争抢篮板时是否存在故意或重大过失？（二）林小满自愿参赛受伤，\"自甘风险\"规则是否适用？（三）医疗费等损失的范围与数额如何确定？法庭调查和辩论将围绕上述焦点进行。",
+  "chars": 100,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L192",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在进行举证质证。原告方，请出示你方的证据。",
+  "chars": 22,
+  "cases": [
+   "c7-basketball",
+   "c8-reputation",
+   "c9-topup",
+   "c7-ebike",
+   "c8-nickname"
+  ],
+  "count": 5
+ },
+ {
+  "id": "L193",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "请就你方出示的证据，逐份说明名称、来源和所要证明的事实。",
+  "chars": 28,
+  "cases": [
+   "c7-basketball",
+   "c7-extort",
+   "c8-reputation",
+   "c8-fraud",
+   "c9-topup",
+   "c9-selfdefense",
+   "c7-ebike",
+   "c8-nickname",
+   "c7-card"
+  ],
+  "count": 18
+ },
+ {
+  "id": "L216",
+  "who": "林小满",
+  "roleKey": "party-c7-basketball-a",
+  "text": "证二，诊断证明与费用清单，证明我左桡骨骨折、医疗费一万二千三百六十元；证五，赛后聊天记录，被告自认“冲得有点猛、没收住”；证四，同学证言证明他的手碰到了我的背。",
+  "chars": 80,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L015",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "下面由被告方对你方提交的证据发表质证意见。",
+  "chars": 21,
+  "cases": [
+   "c7-basketball",
+   "c8-reputation",
+   "c9-topup",
+   "c7-ebike",
+   "c8-nickname"
+  ],
+  "count": 5
+ },
+ {
+  "id": "L016",
+  "who": "周子航",
+  "roleKey": "party-c7-basketball-b",
+  "text": "对原告出示的聊天记录，我方对证明力有异议：周子航说的是\"冲得有点猛\"，紧接着就说\"但我真没推他\"。\"冲得猛\"不等于故意推人，也不等于重大过失，该记录不能单独证明侵权责任。",
+  "chars": 85,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L017",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "下面由被告方出示证据。",
+  "chars": 11,
+  "cases": [
+   "c7-basketball",
+   "c8-reputation",
+   "c9-topup",
+   "c7-ebike",
+   "c8-nickname"
+  ],
+  "count": 5
+ },
+ {
+  "id": "L018",
+  "who": "周子航",
+  "roleKey": "party-c7-basketball-b",
+  "text": "我方出示两组关键证据：证一，比赛监控视频，显示两人同时起跳、周子航手臂自然张开向上，未见推搡；证六，篮球竞赛规则节选，证明争抢篮板允许合理身体接触。证三赛前安全教育记录说明比赛组织规范。",
+  "chars": 93,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L019",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在由你方对对方证据发表质证意见。请围绕真实性、合法性、关联性三点进行。",
+  "chars": 36,
+  "cases": [
+   "c7-basketball",
+   "c7-extort",
+   "c8-reputation",
+   "c8-fraud",
+   "c9-topup",
+   "c9-selfdefense",
+   "c7-ebike",
+   "c8-nickname",
+   "c7-card"
+  ],
+  "count": 18
+ },
+ {
+  "id": "L217",
+  "who": "林小满",
+  "roleKey": "party-c7-basketball-a",
+  "text": "对证三赛前安全教育记录，我方对关联性有异议：它只能证明学校组织过安全教育，不能证明被告在具体动作上没有过错，与“是否推人”这一待证事实没有关联。",
+  "chars": 72,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L020",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "双方提交的证据，本庭将结合庭审情况综合认定。",
+  "chars": 22,
+  "cases": [
+   "c7-basketball",
+   "c7-extort",
+   "c8-reputation",
+   "c8-fraud",
+   "c9-topup",
+   "c9-selfdefense",
+   "c7-ebike",
+   "c8-nickname",
+   "c7-card"
+  ],
+  "count": 18
+ },
+ {
+  "id": "L021",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "下面本庭就有关事实向当事人发问，请如实回答。",
+  "chars": 22,
+  "cases": [
+   "c7-basketball",
+   "c7-extort",
+   "c8-reputation",
+   "c8-fraud",
+   "c9-topup",
+   "c9-selfdefense",
+   "c7-ebike",
+   "c8-nickname",
+   "c7-card"
+  ],
+  "count": 18
+ },
+ {
+  "id": "L022",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "第1问：事发当时抢篮板的完整过程是怎样的？你之前参加过篮球训练或比赛吗？",
+  "chars": 36,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L218",
+  "who": "林小满",
+  "roleKey": "party-c7-basketball-a",
+  "text": "当时球弹到我们中间，两人几乎同时起跳，我在前、他在侧后，落地时左侧受力失去平衡。我参加过校队训练，知道篮球有对抗，但知道有风险不等于允许从背后推人。",
+  "chars": 74,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L023",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "第2问：医疗费 1.2 万元是怎么构成的？除了医疗费还有哪些损失？",
+  "chars": 33,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L219",
+  "who": "林小满",
+  "roleKey": "party-c7-basketball-a",
+  "text": "医疗费包括挂号、检查、复位和复查，一共一万二千三百六十元，票据都在。另外还有六周休养的护理费和往返医院的交通费，我一并主张。",
+  "chars": 62,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L024",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "当事人对法庭询问的回答，已记入笔录。",
+  "chars": 18,
+  "cases": [
+   "c7-basketball",
+   "c7-extort",
+   "c8-reputation",
+   "c8-fraud",
+   "c9-topup",
+   "c9-selfdefense",
+   "c7-ebike",
+   "c8-nickname",
+   "c7-card"
+  ],
+  "count": 18
+ },
+ {
+  "id": "L025",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "法庭调查结束，现在进行法庭辩论。原告方先发表辩论意见。",
+  "chars": 27,
+  "cases": [
+   "c7-basketball",
+   "c8-reputation",
+   "c9-topup",
+   "c7-ebike",
+   "c8-nickname"
+  ],
+  "count": 5
+ },
+ {
+  "id": "L026",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "请围绕争议焦点，就行为定性、责任划分、法律适用发表意见。",
+  "chars": 28,
+  "cases": [
+   "c7-basketball",
+   "c7-extort",
+   "c8-reputation",
+   "c8-fraud",
+   "c9-topup",
+   "c9-selfdefense",
+   "c7-ebike",
+   "c8-nickname",
+   "c7-card"
+  ],
+  "count": 18
+ },
+ {
+  "id": "L220",
+  "who": "林小满",
+  "roleKey": "party-c7-basketball-a",
+  "text": "自甘风险只保护正常对抗，不保护超出规则的冲撞。聊天记录里被告说“冲得有点猛、没收住”，说明他自己也知道动作失控；证人又看到他的手接触我的背部。这股侧向力让我在空中失衡、落地骨折，过错与损害之间有因果关系。",
+  "chars": 102,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L027",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "下面由被告方发表辩论意见。",
+  "chars": 13,
+  "cases": [
+   "c7-basketball",
+   "c8-reputation",
+   "c9-topup",
+   "c7-ebike",
+   "c8-nickname"
+  ],
+  "count": 5
+ },
+ {
+  "id": "L028",
+  "who": "周子航",
+  "roleKey": "party-c7-basketball-b",
+  "text": "审判长，接触不等于推人，冲劲大也不等于重大过失。监控显示周子航手臂向上、两人同时起跳，证人明确说\"是不是推，看不清\"。篮球比赛中，这种程度的接触是规则允许的。林小满自愿参赛，就应当预见可能受伤的固有风险。根据第一千一百七十六条，在没有故意或重大过失的情况下，周子航不应承担侵权责任。退一步说，医疗费也应逐项审查必要性与关联性。",
+  "chars": 163,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L029",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "双方可以互相辩论。你方是否还有补充意见？",
+  "chars": 20,
+  "cases": [
+   "c7-basketball",
+   "c7-extort",
+   "c8-reputation",
+   "c8-fraud",
+   "c9-topup",
+   "c9-selfdefense",
+   "c7-ebike",
+   "c8-nickname",
+   "c7-card"
+  ],
+  "count": 18
+ },
+ {
+  "id": "L221",
+  "who": "林小满",
+  "roleKey": "party-c7-basketball-a",
+  "text": "对方说“接触不等于推人”，但本案争的不是有没有接触，而是这次接触是否超出合理对抗。他自认“没收住”，恰恰说明接触已经失控，请法庭注意这一关键差异。",
+  "chars": 73,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L030",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "辩论终结。",
+  "chars": 5,
+  "cases": [
+   "c7-basketball",
+   "c7-extort",
+   "c8-reputation",
+   "c8-fraud",
+   "c9-topup",
+   "c9-selfdefense",
+   "c7-ebike",
+   "c8-nickname",
+   "c7-card"
+  ],
+  "count": 18
+ },
+ {
+  "id": "L031",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "原告林小满，请作最后陈述。",
+  "chars": 13,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L032",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "本庭提醒：最后陈述不是再次辩论，请简要表达你的态度。",
+  "chars": 26,
+  "cases": [
+   "c7-basketball",
+   "c7-extort",
+   "c8-reputation",
+   "c8-fraud",
+   "c9-topup",
+   "c9-selfdefense",
+   "c7-ebike",
+   "c8-nickname",
+   "c7-card"
+  ],
+  "count": 18
+ },
+ {
+  "id": "L222",
+  "who": "林小满",
+  "roleKey": "party-c7-basketball-a",
+  "text": "受伤的不是抽象的“风险”，是我这只左手。被告的动作超出正常篮板争抢，事后也承认失控。恳请法庭依法支持我方的赔偿请求。",
+  "chars": 58,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L033",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在由被告方作最后陈述。",
+  "chars": 12,
+  "cases": [
+   "c7-basketball",
+   "c8-reputation",
+   "c9-topup",
+   "c7-ebike",
+   "c8-nickname"
+  ],
+  "count": 5
+ },
+ {
+  "id": "L034",
+  "who": "周子航",
+  "roleKey": "party-c7-basketball-b",
+  "text": "审判长，被告尊重林小满的伤痛，但不能因为一次正常争抢就让参赛者承担无限责任。恳请法庭依据自甘风险规则，驳回原告的诉讼请求。",
+  "chars": 61,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L035",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "最后陈述结束。现在休庭，合议庭进行评议。",
+  "chars": 20,
+  "cases": [
+   "c7-basketball",
+   "c7-extort",
+   "c8-reputation",
+   "c8-fraud",
+   "c9-topup",
+   "c9-selfdefense",
+   "c7-ebike",
+   "c8-nickname",
+   "c7-card"
+  ],
+  "count": 18
+ },
+ {
+  "id": "L036",
+  "who": "书记员",
+  "roleKey": "clerk",
+  "text": "全体起立。",
+  "chars": 5,
+  "cases": [
+   "c7-basketball",
+   "c7-extort",
+   "c8-reputation",
+   "c8-fraud",
+   "c9-topup",
+   "c9-selfdefense",
+   "c7-ebike",
+   "c8-nickname",
+   "c7-card"
+  ],
+  "count": 18
+ },
+ {
+  "id": "L037",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在宣判。本院认为：关于自甘风险：林小满自愿参加篮球比赛，该项运动具有身体接触与受伤的固有风险，符合民法典第一千一百七十六条的适用条件。 关于过错：监控、教练证言与竞赛规则相互印证——两人同时起跳，周子航手臂自然向上，没有推、拉等犯规动作；证人证言仅证明\"接触\"，不能证明\"推人\"。 关于聊天记录：\"冲得有点猛、没收住\"只能说明对抗激烈，且周子航随即说明\"真没推他\"，不能单独证明故意或重大过失。 关于赔偿：在被告不构成侵权的前提下，原告主张的医疗费等损失无请求权基础；原告可在组织者未尽安全保障义务时另行主张（第一千一百九十八条），本案不予处理。依照相关法律规定，判决如下——被告周子航不承担侵权责任；驳回原告林小满的全部诉讼请求。案件受理费由原告方负担。",
+  "chars": 329,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L038",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "如不服本判决，可在判决书送达之日起十五日内向本院递交上诉状，上诉于上一级人民法院。现在闭庭。",
+  "chars": 46,
+  "cases": [
+   "c7-basketball",
+   "c8-reputation",
+   "c9-topup",
+   "c7-ebike",
+   "c8-nickname"
+  ],
+  "count": 10
+ },
+ {
+  "id": "L223",
+  "who": "周子航",
+  "roleKey": "party-c7-basketball-b",
+  "text": "审判长，我不申请回避。",
+  "chars": 11,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L040",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在由被告周子航进行答辩。你可以承认、部分承认或者否认原告的诉讼请求。",
+  "chars": 35,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L041",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "请针对原告的请求作出承认、部分承认或否认，并说明理由。",
+  "chars": 27,
+  "cases": [
+   "c7-basketball",
+   "c8-reputation",
+   "c9-topup",
+   "c7-ebike",
+   "c8-nickname"
+  ],
+  "count": 5
+ },
+ {
+  "id": "L224",
+  "who": "周子航",
+  "roleKey": "party-c7-basketball-b",
+  "text": "审判长，我对林小满受伤感到遗憾，但不同意承担赔偿责任。篮球是对抗性运动，争抢篮板允许合理接触，我是正常起跳、手臂自然向上，没有推人。请求驳回原告的全部诉讼请求。",
+  "chars": 80,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L203",
+  "who": "委托诉讼代理人",
+  "roleKey": "attorney",
+  "text": "审判长，我是原告林小满的委托诉讼代理人，现就本案发表代理意见。",
+  "chars": 31,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L042",
+  "who": "林小满",
+  "roleKey": "party-c7-basketball-a",
+  "text": "审判长，我方请求判令被告赔偿医疗费等损失 1.2 万元。第一，林小满在抢篮板落地时左腕骨折，医疗费有票据为证。第二，周子航从侧后方发力冲撞，赛后自己说\"冲得有点猛、没收住\"，这不是正常的篮板动作。第三，正是这次冲撞导致林小满失去平衡、落地受伤。被告存在过错，应当承担赔偿责任。",
+  "chars": 138,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L194",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在进行举证质证。被告方，请出示你方的证据。",
+  "chars": 22,
+  "cases": [
+   "c7-basketball",
+   "c8-reputation",
+   "c9-topup",
+   "c7-ebike",
+   "c8-nickname"
+  ],
+  "count": 5
+ },
+ {
+  "id": "L225",
+  "who": "周子航",
+  "roleKey": "party-c7-basketball-b",
+  "text": "证一，比赛监控，显示两人同时起跳、我手臂自然张开向上，未见推搡；证六，篮球竞赛规则节选，证明争抢篮板允许合理身体接触；证三，赛前安全教育记录，说明比赛组织规范。",
+  "chars": 80,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L045",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "下面由原告方对你方提交的证据发表质证意见。",
+  "chars": 21,
+  "cases": [
+   "c7-basketball",
+   "c8-reputation",
+   "c9-topup",
+   "c7-ebike",
+   "c8-nickname"
+  ],
+  "count": 5
+ },
+ {
+  "id": "L046",
+  "who": "林小满",
+  "roleKey": "party-c7-basketball-a",
+  "text": "对被告出示的赛前安全教育记录，我方对关联性有异议：该记录至多说明学校组织过安全教育，不能证明周子航在具体动作上没有过错，与\"是否推人\"这一待证事实没有关联。",
+  "chars": 78,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L047",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "下面由原告方出示证据。",
+  "chars": 11,
+  "cases": [
+   "c7-basketball",
+   "c8-reputation",
+   "c9-topup",
+   "c7-ebike",
+   "c8-nickname"
+  ],
+  "count": 5
+ },
+ {
+  "id": "L048",
+  "who": "林小满",
+  "roleKey": "party-c7-basketball-a",
+  "text": "我方出示两组关键证据：证二，诊断证明与费用清单，证明骨折伤情与医疗费 12,360 元；证五，赛后聊天记录，周子航自认\"冲得有点猛、没收住\"，这是对动作失控的自认。证四同学证言也能证明他的手接触了林小满的背部。",
+  "chars": 105,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L226",
+  "who": "周子航",
+  "roleKey": "party-c7-basketball-b",
+  "text": "对证五聊天记录，我方对证明力有异议：我说的是“冲得有点猛”，紧接着就说“但我真没推他”。“冲得猛”不等于推人，也不等于重大过失，该记录不能单独证明侵权。",
+  "chars": 76,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L227",
+  "who": "周子航",
+  "roleKey": "party-c7-basketball-b",
+  "text": "当时球弹到我们中间，我们几乎同时起跳，我手臂向上伸，落地后才发现他摔了。我从小学开始打球，知道篮球有身体接触，也接受这种正常的对抗风险。",
+  "chars": 68,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L228",
+  "who": "周子航",
+  "roleKey": "party-c7-basketball-b",
+  "text": "医疗费的具体构成我不清楚，票据是原告单方提供的。我方认为应当逐项审查必要性和关联性，比如护理费、营养费是否有医嘱支持。",
+  "chars": 59,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L049",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "法庭调查结束，现在进行法庭辩论。被告方先发表辩论意见。",
+  "chars": 27,
+  "cases": [
+   "c7-basketball",
+   "c8-reputation",
+   "c9-topup",
+   "c7-ebike",
+   "c8-nickname"
+  ],
+  "count": 5
+ },
+ {
+  "id": "L229",
+  "who": "周子航",
+  "roleKey": "party-c7-basketball-b",
+  "text": "接触不等于推人，冲劲大也不等于重大过失。监控显示我手臂向上、两人同时起跳，证人明确说“是不是推，看不清”。林小满自愿参赛，就应当预见篮球的固有风险。依据民法典第一千一百七十六条，我没有故意或重大过失，不应承担侵权责任。",
+  "chars": 109,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L050",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "下面由原告方发表辩论意见。",
+  "chars": 13,
+  "cases": [
+   "c7-basketball",
+   "c8-reputation",
+   "c9-topup",
+   "c7-ebike",
+   "c8-nickname"
+  ],
+  "count": 5
+ },
+ {
+  "id": "L051",
+  "who": "林小满",
+  "roleKey": "party-c7-basketball-a",
+  "text": "审判长，对方说篮球有风险，但自甘风险只保护正常对抗，不保护超出规则的冲撞。聊天记录里周子航自己说\"冲得有点猛、没收住\"，说明他意识到动作失控；证人又看到他的手接触到林小满背部。正是这股侧向力量让林小满在空中失去平衡、落地骨折。被告至少存在重大过失，应当承担赔偿责任。医疗费有票据、与伤情对应，护理、交通等支出愿意依法核定。",
+  "chars": 161,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L230",
+  "who": "周子航",
+  "roleKey": "party-c7-basketball-b",
+  "text": "对方强调我“没收住”，但那句话恰恰说明我在正常发力争球，不是故意冲人。真正的争抢不可能完全没有身体接触，请法庭区分“对抗”与“侵权”。",
+  "chars": 67,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L052",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "被告周子航，请作最后陈述。",
+  "chars": 13,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L231",
+  "who": "周子航",
+  "roleKey": "party-c7-basketball-b",
+  "text": "我尊重林小满的伤痛，但不能因为一次正常争抢就让参赛者承担无限责任。恳请法庭依据自甘风险规则，驳回原告的诉讼请求。",
+  "chars": 56,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L053",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在由原告方作最后陈述。",
+  "chars": 12,
+  "cases": [
+   "c7-basketball",
+   "c8-reputation",
+   "c9-topup",
+   "c7-ebike",
+   "c8-nickname"
+  ],
+  "count": 5
+ },
+ {
+  "id": "L054",
+  "who": "林小满",
+  "roleKey": "party-c7-basketball-a",
+  "text": "审判长，受伤的不是一个抽象的\"风险\"，而是一个十三岁孩子的左手。被告的动作已经超出正常篮板争抢，事后也承认失控。恳请法庭依法支持原告的赔偿请求。",
+  "chars": 72,
+  "cases": [
+   "c7-basketball"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L195",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "本庭今天依法不公开审理被告人赵某敲诈勒索罪一案。合议庭由三人组成，书记员担任记录，双方当事人及其法定代理人均已到庭核对身份，诉讼权利已书面告知。",
+  "chars": 72,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L232",
+  "who": "小杰",
+  "roleKey": "party-c7-extort-a",
+  "text": "审判长，我不申请回避。",
+  "chars": 11,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L056",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在由被害人小杰就案件事实进行陈述。",
+  "chars": 18,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L057",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "请围绕案件经过、你的损失与请求展开。",
+  "chars": 18,
+  "cases": [
+   "c7-extort",
+   "c8-fraud",
+   "c9-selfdefense",
+   "c7-card"
+  ],
+  "count": 4
+ },
+ {
+  "id": "L233",
+  "who": "小杰",
+  "roleKey": "party-c7-extort-a",
+  "text": "审判长，从三月起赵某多次在校外巷口拦住我，说“不给钱就让你在学校待不下去”，还说出我班级。我很害怕，分五次转给他三千二百元，后来不敢走那条路。",
+  "chars": 71,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L058",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在由被告人赵某就起诉书指控的事实进行陈述。",
+  "chars": 22,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L204",
+  "who": "辩护人",
+  "roleKey": "attorney",
+  "text": "审判长，我是被告人赵某的辩护人，现发表辩护意见。",
+  "chars": 24,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L060",
+  "who": "赵某",
+  "roleKey": "party-c7-extort-b",
+  "text": "审判长，我承认五次向小杰要钱，一共 3200 元。我当时手头紧，就找他要。我说过\"不给就让你在学校待不下去\"这样的话，这是我不对。但我当时心里想的是\"借\"，以后会还给他。",
+  "chars": 85,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L061",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "本庭归纳本案争议焦点如下：（一）赵某的行为是借款还是敲诈勒索？是否具有非法占有目的？（二）言语威胁与被害人交付财物之间是否存在因果关系？（三）赵某已满十六周岁不满十八周岁，退赔、谅解、认罪认罚等情节对量刑有何影响？法庭调查和辩论将围绕上述焦点进行。",
+  "chars": 124,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L196",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在进行举证质证。被害人方，请出示你方的证据。",
+  "chars": 23,
+  "cases": [
+   "c7-extort",
+   "c8-fraud",
+   "c9-selfdefense",
+   "c7-card"
+  ],
+  "count": 4
+ },
+ {
+  "id": "L234",
+  "who": "小杰",
+  "roleKey": "party-c7-extort-a",
+  "text": "证一，微信转账记录，五次共三千二百元，都在放学后半小时内；证三，同学证言，两次看到他在巷口拦我；证二，我的陈述，说明他威胁的原话和我当时的害怕。",
+  "chars": 72,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L064",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "下面由被告人方对你方提交的证据发表质证意见。",
+  "chars": 22,
+  "cases": [
+   "c7-extort",
+   "c8-fraud",
+   "c9-selfdefense",
+   "c7-card"
+  ],
+  "count": 4
+ },
+ {
+  "id": "L065",
+  "who": "赵某",
+  "roleKey": "party-c7-extort-b",
+  "text": "关于\"借款\"：我承认没有写借条，也没有说什么时候还。但我跟小杰是认识的，我当时确实打算以后零花钱多了还他。我知道我说话的方式让他害怕，这不是借钱该有的样子，我承认这一点。",
+  "chars": 85,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L066",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "下面由被告人方出示证据。",
+  "chars": 12,
+  "cases": [
+   "c7-extort",
+   "c8-fraud",
+   "c9-selfdefense",
+   "c7-card"
+  ],
+  "count": 4
+ },
+ {
+  "id": "L067",
+  "who": "赵某",
+  "roleKey": "party-c7-extort-b",
+  "text": "我方提交三组证据：证五，退赔凭证与谅解书，案发后我家属已经把 3200 元全部退还，小杰和我他的监护人都出了谅解书；证六，我的年龄证明和在校表现材料，我今年 17 岁，是在校学生，第一次犯这种事；我到案后如实说了所有事情，愿意认罪认罚。",
+  "chars": 118,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L235",
+  "who": "小杰",
+  "roleKey": "party-c7-extort-a",
+  "text": "他说“只是借”。可借款为什么没有借条、没约定还款时间、一次都没还？为什么专挑没监控的巷口、我说要告诉老师他就换个地方堵我？这不是借款。",
+  "chars": 67,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L068",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "第1问：赵某第一次向你要钱时，具体说了什么？你为什么给他钱？",
+  "chars": 30,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L236",
+  "who": "小杰",
+  "roleKey": "party-c7-extort-a",
+  "text": "第一次他拦住我说“不给钱就让你在学校待不下去”，还说出我班级。我当时怕他在学校找我麻烦，就转了钱，回家也不敢跟爸妈说。",
+  "chars": 59,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L069",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "第2问：他说过是\"借\"吗？有没有写借条、约定还款时间？",
+  "chars": 27,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L237",
+  "who": "小杰",
+  "roleKey": "party-c7-extort-a",
+  "text": "他从没写过借条，也没说什么时候还，一次都没还过。他后来说“算我借的”，是在我转了几次之后才说的。",
+  "chars": 48,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L070",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "法庭调查结束，现在进行法庭辩论。被害人方先发表辩论意见。",
+  "chars": 28,
+  "cases": [
+   "c7-extort",
+   "c8-fraud",
+   "c9-selfdefense",
+   "c7-card"
+  ],
+  "count": 4
+ },
+ {
+  "id": "L238",
+  "who": "小杰",
+  "roleKey": "party-c7-extort-a",
+  "text": "敲诈勒索不要求动手。他比我高一个头、知道我班级、专挑放学没人的时候，用“让你在学校待不下去”让我害怕；我因为害怕才给钱。威胁、恐惧、交付财物三者连在一起，非法占有目的很明显。",
+  "chars": 87,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L071",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "下面由被告人方发表辩论意见。",
+  "chars": 14,
+  "cases": [
+   "c7-extort",
+   "c8-fraud",
+   "c9-selfdefense",
+   "c7-card"
+  ],
+  "count": 4
+ },
+ {
+  "id": "L072",
+  "who": "赵某",
+  "roleKey": "party-c7-extort-b",
+  "text": "审判长，我方认为：第一，我没有动手，没有对小杰的身体造成任何伤害；第二，我是初犯，在校学生，之前没有受过任何处分；第三，家属已经全额退赔，小杰也出具了谅解书；第四，我到案后如实供述，愿意认罪认罚。根据刑法第十七条，未成年人应当从轻或者减轻处罚。恳请法庭对我从宽处理，给我一次改过的机会。",
+  "chars": 143,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L239",
+  "who": "小杰",
+  "roleKey": "party-c7-extort-a",
+  "text": "对方说“没有造成身体伤害”，但敲诈勒索侵犯的是财产和意志自由，不是身体健康。我没有受伤，恰恰说明我是被吓住的，而不是被打服的。",
+  "chars": 63,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L073",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "被害人小杰，请作最后陈述。",
+  "chars": 13,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L240",
+  "who": "小杰",
+  "roleKey": "party-c7-extort-a",
+  "text": "他妈妈把钱退了，他也道了歉，我写了谅解书。但我现在还是不太敢走那条路。希望法庭依法处理，也让他以后不要再吓唬别人。",
+  "chars": 57,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L074",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在由被告人方作最后陈述。",
+  "chars": 13,
+  "cases": [
+   "c7-extort",
+   "c8-fraud",
+   "c9-selfdefense",
+   "c7-card"
+  ],
+  "count": 4
+ },
+ {
+  "id": "L075",
+  "who": "赵某",
+  "roleKey": "party-c7-extort-b",
+  "text": "审判长，我知道错了。我不该用那种话去吓唬比我小的同学，让他两个多月不敢走回家的路。我对不起小杰。我已经让家里把钱全部退了，也当面给他道了歉。我保证以后再也不做这种事，恳请法庭从轻处理。",
+  "chars": 92,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L076",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在宣判。本院认为：关于定罪：赵某以非法占有为目的，五次以言语威胁索取小杰财物共计 3200 元，多次敲诈勒索，其行为构成敲诈勒索罪（刑法第二百七十四条）。所谓\"借款\"没有借条、没有还款约定、没有还款行为，不能否定非法占有目的。 关于因果关系：小杰因恐惧而交付财物，同学证言印证其\"绕路、不敢走\"的状态，威胁与取财之间具有因果关系。敲诈勒索不要求暴力，言语威胁足以构成。 关于责任年龄：赵某已满十六周岁，应当负刑事责任（第十七条）；其系未成年人，依法应当从轻或者减轻处罚。 关于量刑：赵某系未成年人、初犯、在校学生，退赔全部损失并取得谅解，认罪认罚（刑事诉讼法第十五条），综合其悔罪表现，适用缓刑不致再危害社会，依法宣告缓刑（第七十二条）。依照相关法律规定，判决如下——被告人赵某犯敲诈勒索罪，判处有期徒刑八个月，缓刑一年，并处罚金 3000 元。",
+  "chars": 374,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L077",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "如不服本判决，可在接到判决书的第二日起十日内提出上诉。现在闭庭。",
+  "chars": 32,
+  "cases": [
+   "c7-extort",
+   "c8-fraud",
+   "c9-selfdefense",
+   "c7-card"
+  ],
+  "count": 8
+ },
+ {
+  "id": "L241",
+  "who": "赵某",
+  "roleKey": "party-c7-extort-b",
+  "text": "审判长，我不申请回避。",
+  "chars": 11,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L079",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "被告人赵某，现在由你就起诉书指控的事实进行陈述。你可以承认，也可以提出异议，但必须如实陈述。",
+  "chars": 46,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L080",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "请就起诉书指控的事实作出说明，可以承认、否认或提出异议。",
+  "chars": 28,
+  "cases": [
+   "c7-extort",
+   "c8-fraud",
+   "c9-selfdefense",
+   "c7-card"
+  ],
+  "count": 4
+ },
+ {
+  "id": "L242",
+  "who": "赵某",
+  "roleKey": "party-c7-extort-b",
+  "text": "审判长，我承认五次向小杰要钱，一共三千二百元，也承认说过“不给就让你在学校待不下去”这样的话，这是我不对。我当时手头紧，心里想的是借，以后会还。",
+  "chars": 72,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L081",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在由被害人小杰就案件事实陈述意见。",
+  "chars": 18,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L205",
+  "who": "诉讼代理人",
+  "roleKey": "attorney",
+  "text": "审判长，我是被害人小杰的诉讼代理人，现发表代理意见。",
+  "chars": 26,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L083",
+  "who": "小杰",
+  "roleKey": "party-c7-extort-a",
+  "text": "审判长，我要向法庭说明：2026 年 3 月起，赵某多次在校外巷口拦住我，说\"不给钱就让你在学校待不下去\"，还说我班级，让我小心点。我很害怕，怕他在学校找我麻烦，就分五次转给他 3200 元。我后来不敢走那条路，也不敢告诉爸妈。",
+  "chars": 114,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L197",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在进行举证质证。被告人方，请出示你方的证据。",
+  "chars": 23,
+  "cases": [
+   "c7-extort",
+   "c8-fraud",
+   "c9-selfdefense",
+   "c7-card"
+  ],
+  "count": 4
+ },
+ {
+  "id": "L243",
+  "who": "赵某",
+  "roleKey": "party-c7-extort-b",
+  "text": "证五，退赔凭证与谅解书，我家属已把三千二百元全部退还，小杰出具了谅解书；证六，年龄证明与在校表现材料，我案发时十七岁、在校学生、初犯；我到案后如实供述，愿意认罪认罚。",
+  "chars": 83,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L086",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "下面由被害人方对你方提交的证据发表质证意见。",
+  "chars": 22,
+  "cases": [
+   "c7-extort",
+   "c8-fraud",
+   "c9-selfdefense",
+   "c7-card"
+  ],
+  "count": 4
+ },
+ {
+  "id": "L087",
+  "who": "小杰",
+  "roleKey": "party-c7-extort-a",
+  "text": "他说\"只是借\"。如果是借，为什么不敢跟老师和家长说？为什么每次都堵在巷口、选没有监控的地方？为什么我提过一次\"要告诉老师\"，他第二天就换了个地方堵我？这不是借，是威胁。",
+  "chars": 84,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L088",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "下面由被害人方出示证据。",
+  "chars": 12,
+  "cases": [
+   "c7-extort",
+   "c8-fraud",
+   "c9-selfdefense",
+   "c7-card"
+  ],
+  "count": 4
+ },
+ {
+  "id": "L089",
+  "who": "小杰",
+  "roleKey": "party-c7-extort-a",
+  "text": "我的微信转账记录可以查：五次，一共 3200 元，都是放学后转的。我们班同学也看到过两次他拦着我。他说过\"算我借的\"，但没有借条，没说什么时候还，一次都没还过。",
+  "chars": 80,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L244",
+  "who": "赵某",
+  "roleKey": "party-c7-extort-b",
+  "text": "对被害人的陈述，我认为有些细节夸大了：我没有五次都在同一个地方堵他，也没有说过“弄死你”这类话。转账确实是我收的，但我没有动手，也没有伤害他的身体。",
+  "chars": 74,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L245",
+  "who": "赵某",
+  "roleKey": "party-c7-extort-b",
+  "text": "第一次我说手头紧，让他借我点钱，他犹豫，我就说了“不给钱就让你在学校待不下去”。现在我知道这句话有多吓人。",
+  "chars": 53,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L246",
+  "who": "赵某",
+  "roleKey": "party-c7-extort-b",
+  "text": "没有写借条，也没约定什么时候还，一次都没还过。我当时想的是以后零花钱多了再还，但这确实不像借。",
+  "chars": 47,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L090",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "法庭调查结束，现在进行法庭辩论。被告人方先发表辩论意见。",
+  "chars": 28,
+  "cases": [
+   "c7-extort",
+   "c8-fraud",
+   "c9-selfdefense",
+   "c7-card"
+  ],
+  "count": 4
+ },
+ {
+  "id": "L247",
+  "who": "赵某",
+  "roleKey": "party-c7-extort-b",
+  "text": "我认罪。请法庭考虑：我是初犯、在校学生，之前没有受过处分；家属已全额退赔，小杰也谅解了我；我到案后如实供述、认罪认罚。依据刑法第十七条，未成年人应当从轻或者减轻处罚。",
+  "chars": 83,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L091",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "下面由被害人方发表辩论意见。",
+  "chars": 14,
+  "cases": [
+   "c7-extort",
+   "c8-fraud",
+   "c9-selfdefense",
+   "c7-card"
+  ],
+  "count": 4
+ },
+ {
+  "id": "L092",
+  "who": "小杰",
+  "roleKey": "party-c7-extort-a",
+  "text": "审判长，我没有被动手打过，但他不用动手。他比我高一个头，知道我班级，每次都挑放学没人注意的时候。我是因为害怕才给钱的，不是因为愿意借。他威胁我、我害怕、我给钱，这三件事是连在一起的。",
+  "chars": 91,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L248",
+  "who": "赵某",
+  "roleKey": "party-c7-extort-b",
+  "text": "对方说我是“威胁”。我不否认说过那样的话，但我没有动手，也没有找人堵他。我的错在嘴上，我愿意为这句话承担责任。",
+  "chars": 55,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L093",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "被告人赵某，依照法律规定，你有最后陈述的权利。你可以就案件事实、自己的认识以及对处理的请求作最后陈述。",
+  "chars": 51,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L249",
+  "who": "赵某",
+  "roleKey": "party-c7-extort-b",
+  "text": "我知道错了。我不该用那种话吓唬比我小的同学，让他两个多月不敢走回家的路。我对不起小杰，钱已经全部退了，也当面道了歉。恳请法庭从轻处理。",
+  "chars": 67,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L094",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在由被害人方作最后陈述。",
+  "chars": 13,
+  "cases": [
+   "c7-extort",
+   "c8-fraud",
+   "c9-selfdefense",
+   "c7-card"
+  ],
+  "count": 4
+ },
+ {
+  "id": "L095",
+  "who": "小杰",
+  "roleKey": "party-c7-extort-a",
+  "text": "审判长，他妈妈把钱退了，他也当面道歉了，我写了谅解书。但我现在还是不太敢走那条路。我希望法庭依法处理这件事，也希望他以后不要再吓唬别人。",
+  "chars": 68,
+  "cases": [
+   "c7-extort"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L198",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "本庭今天依法公开审理原告苏禾与被告陆一鸣名誉权纠纷一案。合议庭由三人组成，书记员担任记录，双方当事人及其法定代理人均已到庭核对身份，诉讼权利已书面告知。",
+  "chars": 76,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L250",
+  "who": "苏禾",
+  "roleKey": "party-c8-reputation-a",
+  "text": "审判长，我不申请回避。",
+  "chars": 11,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L097",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在由原告苏禾陈述诉讼请求及事实理由。",
+  "chars": 19,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L251",
+  "who": "苏禾",
+  "roleKey": "party-c8-reputation-a",
+  "text": "审判长，我方请求判令被告删除视频、书面赔礼道歉，并赔偿心理治疗费用和精神损害抚慰金。他配文写“某中学苏某长期偷拿同学东西”，画面是我的背影，同学一眼就认出；视频转发六百多次，评论区大量辱骂。",
+  "chars": 95,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L098",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在由被告陆一鸣进行答辩。",
+  "chars": 13,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L206",
+  "who": "委托诉讼代理人",
+  "roleKey": "attorney",
+  "text": "审判长，我是被告陆一鸣的委托诉讼代理人，现就本案发表答辩意见。",
+  "chars": 31,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L099",
+  "who": "陆一鸣",
+  "roleKey": "party-c8-reputation-b",
+  "text": "审判长，被告承认发布视频的行为不当，也愿意再次向苏禾道歉。但请法庭考虑几个情节：视频没有写全名，画面是模糊背影；陆一鸣是未成年人，一时冲动开玩笑，并非蓄意侮辱；视频当晚删除，平台也及时下架，他本人写了道歉信。一万元精神损害赔偿明显过高，请求依法降低赔偿数额。",
+  "chars": 129,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L100",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "本庭归纳本案争议焦点如下：（一）视频未写全名、画面为背影，能否识别指向苏禾？内容失实是否构成名誉权侵权？（二）苏禾的失眠、焦虑、拒学是否达到\"严重精神损害\"？赔偿数额如何确定？（三）陆一鸣系未成年人，赔偿责任由谁承担？平台已及时下架，是否需要担责？法庭调查和辩论将围绕上述焦点进行。",
+  "chars": 141,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L252",
+  "who": "苏禾",
+  "roleKey": "party-c8-reputation-a",
+  "text": "证二，学校调查记录，证明“偷拿东西”是编造的；证一，视频截图与账号信息，证明内容指向我、转发六百余次；证三，心理门诊记录，证明我失眠、焦虑、请假两周；证六同学证言还能证明有人当面喊我“小偷”。",
+  "chars": 96,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L102",
+  "who": "陆一鸣",
+  "roleKey": "party-c8-reputation-b",
+  "text": "对原告出示的截图，我方提请法庭核对原始发布页面与完整内容，防止剪辑断章取义。对学校调查记录，其不是司法机关认定，但对\"内容系编造\"这一节被告并不否认。对心理门诊记录，焦虑可能由学业、人际等多方面因素造成，不能全部归因于一条视频。",
+  "chars": 114,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L103",
+  "who": "陆一鸣",
+  "roleKey": "party-c8-reputation-b",
+  "text": "我方出示两组证据：证四，道歉聊天记录，证明陆一鸣当晚就承认错误并删除视频；证五，平台投诉处理记录，证明平台十八小时内下架并对账号限流，损害没有因平台不作为而扩大。",
+  "chars": 81,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L253",
+  "who": "苏禾",
+  "roleKey": "party-c8-reputation-a",
+  "text": "对证四道歉记录，我方对证明目的有异议：道歉恰恰证明内容是他编的；对证五平台处理记录，平台下架只说明平台尽到义务，不能免除发布者的侵权责任。",
+  "chars": 69,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L104",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "第1问：学校是否调查过\"偷拿东西\"的说法？调查结果如何？",
+  "chars": 28,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L254",
+  "who": "苏禾",
+  "roleKey": "party-c8-reputation-a",
+  "text": "学校查了班级物品登记和走廊监控，没有发现我拿过任何东西；陆一鸣在谈话中也承认“内容是我随手编的”。",
+  "chars": 49,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L105",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "第2问：视频传播范围有多大？苏禾那段时间状态怎么样？",
+  "chars": 26,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L255",
+  "who": "苏禾",
+  "roleKey": "party-c8-reputation-a",
+  "text": "视频转发六百多次、评论两百多条，有外班同学当面喊我“小偷”。那段时间我晚上睡不着、反复哭，不敢去学校，心理中心诊断是焦虑状态，建议休息两周。",
+  "chars": 70,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L256",
+  "who": "苏禾",
+  "roleKey": "party-c8-reputation-a",
+  "text": "“开玩笑”不是侵权的挡箭牌。名誉侵权不看有没有写全名，而看内容是否失实、能否被识别、是否造成社会评价降低。“某中学苏某”加背影，同班同学都能认出；六百次转发让“小偷”的标签跟着我。删除只影响责任方式，不能否认侵权已经发生。",
+  "chars": 111,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L106",
+  "who": "陆一鸣",
+  "roleKey": "party-c8-reputation-b",
+  "text": "审判长，被告并不否认内容失实，也愿意道歉。但认定侵权与确定赔偿还要看指向性与后果：普通人难以从模糊背影确认身份；未成年人一时冲动，没有侮辱的故意；平台及时处理，避免了损害扩大。我方同意书面道歉，范围应与传播范围相当。苏禾的焦虑不能全部归因于视频，恳请将精神损害抚慰金调整到合理范围。",
+  "chars": 141,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L257",
+  "who": "苏禾",
+  "roleKey": "party-c8-reputation-a",
+  "text": "对方说焦虑可能来自学业压力，但时间点很清楚：视频发布前我没有就诊记录，视频传开后我才失眠、拒学，心理门诊也写明诱因。这个因果不能靠猜测推翻。",
+  "chars": 70,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L107",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "原告苏禾，请作最后陈述。",
+  "chars": 12,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L258",
+  "who": "苏禾",
+  "roleKey": "party-c8-reputation-a",
+  "text": "一条随手编造的视频，可能成为别人几个月的噩梦。希望法庭不仅给我一个公道，也让每个同学明白：网络表达有边界，玩笑不能越过他人的权利。",
+  "chars": 65,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L108",
+  "who": "陆一鸣",
+  "roleKey": "party-c8-reputation-b",
+  "text": "审判长，被告想当面向苏禾说一声对不起。我们愿意承担合理的治疗费用，也希望法庭给一个未成年人改过的机会，合理确定赔偿数额。",
+  "chars": 60,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L109",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在宣判。本院认为：关于侵权构成：视频内容失实，配文\"某中学苏某\"与背影足以让同学识别苏禾，转发 600 余次并引发辱骂，属于以诽谤方式侵害名誉权（第一千零二十四条）；\"开玩笑\"与事后删除不影响侵权成立。 关于损害后果：苏禾出现焦虑状态、拒学两周，有心理门诊记录佐证，损害真实存在；精神损害赔偿应与后果相当，全额一万元的请求不予支持。 关于责任主体：陆一鸣系限制民事行为能力人，由其监护人承担侵权责任（第一千一百八十八条）；其及时删除、道歉等情节在责任方式与赔偿数额上酌情考虑。 关于平台责任：平台接到投诉后 18 小时内下架并限流，已尽到通知—删除义务（第一千一百九十四条），不承担连带责任。依照相关法律规定，判决如下——被告陆一鸣的行为构成名誉权侵权；判令其监护人代为书面赔礼道歉，并在原发布平台澄清事实，赔偿心理治疗费等合理费用及精神损害抚慰金共计 3000 元；驳回原告过高部分的诉讼请求，平台不承担责任。",
+  "chars": 407,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L259",
+  "who": "陆一鸣",
+  "roleKey": "party-c8-reputation-b",
+  "text": "审判长，我不申请回避。",
+  "chars": 11,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L111",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在由被告陆一鸣进行答辩。你可以承认、部分承认或者否认原告的诉讼请求。",
+  "chars": 35,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L260",
+  "who": "陆一鸣",
+  "roleKey": "party-c8-reputation-b",
+  "text": "审判长，我承认发布视频的行为不当，愿意再次向苏禾道歉。但视频没有写全名、画面是模糊背影，我是一时冲动开玩笑，不是蓄意侮辱；当晚就删了，也写了道歉信。一万元精神损害赔偿明显过高，请求依法降低。",
+  "chars": 95,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L207",
+  "who": "委托诉讼代理人",
+  "roleKey": "attorney",
+  "text": "审判长，我是原告苏禾的委托诉讼代理人，现就本案发表代理意见。",
+  "chars": 30,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L112",
+  "who": "苏禾",
+  "roleKey": "party-c8-reputation-a",
+  "text": "审判长，我方请求判令被告删除视频、在原平台和班级范围内书面赔礼道歉，并赔偿心理治疗费用和精神损害抚慰金。第一，陆一鸣捏造\"长期偷拿同学东西\"的事实，配文直接写\"某中学苏某\"，画面是苏禾的背影，同学一眼就能认出。第二，视频被转发六百多次，评论区出现大量辱骂，有同学当面喊她\"小偷\"。第三，苏禾因此失眠、焦虑，接受心理治疗并请假两周。这已构成名誉权侵权，并造成严重精神损害。",
+  "chars": 185,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L261",
+  "who": "陆一鸣",
+  "roleKey": "party-c8-reputation-b",
+  "text": "证四，道歉聊天记录，证明我当晚就承认错误、删除视频；证五，平台投诉处理记录，证明平台十八小时内下架限流，损害没有因平台不作为而扩大。",
+  "chars": 66,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L114",
+  "who": "苏禾",
+  "roleKey": "party-c8-reputation-a",
+  "text": "对被告出示的道歉聊天记录与平台处理记录，我方对证明目的有异议：道歉恰恰证明内容系其编造；平台及时下架只能说明平台尽到义务，不能免除发布者的侵权责任。对\"苏禾正常参加校运会\"的证言，一次活动不能否定此前持续的失眠与拒学，与\"损害是否严重\"关联不足。",
+  "chars": 123,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L115",
+  "who": "苏禾",
+  "roleKey": "party-c8-reputation-a",
+  "text": "我方出示三组证据：证一，视频截图与账号信息，证明内容指向苏禾且已大范围传播；证二，学校调查记录，证明\"偷拿东西\"纯属捏造；证三，心理门诊记录，证明焦虑状态与两周休养建议。同学证言还能印证社会评价降低与拒学后果。",
+  "chars": 105,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L262",
+  "who": "陆一鸣",
+  "roleKey": "party-c8-reputation-b",
+  "text": "对证一截图，我方提请法庭核对原始发布页面与完整内容，防止剪辑断章取义；对证二学校调查记录，它不是司法认定，但对“内容系编造”这一节我并不否认。",
+  "chars": 71,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L263",
+  "who": "陆一鸣",
+  "roleKey": "party-c8-reputation-b",
+  "text": "学校查过，没发现苏禾拿东西。我在谈话时也说了，内容是随手编的，我没想到会传这么大。",
+  "chars": 41,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L264",
+  "who": "陆一鸣",
+  "roleKey": "party-c8-reputation-b",
+  "text": "视频转发六百多次、评论两百多条，这个我没有异议。她不来上学、去看心理门诊，我也是后来才知道的。",
+  "chars": 47,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L265",
+  "who": "陆一鸣",
+  "roleKey": "party-c8-reputation-b",
+  "text": "我不否认内容失实，也愿意道歉。但认定侵权和确定赔偿还要看指向性与后果：模糊背影，普通人难以确认身份；我是未成年人、一时冲动，没有侮辱的故意；平台及时处理，避免了损害扩大。赔偿应当与后果相当。",
+  "chars": 95,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L116",
+  "who": "苏禾",
+  "roleKey": "party-c8-reputation-a",
+  "text": "审判长，\"开玩笑\"不是侵权的挡箭牌。名誉侵权不看有没有写全名，而看内容是否失实、能否让他人识别、是否造成社会评价降低。\"某中学苏某\"加背影，同班同学都能认出；六百次转发、评论区辱骂，让\"小偷\"的标签跟着她。删除只能影响责任方式，不能否认侵权已经发生。精神损害有门诊记录、有请假事实，并非\"心情不好\"。",
+  "chars": 150,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L266",
+  "who": "陆一鸣",
+  "roleKey": "party-c8-reputation-b",
+  "text": "对方说“道歉证明我编造”，我承认编造，也愿意承担后果。但责任方式应当是道歉加合理赔偿，而不是用一万元来惩罚一句冲动的话。",
+  "chars": 60,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L117",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "被告陆一鸣，请作最后陈述。",
+  "chars": 13,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L267",
+  "who": "陆一鸣",
+  "roleKey": "party-c8-reputation-b",
+  "text": "我想当面向苏禾说一声对不起。我愿意承担合理的治疗费用，也希望法庭给我一个改过的机会，合理确定赔偿数额。",
+  "chars": 51,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L118",
+  "who": "苏禾",
+  "roleKey": "party-c8-reputation-a",
+  "text": "审判长，一条随手编造的视频，可能成为别人几个月的噩梦。我们希望法庭不仅给苏禾一个公道，也让每个同学明白：网络表达有边界，玩笑不能越过他人的权利。恳请支持原告的诉讼请求。",
+  "chars": 84,
+  "cases": [
+   "c8-reputation"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L199",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "本庭今天依法不公开审理被告人周某诈骗罪一案。合议庭由三人组成，书记员担任记录，双方当事人及其法定代理人均已到庭核对身份，诉讼权利已书面告知。",
+  "chars": 70,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L268",
+  "who": "小凯",
+  "roleKey": "party-c8-fraud-a",
+  "text": "审判长，我不申请回避。",
+  "chars": 11,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L120",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在由被害人小凯就案件事实进行陈述。",
+  "chars": 18,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L269",
+  "who": "小凯",
+  "roleKey": "party-c8-fraud-a",
+  "text": "审判长，周某在游戏群说“全皮肤账号急出八千，走客服担保”，还发了账号截图。我信了，先转四千定金，他又说账号冻结要四千解冻费。我付完，他十分钟后就把我拉黑，账号根本不存在。",
+  "chars": 85,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L121",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在由被告人周某就起诉书指控的事实进行陈述。",
+  "chars": 22,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L208",
+  "who": "辩护人",
+  "roleKey": "attorney",
+  "text": "审判长，我是被告人周某的辩护人，现发表辩护意见。",
+  "chars": 24,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L122",
+  "who": "周某",
+  "roleKey": "party-c8-fraud-b",
+  "text": "审判长，我承认在游戏群发布出售账号的信息，收了小凯 8000 元，账号不存在，截图也是网上找来的。我当时欠着网贷，就想快点弄到钱。我知道这是骗，不是卖。",
+  "chars": 76,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L123",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "本庭归纳本案争议焦点如下：（一）周某没有账号、伪造截图、收款后拉黑，是交易失败还是诈骗？是否具有非法占有目的？（二）小凯基于什么处分了财产？\"虚构事实—错误认识—处分财产\"的链条如何认定？（三）周某已满十六周岁不满十八周岁，全额退赔、取得谅解、认罪认罚对量刑有何影响？法庭调查和辩论将围绕上述焦点进行。",
+  "chars": 151,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L270",
+  "who": "小凯",
+  "roleKey": "party-c8-fraud-a",
+  "text": "证一，聊天记录，他发的假截图、“客服担保”“先付定金”都在；证二，转账记录，两笔共八千元，转账后十分钟被拉黑；证三，账号查询与截图比对，证明账号 ID 不存在、截图是伪造的。",
+  "chars": 87,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L125",
+  "who": "周某",
+  "roleKey": "party-c8-fraud-b",
+  "text": "关于聊天记录，我承认内容属实，不持异议。我当时的想法就是尽快把钱弄到手，根本没有能力交付账号；小凯提出\"上号验\"，我让他先付定金，就是为了拖住他。",
+  "chars": 73,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L126",
+  "who": "周某",
+  "roleKey": "party-c8-fraud-b",
+  "text": "我方提交三组证据：证五，退赔凭证与谅解书，我家属已经把 8000 元全部退还，小凯出具了谅解书；证六，我的年龄证明和在校表现材料，我今年 16 岁，高一学生，第一次犯这种事；我到案后如实交代了全部事实，愿意认罪认罚。",
+  "chars": 108,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L271",
+  "who": "小凯",
+  "roleKey": "party-c8-fraud-a",
+  "text": "他说这是“交易失败”。可交易失败为什么要伪造截图？为什么钱一到手就拉黑、拿去还网贷买装备？“账号冻结要解冻”也是编出来让我再掏四千的由头。",
+  "chars": 69,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L127",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "第1问：你为什么相信对方并转账？转账的经过是怎样的？",
+  "chars": 26,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L272",
+  "who": "小凯",
+  "roleKey": "party-c8-fraud-a",
+  "text": "他发了账号截图，说走“客服担保”，还让我先付四千定金、上号验过再付尾款。我看截图挺真，就信了，先转了四千。",
+  "chars": 53,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L128",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "第2问：被拉黑后你是怎么发现的？账号到底存不存在？",
+  "chars": 25,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L273",
+  "who": "小凯",
+  "roleKey": "party-c8-fraud-a",
+  "text": "我付完第二笔十分钟就被拉黑了。后来公安查过，账号 ID 根本不存在，平台也没有这笔交易记录。",
+  "chars": 46,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L274",
+  "who": "小凯",
+  "roleKey": "party-c8-fraud-a",
+  "text": "我不是因为贪便宜才转钱的，是因为他虚构了账号、伪造了截图、编了“客服担保”和“解冻”。我基于这些错误认识处分了财产，钱一到手他就拉黑。虚构事实、错误认识、处分财产，这条链是完整的。",
+  "chars": 90,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L129",
+  "who": "周某",
+  "roleKey": "party-c8-fraud-b",
+  "text": "审判长，我对定性没有异议，只想就量刑说明几点：第一，我未满十八周岁，依法应当从轻或者减轻处罚；第二，我是初犯、在校学生，此前没有不良记录；第三，家属已经全额退赔，小凯也谅解了我；第四，我如实供述，认罪认罚。恳请法庭给我一次改过的机会。",
+  "chars": 117,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L275",
+  "who": "小凯",
+  "roleKey": "party-c8-fraud-a",
+  "text": "对方强调“钱已经退了”，退款是退赔情节，不能反过来证明当初不是骗。如果退钱就没事，那诈骗都可以先骗后退。",
+  "chars": 52,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L130",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "被害人小凯，请作最后陈述。",
+  "chars": 13,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L276",
+  "who": "小凯",
+  "roleKey": "party-c8-fraud-a",
+  "text": "他家里把钱退了，我也写了谅解书，这个我不否认。但我希望法庭让他明白：屏幕后面是真实的人，骗人是要负法律责任的。",
+  "chars": 55,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L131",
+  "who": "周某",
+  "roleKey": "party-c8-fraud-b",
+  "text": "审判长，我知道错了。我以为隔着屏幕骗钱没人知道，现在明白屏幕后面都是真实的人。我对不起小凯，钱已经全部退还，也当面道了歉。我保证不再犯，恳请法庭从轻处理。",
+  "chars": 77,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L132",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在宣判。本院认为：关于定罪：周某以非法占有为目的，虚构出售游戏账号的事实，使用伪造截图，编造\"定金验号\"\"账号冻结需解冻\"等理由，骗取小凯 8000 元，数额较大，其行为构成诈骗罪（刑法第二百六十六条）。 关于诈骗链条：小凯基于对截图与\"客服担保\"的错误认识分两笔处分财产；周某收款后拉黑并将钱款用于偿还网贷、购买装备，非法占有目的明确，诈骗在取得财物时已经既遂。 关于\"交易失败\"辩解：所售账号自始不存在、截图系伪造，不存在真实交易标的；事后退赔不影响定罪，仅作为量刑情节（刑法第六十四条）。 关于量刑：周某已满十六周岁，应当负刑事责任（第十七条）；其系未成年人、初犯、在校学生，全额退赔并取得谅解，认罪认罚（刑事诉讼法第十五条），依法从轻处罚并适用缓刑。依照相关法律规定，判决如下——被告人周某犯诈骗罪，判处有期徒刑六个月，缓刑一年，并处罚金 5000 元。",
+  "chars": 382,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L277",
+  "who": "周某",
+  "roleKey": "party-c8-fraud-b",
+  "text": "审判长，我不申请回避。",
+  "chars": 11,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L134",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "被告人周某，现在由你就起诉书指控的事实进行陈述。你可以承认，也可以提出异议，但必须如实陈述。",
+  "chars": 46,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L278",
+  "who": "周某",
+  "roleKey": "party-c8-fraud-b",
+  "text": "审判长，我承认在游戏群发布出售账号的信息，收了小凯八千元，账号不存在，截图也是网上找的。我当时欠着网贷，就想快点弄到钱，我知道这是骗，不是卖。",
+  "chars": 71,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L135",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在由被害人小凯就案件事实陈述意见。",
+  "chars": 18,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L209",
+  "who": "诉讼代理人",
+  "roleKey": "attorney",
+  "text": "审判长，我是被害人小凯的诉讼代理人，现发表代理意见。",
+  "chars": 26,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L136",
+  "who": "小凯",
+  "roleKey": "party-c8-fraud-a",
+  "text": "审判长，我要向法庭说明：周某在游戏群说\"全皮肤账号急出 8000，走客服担保\"，还发了账号截图。我问他是不是真的，他让我先付 4000 定金、上号验过再付尾款。我信了，转了 4000；他又说账号被冻结，让我再付 4000 解冻。我付完，他十分钟后就把我拉黑了，账号根本不存在。",
+  "chars": 138,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L279",
+  "who": "周某",
+  "roleKey": "party-c8-fraud-b",
+  "text": "证五，退赔凭证与谅解书，我家属已把八千元全部退还，小凯出具了谅解书；证六，年龄证明与在校表现材料，我案发时十六岁、高一学生、初犯；我到案后如实交代，愿意认罪认罚。",
+  "chars": 81,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L137",
+  "who": "小凯",
+  "roleKey": "party-c8-fraud-a",
+  "text": "他说这是\"交易失败\"。哪有交易失败要伪造截图的？哪有失败就十分钟拉黑、拿了钱去还网贷买装备的？所谓\"账号冻结要解冻\"，也是编出来让我再掏 4000 的由头。",
+  "chars": 78,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L138",
+  "who": "小凯",
+  "roleKey": "party-c8-fraud-a",
+  "text": "我的微信账单里两笔转账都在，备注\"账号款\"，一共 8000 元；聊天记录里他发的截图、说的\"客服担保\"\"先付定金\"都在。公安机关查了，截图是伪造合成的，账号 ID 根本不存在，平台也没有交易记录。",
+  "chars": 98,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L280",
+  "who": "周某",
+  "roleKey": "party-c8-fraud-b",
+  "text": "对聊天记录，我承认内容属实，不持异议。我当时根本没有能力交付账号，让他先付定金，就是为了拖住他。",
+  "chars": 48,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L281",
+  "who": "周某",
+  "roleKey": "party-c8-fraud-b",
+  "text": "我发了从网上找的假截图，说走客服担保，让他先付四千定金。他问能不能上号验，我说先付定金再验。",
+  "chars": 46,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L282",
+  "who": "周某",
+  "roleKey": "party-c8-fraud-b",
+  "text": "我收钱后大约十分钟就把他拉黑了，因为我知道账号根本不存在。八千元一部分还了网贷，一部分买了装备。",
+  "chars": 48,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L283",
+  "who": "周某",
+  "roleKey": "party-c8-fraud-b",
+  "text": "我对定性没有异议，只想就量刑说明：我未满十八周岁，依法应当从轻或者减轻处罚；我是初犯、在校学生；家属已全额退赔、小凯也谅解；我如实供述、认罪认罚。恳请给我一次改过的机会。",
+  "chars": 85,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L139",
+  "who": "小凯",
+  "roleKey": "party-c8-fraud-a",
+  "text": "审判长，我是因为相信截图、相信\"客服担保\"才转账的。他一步一步编：先是假账号，然后是定金验号，再是冻结解冻。钱一到手就拉黑，这不是交易失败，是从头到尾的骗局。现在钱退了，但被骗之后我不敢跟家里说，天天想怎么补上这个窟窿。",
+  "chars": 110,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L284",
+  "who": "周某",
+  "roleKey": "party-c8-fraud-b",
+  "text": "对方说我是有预谋的，我不辩解。但钱我一分没留，全部退了，也当面道了歉。我希望用赔偿和悔改来说明我不是无可救药。",
+  "chars": 55,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L140",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "被告人周某，依照法律规定，你有最后陈述的权利。你可以就案件事实、自己的认识以及对处理的请求作最后陈述。",
+  "chars": 51,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L285",
+  "who": "周某",
+  "roleKey": "party-c8-fraud-b",
+  "text": "我知道错了。我以为隔着屏幕骗钱没人知道，现在明白屏幕后面都是真实的人。我对不起小凯，钱已经全部退还，也当面道了歉。恳请法庭从轻处理。",
+  "chars": 66,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L141",
+  "who": "小凯",
+  "roleKey": "party-c8-fraud-a",
+  "text": "审判长，他家里把钱退了，我也写了谅解书，这个我不否认。但我希望法庭让他明白：屏幕后面是真实的人，骗人是要负法律责任的。",
+  "chars": 59,
+  "cases": [
+   "c8-fraud"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L200",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "本庭今天依法公开审理原告王某与被告游戏平台代理人网络服务合同纠纷一案。合议庭由三人组成，书记员担任记录，双方当事人及其法定代理人均已到庭核对身份，诉讼权利已书面告知。",
+  "chars": 83,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L286",
+  "who": "王某（小宇之母）",
+  "roleKey": "party-c9-topup-a",
+  "text": "审判长，我不申请回避。",
+  "chars": 11,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L143",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在由原告王某（小宇之母）陈述诉讼请求及事实理由。",
+  "chars": 25,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L287",
+  "who": "王某（小宇之母）",
+  "roleKey": "party-c9-topup-a",
+  "text": "审判长，我方请求判令平台返还充值款两万三千一百六十八元。充值人是我十三岁的儿子小宇，属限制民事行为能力人；两个月充值四十七笔、两万三千多元，单笔最高六百四十八元，明显超出他的年龄和智力范围，我也从未同意或追认。",
+  "chars": 105,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L144",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在由被告游戏平台代理人进行答辩。",
+  "chars": 17,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L210",
+  "who": "委托诉讼代理人",
+  "roleKey": "attorney",
+  "text": "审判长，我是被告游戏平台代理人的委托诉讼代理人，现就本案发表答辩意见。",
+  "chars": 35,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L145",
+  "who": "游戏平台代理人",
+  "roleKey": "party-c9-topup-b",
+  "text": "审判长，平台不应承担全额退款责任。第一，账号实名认证为成年人，首次登录通过人脸识别，平台已履行实名审核义务。第二，平台设有夜间休息提醒、充值限额等防沉迷措施，不能要求平台实时监控每一个成年人账号的实际操作者。第三，家长把实名账号和支付密码交给孩子，两个月没有发现 2.3 万元的支出，监护过失明显。根据民法典第一百五十七条，各方都有过错的，应当各自承担相应责任，请求大幅降低退款比例。",
+  "chars": 192,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L146",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "本庭归纳本案争议焦点如下：（一）账号实名认证为成年人，能否证明充值系成年人本人操作？实际行为人如何认定？（二）2.3 万元充值行为是否有效？平台与监护人各自有什么过错？（三）充值款应当全额返还还是按过错分担？比例如何确定？法庭调查和辩论将围绕上述焦点进行。",
+  "chars": 128,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L288",
+  "who": "王某（小宇之母）",
+  "roleKey": "party-c9-topup-a",
+  "text": "证一，充值流水，四十七笔共两万三千一百六十八元，多笔在深夜和上课时段；证二，登录设备与时段记录，与小宇作息重合；证五，家庭监控，直接拍到他拿我的手机在游戏商城操作。三者形成完整证据链。",
+  "chars": 92,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L148",
+  "who": "游戏平台代理人",
+  "roleKey": "party-c9-topup-b",
+  "text": "对原告出示的家庭监控，我方对证明范围有异议：监控只覆盖部分时段，不能证明全部 47 笔都由小宇完成，原告仍应对每一笔充值的实际操作者承担举证责任。对登录设备记录，母亲本人也可能使用同一部手机。",
+  "chars": 96,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L149",
+  "who": "游戏平台代理人",
+  "roleKey": "party-c9-topup-b",
+  "text": "我方出示三组证据：证三，实名认证、首次人脸与夜间提醒记录，证明平台履行了基本审核义务；证六，用户协议，账号仅限实名本人使用、用户应妥善保管支付密码；证一充值流水本身只能证明账号发生充值，不能证明操作者是小宇。",
+  "chars": 104,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L289",
+  "who": "王某（小宇之母）",
+  "roleKey": "party-c9-topup-a",
+  "text": "对证三实名认证与人脸记录，我方对证明目的有异议：注册信息只能证明账号登记在我名下，不能证明四十七笔都是本人操作；免密支付、未逐笔核验，恰恰说明平台无法排除未成年人操作。对证六用户协议，其约定不能对抗未成年人保护的法律规定。",
+  "chars": 111,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L150",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "第1问：后续充值有没有逐笔核验身份？夜间长时间在线有什么措施？",
+  "chars": 31,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L290",
+  "who": "王某（小宇之母）",
+  "roleKey": "party-c9-topup-a",
+  "text": "后续充值都是免密支付，没有逐笔核验身份。孩子连续在线超过三小时，平台只弹过一次提醒，没有强制下线。",
+  "chars": 49,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L151",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "第2问：家长申请退款时平台为什么拒绝？是否愿意在核实范围内退款？",
+  "chars": 32,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L291",
+  "who": "王某（小宇之母）",
+  "roleKey": "party-c9-topup-a",
+  "text": "我发现后第三天就申请退款，提交了户口本、出生证明和充值截图。平台说“无法证明是未成年人操作”，拒绝退款。我愿意配合核实每一笔。",
+  "chars": 63,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L292",
+  "who": "王某（小宇之母）",
+  "roleKey": "party-c9-topup-a",
+  "text": "判断行为效力看实际实施行为的人，不是账号登记在谁名下。一个十三岁的孩子两个月花掉两万三千元，显然与他的年龄、智力不相适应，我从未追认。平台也并非没有责任：免密支付、大额不核验、夜间只提醒一次。家长保管密码确有疏忽，但不能成为拒绝返还的理由。",
+  "chars": 120,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L152",
+  "who": "游戏平台代理人",
+  "roleKey": "party-c9-topup-b",
+  "text": "审判长，平台有合理理由相信消费者是成年人：实名、人脸、成年人账号的常规服务，都符合规定。退一步说，即使认定充值行为无效，也应按第一百五十七条按过错分担——损害主要因监护疏忽造成：账号、密码交给孩子，两个月未发现异常。平台愿意在法院查明事实的基础上承担应有责任，但不应替代监护人履行监护职责。",
+  "chars": 145,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L293",
+  "who": "王某（小宇之母）",
+  "roleKey": "party-c9-topup-a",
+  "text": "对方说平台是“善意相对人”，但善意不能建立在放弃核验之上：四十七笔、深夜连续在线、单笔六百四十八元，这些异常平台后台都看得到。",
+  "chars": 63,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L153",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "原告王某（小宇之母），请作最后陈述。",
+  "chars": 18,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L294",
+  "who": "王某（小宇之母）",
+  "roleKey": "party-c9-topup-a",
+  "text": "两万三千元对普通家庭不是小数目，对一个十三岁的孩子更只是一串数字。我们承认监护有疏忽，但平台不能把防沉迷的责任全部推给家庭。恳请法庭依法保护未成年人。",
+  "chars": 75,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L154",
+  "who": "游戏平台代理人",
+  "roleKey": "party-c9-topup-b",
+  "text": "审判长，本案既关系未成年人保护，也关系网络交易的正常秩序。恳请法庭根据双方过错合理确定退款比例，既保护孩子，也促使平台和家长各自尽到自己的责任。",
+  "chars": 72,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L155",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在宣判。本院认为：关于行为效力：实际充值人为 13 岁的小宇，有充值流水、登录设备时段、家庭监控形成证据链；47 笔、2.3 万元、单笔最高 648 元，明显与其年龄、智力不相适应，且未经法定代理人追认，行为无效（第十九条、第一百四十五条）。 关于平台过错：平台仅首次人脸识别，后续免密支付不逐笔核验，夜间连续在线仅提醒一次，对异常大额充值缺乏有效拦截，防沉迷措施存在不足，应承担主要责任。 关于监护过错：监护人将实名账号与支付密码交给未成年人使用，两个月未发现异常，亦有过错，应自行分担部分损失。 关于返还比例：依照第一百五十七条，行为无效后取得的财产应当返还；综合双方过错程度，酌定平台返还 80%。依照相关法律规定，判决如下——确认涉案 2.3 万元充值行为无效；游戏平台返还充值款的 80%，即 18,534 元；其余损失由监护人自行承担。",
+  "chars": 375,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L295",
+  "who": "游戏平台代理人",
+  "roleKey": "party-c9-topup-b",
+  "text": "审判长，我不申请回避。",
+  "chars": 11,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L157",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在由被告游戏平台代理人进行答辩。你可以承认、部分承认或者否认原告的诉讼请求。",
+  "chars": 39,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L296",
+  "who": "游戏平台代理人",
+  "roleKey": "party-c9-topup-b",
+  "text": "审判长，平台不应承担全额退款责任。账号实名认证为成年人，首次登录通过人脸识别，平台已履行审核义务；平台也设有夜间提醒和充值限额。家长把账号和支付密码交给孩子，两个月没发现两万多元支出，监护过失明显。请求按过错分担，大幅降低退款比例。",
+  "chars": 116,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L211",
+  "who": "委托诉讼代理人",
+  "roleKey": "attorney",
+  "text": "审判长，我是原告王某（小宇之母）的委托诉讼代理人，现就本案发表代理意见。",
+  "chars": 36,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L158",
+  "who": "王某（小宇之母）",
+  "roleKey": "party-c9-topup-a",
+  "text": "审判长，我方请求判令平台返还充值款 23,168 元。第一，充值人是 13 岁的小宇，属于限制民事行为能力人。第二，两个月充值 47 笔、合计 2.3 万元，单笔最高 648 元，多笔发生在深夜和上课时段，明显超出一个 13 岁孩子的年龄和智力范围，也未经母亲同意或追认。第三，根据民法典第十九条、第一百四十五条，该行为无效，平台应当返还取得的财产。",
+  "chars": 175,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L297",
+  "who": "游戏平台代理人",
+  "roleKey": "party-c9-topup-b",
+  "text": "证三，实名认证、首次人脸与夜间提醒记录，证明平台履行了基本审核义务；证六，用户协议，约定账号仅限实名本人使用、用户应妥善保管支付密码；证一充值流水只能证明账号发生充值，不能证明操作者是小宇。",
+  "chars": 95,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L160",
+  "who": "王某（小宇之母）",
+  "roleKey": "party-c9-topup-a",
+  "text": "对平台出示的实名认证与首次人脸记录，我方对证明目的有异议：注册信息只能证明账号登记在母亲名下，不能证明 47 笔充值都由她本人操作。免密支付、未逐笔核验，恰恰说明平台无法排除未成年人操作。对用户协议，其约定不能对抗未成年人保护的法律规定。",
+  "chars": 119,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L161",
+  "who": "王某（小宇之母）",
+  "roleKey": "party-c9-topup-a",
+  "text": "我方出示三组证据：证一，充值流水，47 笔、23,168 元，深夜与上课时段集中；证二，登录设备与时段记录，登录手机与时段和小宇的生活轨迹重合；证五，家庭监控，直接拍到小宇持母亲手机在游戏商城操作。三者形成完整证据链。",
+  "chars": 109,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L298",
+  "who": "游戏平台代理人",
+  "roleKey": "party-c9-topup-b",
+  "text": "对证五家庭监控，我方对证明范围有异议：监控只覆盖部分时段，不能证明四十七笔都由小宇完成；对证二登录设备记录，母亲本人也可能使用同一部手机。",
+  "chars": 69,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L299",
+  "who": "游戏平台代理人",
+  "roleKey": "party-c9-topup-b",
+  "text": "平台对后续充值采用免密支付，没有逐笔核验；夜间连续在线超过三小时会弹出一次休息提醒，但不强制下线。",
+  "chars": 49,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L300",
+  "who": "游戏平台代理人",
+  "roleKey": "party-c9-topup-b",
+  "text": "家长第三天申请退款，平台按流程要求补充材料核实；因无法排除成年人本人操作，未予全额退款。平台愿意在法院查明事实的基础上承担应有责任。",
+  "chars": 66,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L301",
+  "who": "游戏平台代理人",
+  "roleKey": "party-c9-topup-b",
+  "text": "平台有合理理由相信消费者是成年人：实名、人脸、常规服务都符合规定。退一步说，即使认定行为无效，也应按民法典第一百五十七条按过错分担——损害主要因监护疏忽造成：账号、密码交给孩子，两个月未发现异常。",
+  "chars": 98,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L162",
+  "who": "王某（小宇之母）",
+  "roleKey": "party-c9-topup-a",
+  "text": "审判长，判断行为效力看的是实际实施行为的人，而不是账号登记在谁名下。一个 13 岁的孩子，两个月花掉 2.3 万元，这显然不是与他年龄、智力相适应的消费；母亲发现后明确要求退款，从未追认。平台并非没有责任：免密支付、大额不核验、夜间连续在线只提醒一次。家长保管密码确有疏忽，但这不能成为平台拒绝返还的理由，更不能让未成年人承担全部后果。",
+  "chars": 168,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L302",
+  "who": "游戏平台代理人",
+  "roleKey": "party-c9-topup-b",
+  "text": "对“平台防沉迷形同虚设”的说法，我方不能认同：夜间提醒、充值限额、实名认证都已上线；但平台无法实时监控每一个成年人账号屏前坐着谁。",
+  "chars": 65,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L163",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "被告游戏平台代理人，请作最后陈述。",
+  "chars": 17,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L303",
+  "who": "游戏平台代理人",
+  "roleKey": "party-c9-topup-b",
+  "text": "本案既关系未成年人保护，也关系网络交易的正常秩序。恳请法庭根据双方过错合理确定退款比例，既保护孩子，也促使平台和家长各自尽责。",
+  "chars": 63,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L164",
+  "who": "王某（小宇之母）",
+  "roleKey": "party-c9-topup-a",
+  "text": "审判长，2.3 万元对一个普通家庭不是小数目，对一个 13 岁的孩子更只是一串数字。我们承认监护有疏忽，但平台不能把防沉迷的责任全部推给家庭。恳请法庭依法保护未成年人，判令平台返还充值款。",
+  "chars": 94,
+  "cases": [
+   "c9-topup"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L201",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "本庭今天依法不公开审理被告人陈某故意伤害罪一案。合议庭由三人组成，书记员担任记录，双方当事人及其法定代理人均已到庭核对身份，诉讼权利已书面告知。",
+  "chars": 72,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L304",
+  "who": "王某",
+  "roleKey": "party-c9-selfdefense-a",
+  "text": "审判长，我不申请回避。",
+  "chars": 11,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L166",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在由被害人王某就案件事实进行陈述。",
+  "chars": 18,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L305",
+  "who": "王某",
+  "roleKey": "party-c9-selfdefense-a",
+  "text": "审判长，我承认是我先动的手，扇了他一巴掌，这事是我不对。但我扇完没有追着他打，我是说了句气话，他却突然抓起凳子砸我的头。我头皮缝了针，还有轻微颅骨骨折，鉴定是轻伤二级。",
+  "chars": 84,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L167",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在由被告人陈某就起诉书指控的事实进行陈述。",
+  "chars": 22,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L212",
+  "who": "辩护人",
+  "roleKey": "attorney",
+  "text": "审判长，我是被告人陈某的辩护人，现发表辩护意见。",
+  "chars": 24,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L168",
+  "who": "陈某",
+  "roleKey": "party-c9-selfdefense-b",
+  "text": "审判长，我承认凳子是我挥的，人是我伤的，这个我不赖。但请法庭看整个过程：是王某先扇我耳光，又追着我喊\"今天弄死你\"。我一直在后退，退到花坛边已经没路了，才顺手抓起旁边的凳子挥了一下。他倒下后我马上停手，打了 110，还请老师帮忙叫 120。我只是想让他别再打过来。",
+  "chars": 132,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L169",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "本庭归纳本案争议焦点如下：（一）王某先动手并持续追打，不法侵害是否正在进行？（二）陈某持塑料凳击打头部，是否明显超过必要限度？轻伤二级是否属于\"重大损害\"？（三）陈某未成年、事后报警救助并留在现场，对案件处理有何影响？法庭调查和辩论将围绕上述焦点进行。",
+  "chars": 126,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L306",
+  "who": "王某",
+  "roleKey": "party-c9-selfdefense-a",
+  "text": "证二，伤情鉴定意见，头皮裂伤、轻微颅骨骨折，综合评定轻伤二级；证一，操场监控，能看到他持凳挥向我头部；证五，我的陈述，说明当时的情况和我受的伤。",
+  "chars": 72,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L171",
+  "who": "陈某",
+  "roleKey": "party-c9-selfdefense-b",
+  "text": "对王某说\"我扇完没追他\"，我方有异议：监控显示他边追边挥拳，同学和刘老师都听到了\"今天弄死你\"。对伤情鉴定，它只能证明伤害后果，不能证明我有伤害的故意，更不能单独证明防卫过当。",
+  "chars": 88,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L172",
+  "who": "陈某",
+  "roleKey": "party-c9-selfdefense-b",
+  "text": "我方出示三组证据：证一，操场监控，完整记录他先动手、持续追打、我后退反击的全过程；证六，现场照片与塑料凳，现场在花坛边空间狭窄，我背部还有被他打出的擦伤；证四，我的供述，我抓凳子是为了制止他，不是要伤他。",
+  "chars": 102,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L307",
+  "who": "王某",
+  "roleKey": "party-c9-selfdefense-a",
+  "text": "他说我“追打”“喊弄死你”。吵架时说气话是有的，但我没有真要动手打他，更没有拿任何东西。他往后退了两步，我站在原地，是他冲过来抓的凳子。",
+  "chars": 68,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L173",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "第1问：冲突是怎么开始的？谁先动的手？",
+  "chars": 19,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L308",
+  "who": "王某",
+  "roleKey": "party-c9-selfdefense-a",
+  "text": "是我先骂的人，也是我先扇的耳光。起因是课间的一句口角，我没控制住，这一点我承认。",
+  "chars": 40,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L174",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "第2问：陈某挥凳子之前，你有没有追打他？他倒地后做了什么？",
+  "chars": 29,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L309",
+  "who": "王某",
+  "roleKey": "party-c9-selfdefense-a",
+  "text": "我承认我朝他那边走了一段，但我没有挥拳追打。他倒地后我没有再动手，是他自己停手后打了报警电话。",
+  "chars": 47,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L310",
+  "who": "王某",
+  "roleKey": "party-c9-selfdefense-a",
+  "text": "我明白我先动手有错，愿意道歉，也接受学校处分。但他拿凳子砸我的头，这不是“制止”，已经过头了。头是要害部位，凳子是硬物，一下就把我砸倒了。不管谁先动手，把人砸成轻伤二级，都应当依法有个说法。",
+  "chars": 95,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L175",
+  "who": "陈某",
+  "roleKey": "party-c9-selfdefense-b",
+  "text": "审判长，判断防卫有没有过当，要回到当时的情境：不能要求一个 17 岁的学生在后退、被追打、被喊\"弄死你\"的时候，还去挑一个\"最温和\"的手段。我随手抓的是普通教室的塑料凳，只挥了一下，他倒地我立刻停手。轻伤二级不是重伤，更不是死亡，不属于\"重大损害\"。根据刑法第二十条，我的行为属于正当防卫，不应负刑事责任。",
+  "chars": 153,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L311",
+  "who": "王某",
+  "roleKey": "party-c9-selfdefense-a",
+  "text": "他说自己是“正当防卫”，但防卫也要看手段和部位。我已经停手，他还朝头部挥凳子，这已经不是制止侵害，而是伤害。",
+  "chars": 54,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L176",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "被害人王某，请作最后陈述。",
+  "chars": 13,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L312",
+  "who": "王某",
+  "roleKey": "party-c9-selfdefense-a",
+  "text": "这件事我也有错，我先动的手，我向他道歉。但他用凳子砸我的头，把我的头砸裂了。我希望法庭依法处理，也希望我们都长教训。",
+  "chars": 58,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L177",
+  "who": "陈某",
+  "roleKey": "party-c9-selfdefense-b",
+  "text": "审判长，事后我也很后怕：万一砸得更重呢？我认这件事里的教训——下次先跑、先喊老师。但那天我真的是没有路退了才挥的凳子。恳请法庭依法认定正当防卫，宣告无罪。",
+  "chars": 77,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L178",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在宣判。本院认为：关于不法侵害：王某首先实施扇耳光等侵害，并持续追打、挥拳，言语威胁\"今天弄死你\"，至陈某反击时不法侵害仍在进行（刑法第二十条）。 关于防卫意图与手段：陈某始终后退、无路可退，反击工具为随手可得的普通塑料凳，仅挥击一次，王某倒地后立即停手并报警救助，具有防卫意图而非报复故意。 关于防卫限度：认定防卫过当须同时具备\"明显超过必要限度\"与\"造成重大损害\"。本案后果为轻伤二级，不属于重伤、死亡等重大损害；综合侵害强度、工具来源、反击次数与现场环境，不能认定明显超过必要限度。 关于处理：陈某系未成年人，案发后主动报警、救助被害人并在现场等待，其行为符合正当防卫的制度目的，依法宣告无罪。依照相关法律规定，判决如下——被告人陈某的行为属于正当防卫，不负刑事责任，宣告无罪。",
+  "chars": 343,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L313",
+  "who": "陈某",
+  "roleKey": "party-c9-selfdefense-b",
+  "text": "审判长，我不申请回避。",
+  "chars": 11,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L180",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "被告人陈某，现在由你就起诉书指控的事实进行陈述。你可以承认，也可以提出异议，但必须如实陈述。",
+  "chars": 46,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L314",
+  "who": "陈某",
+  "roleKey": "party-c9-selfdefense-b",
+  "text": "审判长，凳子是我挥的，人是我伤的，这个我不赖。但是王某先扇我耳光，又追着我喊“今天弄死你”。我一直后退，退到花坛边没路了，才顺手抓起旁边的凳子挥了一下。他倒下后我马上停手，打了报警电话，还请老师叫了救护车。",
+  "chars": 103,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L181",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在由被害人王某就案件事实陈述意见。",
+  "chars": 18,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L213",
+  "who": "诉讼代理人",
+  "roleKey": "attorney",
+  "text": "审判长，我是被害人王某的诉讼代理人，现发表代理意见。",
+  "chars": 26,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L182",
+  "who": "王某",
+  "roleKey": "party-c9-selfdefense-a",
+  "text": "审判长，我承认是我先动的手，扇了他一巴掌，这事是我不对。但他说的不对：我扇完没有追着他打，我是说了句气话，可他突然抓起凳子就砸我的头，我根本来不及反应。我头皮缝了针，还有轻微颅骨骨折，医生说是轻伤二级。",
+  "chars": 101,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L315",
+  "who": "陈某",
+  "roleKey": "party-c9-selfdefense-b",
+  "text": "证三，同班同学证言，证明王某先骂人、先扇耳光，边追边喊“今天弄死你”；证六，现场照片与塑料凳，证明现场在花坛边、空间狭窄，我背部有擦伤；我到案后如实供述，承认挥凳但说明是为了制止侵害。",
+  "chars": 92,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L184",
+  "who": "王某",
+  "roleKey": "party-c9-selfdefense-a",
+  "text": "他说我\"追打\"\"喊弄死你\"。吵架时说气话有，但我没有真要动手打他，更没有拿任何东西。他往后退了两步，我站在原地，是他冲过来抓的凳子。",
+  "chars": 66,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L185",
+  "who": "王某",
+  "roleKey": "party-c9-selfdefense-a",
+  "text": "我的伤情有司法鉴定意见：头皮裂伤、轻微颅骨骨折，综合评定轻伤二级。操场监控也能看到他持凳挥向我头部。同学证言都是他同班的人，说的\"追着打\"\"喊弄死你\"需要与其他证据核实。",
+  "chars": 85,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L316",
+  "who": "陈某",
+  "roleKey": "party-c9-selfdefense-b",
+  "text": "对王某“扇完没追他”的说法，我方有异议：监控显示他边追边挥拳，同学和老师都听到“今天弄死你”。对伤情鉴定，它只能证明伤害后果，不能证明我有伤害的故意。",
+  "chars": 75,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L317",
+  "who": "陈某",
+  "roleKey": "party-c9-selfdefense-b",
+  "text": "是他先骂人、先扇我耳光。我问他为什么打人，他又冲过来，边追边喊“今天弄死你”。",
+  "chars": 39,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L318",
+  "who": "陈某",
+  "roleKey": "party-c9-selfdefense-b",
+  "text": "他一直在追我、挥拳，我退到花坛边没路可退才抓的凳子。他倒地后我立刻停手，打了报警电话，也让老师叫了救护车，一直在现场等警察。",
+  "chars": 62,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L319",
+  "who": "陈某",
+  "roleKey": "party-c9-selfdefense-b",
+  "text": "判断防卫有没有过当，要回到当时的情境：不能要求一个十七岁的学生在后退、被追打、被喊“弄死你”的时候，还去挑一个最温和的手段。我抓的是普通教室的塑料凳，只挥了一下，他倒地我立刻停手。轻伤二级不是重伤，不属于重大损害。依据刑法第二十条，我的行为属于正当防卫。",
+  "chars": 127,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L186",
+  "who": "王某",
+  "roleKey": "party-c9-selfdefense-a",
+  "text": "审判长，我明白我先动手有错，愿意道歉，也接受处分。但他拿凳子砸我的头，这不是\"制止\"，已经过头了。头是要害部位，凳子是硬物，一下就把我砸倒了。不管谁先动手，把人砸成轻伤二级，都应该依法有个说法。",
+  "chars": 97,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L320",
+  "who": "陈某",
+  "roleKey": "party-c9-selfdefense-b",
+  "text": "对方说“我已经停手了”，但监控显示他挥拳的动作一直持续到我抓凳子那一刻。侵害是否结束，要看他是否已经停止攻击，而不是看他站的位置。",
+  "chars": 65,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L187",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "被告人陈某，依照法律规定，你有最后陈述的权利。你可以就案件事实、自己的认识以及对处理的请求作最后陈述。",
+  "chars": 51,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L321",
+  "who": "陈某",
+  "roleKey": "party-c9-selfdefense-b",
+  "text": "事后我也很后怕：万一砸得更重呢？我认这件事里的教训——下次先跑、先喊老师。但那天我真的是没有路退了才挥的凳子。恳请法庭依法认定正当防卫。",
+  "chars": 68,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L188",
+  "who": "王某",
+  "roleKey": "party-c9-selfdefense-a",
+  "text": "审判长，这件事我也有错，我先动的手，我给他道歉。但他用凳子砸我的头，把我的头砸裂了。我希望法庭依法处理，也希望这件事让我们都长教训。",
+  "chars": 66,
+  "cases": [
+   "c9-selfdefense"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L322",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "本庭今天依法公开审理原告王女士与被告小宇非机动车交通事故责任纠纷一案。合议庭由三人组成，书记员担任记录，双方当事人及其法定代理人均已到庭核对身份，诉讼权利已书面告知。",
+  "chars": 83,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L323",
+  "who": "王女士",
+  "roleKey": "party-c7-ebike-a",
+  "text": "审判长，我不申请回避。",
+  "chars": 11,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L324",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在由原告王女士陈述诉讼请求及事实理由。",
+  "chars": 20,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L325",
+  "who": "王女士",
+  "roleKey": "party-c7-ebike-a",
+  "text": "审判长，我方请求判令被告赔偿医疗费等损失共一万一千九百二十五元，已垫付的一千元我方同意扣除。3 月 12 日傍晚，小宇骑电动自行车右转时没减速、没观察，从右侧撞上同向步行的我，致我左腓骨骨折，住院 13 天。",
+  "chars": 104,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L326",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在由被告小宇进行答辩。",
+  "chars": 12,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L327",
+  "who": "委托诉讼代理人",
+  "roleKey": "attorney",
+  "text": "审判长，我是被告小宇的委托诉讼代理人，现就本案发表答辩意见。",
+  "chars": 30,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L328",
+  "who": "小宇",
+  "roleKey": "party-c7-ebike-b",
+  "text": "审判长，事故是我骑车撞了王女士，我承认，也向王女士道歉。但我想说明几点：第一，车钥匙是我自己从鞋柜抽屉里拿的，父母当时不在家，平时也多次跟我说过\"你还小，不许骑\"；第二，王女士走路时可能没有及时避让；第三，事故后我爸妈已经在医院垫付了 1,000 元，这部分应当扣除；第四，原告主张的误工费、护理费、营养费，请法庭按标准逐项核定。",
+  "chars": 165,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L329",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "本庭归纳本案争议焦点如下：（一）小宇未满 16 周岁驾驶电动自行车，是否构成过错？交警的事故认定书能否作为认定责任的依据？（二）小宇是限制民事行为能力人，赔偿责任由谁承担？父母主张\"已尽监护职责\"，能否减轻责任？（三）王女士主张的 6 项损失应如何认定？已垫付的 1,000 元如何处理？法庭调查和辩论将围绕上述焦点进行。",
+  "chars": 161,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L330",
+  "who": "王女士",
+  "roleKey": "party-c7-ebike-a",
+  "text": "证一，事故认定书，认定小宇未满 16 周岁驾驶电动自行车、转弯未让行，负全部责任；证二，病历与票据，证明我住院 13 天、医疗费 3860 元，医嘱休养 43 天、留一人陪护；证三，误工证明与工资记录，证明我 56 天被停发工资 4480 元。",
+  "chars": 122,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L331",
+  "who": "小宇",
+  "roleKey": "party-c7-ebike-b",
+  "text": "对证一事故认定书，我方有异议：它认定的是行政意义上的责任划分，不能直接等同于民事赔偿的全部责任。对证三误工证明，我方对真实性有异议：单位自己出具的证明能否证明实际停发工资，应当有工资流水和考勤记录相互印证。对护理费、营养费，我方认为应当按实际天数、按当地一般标准计算，不能由原告单方主张。",
+  "chars": 144,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L332",
+  "who": "小宇",
+  "roleKey": "party-c7-ebike-b",
+  "text": "我方出示两组证据：证五，垫付凭证与转账记录，证明事故当日我父母已向医院支付 1,000 元；证六，车钥匙保管说明与家庭教育情况，证明钥匙平时收在鞋柜抽屉，父母多次口头禁止我骑车。事发时我骑车的速度并不快，看到王女士时已经来不及刹车。",
+  "chars": 116,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L333",
+  "who": "王女士",
+  "roleKey": "party-c7-ebike-a",
+  "text": "对证六，我方对证明目的有异议：钥匙放在鞋柜抽屉、口头说过“不许骑”，不等于尽到监护职责——车没上锁、钥匙随手可取，小宇此前还骑过两次没被发现。对“我戴耳机、没有避让”的说法，被告没有任何证据支持。",
+  "chars": 98,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L334",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "第1问：事发时电动车的速度大概多少？你在右转前有没有减速、有没有回头观察？",
+  "chars": 37,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L335",
+  "who": "王女士",
+  "roleKey": "party-c7-ebike-a",
+  "text": "那天我骑车速度不算慢，右转的时候没有减速，也没有回头看，只想着快点回家。撞到人以后我才发现王女士走在前面，已经来不及刹车了。",
+  "chars": 62,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L336",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "第2问：车钥匙平时放在哪里、是怎么拿到的？父母以前知不知道你骑过？",
+  "chars": 33,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L337",
+  "who": "王女士",
+  "roleKey": "party-c7-ebike-a",
+  "text": "钥匙平时就放在鞋柜的抽屉里，那天我打开抽屉拿走就走了。以前我骑过两次，爸妈不知道；他们说过很多次不许我骑，但车一直没有上锁。",
+  "chars": 62,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L338",
+  "who": "王女士",
+  "roleKey": "party-c7-ebike-a",
+  "text": "审判长，未满 16 周岁驾驶电动自行车是条例第七十二条明令禁止的，小宇 14 岁上路本身就违法；转弯没让行、没观察，是事故的直接原因。依据民法典第一千一百八十八条，限制民事行为能力人造成损害由监护人承担侵权责任，这是法定的替代责任；“尽到监护职责”只是可以减轻，而且被告并没有举证。",
+  "chars": 141,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L339",
+  "who": "小宇",
+  "roleKey": "party-c7-ebike-b",
+  "text": "审判长，第一，根据民法典第一千一百八十八条，监护人尽到监护职责的，可以减轻其侵权责任。我父母把钥匙收在抽屉里、多次口头禁止，发现后也第一时间垫付医药费，说明他们一直在管教，请求法庭考虑这一情节。第二，民法典第一千一百七十三条规定，被侵权人对损害的发生也有过错的，可以减轻侵权人的责任。王女士当时走在划有非机动车标线的路侧，也没有及时避让，请法庭综合认定。第三，损失应当逐项核定：误工费要看实际减少的收入，护理费要看护理是否必要，营养费要有医嘱支持。",
+  "chars": 224,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L340",
+  "who": "王女士",
+  "roleKey": "party-c7-ebike-a",
+  "text": "对方说王女士没有及时避让，但监控清楚显示她走在人行道一侧、正常步行；主张对方有过错的一方要拿出证据，仅凭猜测不能减轻自己的责任。",
+  "chars": 64,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L341",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "原告王女士，请作最后陈述。",
+  "chars": 13,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L342",
+  "who": "王女士",
+  "roleKey": "party-c7-ebike-a",
+  "text": "我住院 13 天，回家还要休养 43 天，护理、误工都是实实在在的损失。恳请法庭依法支持我方的诉讼请求，判令赔偿一万零九百二十五元。",
+  "chars": 66,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L343",
+  "who": "小宇",
+  "roleKey": "party-c7-ebike-b",
+  "text": "审判长，我 14 岁，那天是我不懂事，偷偷拿了车钥匙骑出去。撞了王阿姨，我心里也很难受。我以后一定不再骑电动车上路。恳请法庭在核定损失时依法扣除已经垫付的 1,000 元，并考虑我父母已经尽力管教的情节。",
+  "chars": 102,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L344",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在宣判。本院认为：关于过错：小宇案发时 14 周岁，未满 16 周岁驾驶电动自行车上路，违反《道路交通安全法实施条例》第七十二条第二项；路口监控显示其右转未减速、未观察，未让同向直行行人，应负事故全部责任。交警部门的事故认定书系依法定程序作出的公文书证，与监控、当事人陈述相互印证，本院予以采信。 关于责任主体：小宇 14 周岁，系限制民事行为能力人（民法典第十九条），其造成他人损害，应由监护人承担侵权责任（第一千一百八十八条）。该责任是法定的替代责任，不以监护人自身有过错为成立前提；监护人\"尽到监护职责\"的，只是\"可以减轻\"其侵权责任。 关于是否减轻：小宇父母虽称钥匙收在抽屉并口头禁止，但电动车未上锁、钥匙随手可取，且小宇此前已骑过两次均未被发现，其未能证明已尽到与未成年人年龄、行为风险相适应的监护职责，故对其减轻责任的请求，本院不予支持。 关于原告是否有过错：被告主张王女士戴耳机、未避让，但未提交任何证据；路口监控显示王女士在人行道一侧正常行走，未见看手机或戴耳机，不构成民法典第一千一百七十三条规定的被侵权人过错。 关于损失数额：医疗费 3,860 元有票据；住院伙食补助费按住院 13 天、每日 50 元计 650 元；误工费按日均工资 80 元、误工 56 天计 4,480 元，有误工证明与工资发放记录印证；护理费按医嘱留陪护一人、13 天、每日 150 元计 1,950 元；营养费按 30 天、每日 30 元计 900 元；交通费 85 元有票据。以上合计 11,925 元，符合民法典第一千一百七十九条的规定，扣除已垫付的 1,000 元，余 10,925 元，由小宇的监护人赔偿。依照相关法律规定，判决如下——被告小宇的监护人（其父母）赔偿原告王女士医疗费、住院伙食补助费、误工费、护理费、营养费、交通费共计 11,925 元，扣除已垫付的 1,000 元，实际还应支付 10,925 元。",
+  "chars": 811,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L345",
+  "who": "小宇",
+  "roleKey": "party-c7-ebike-b",
+  "text": "审判长，我不申请回避。",
+  "chars": 11,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L346",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在由被告小宇进行答辩。你可以承认、部分承认或者否认原告的诉讼请求。",
+  "chars": 34,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L347",
+  "who": "小宇",
+  "roleKey": "party-c7-ebike-b",
+  "text": "审判长，是我骑车撞了王女士，我承认，也向她道歉。但车钥匙是我自己从家里拿的，父母平时多次说过不许骑；事故后我爸妈已经垫付了一千元，应当扣除；原告主张的误工费、护理费、营养费，请法庭逐项核定。",
+  "chars": 95,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L348",
+  "who": "委托诉讼代理人",
+  "roleKey": "attorney",
+  "text": "审判长，我是原告王女士的委托诉讼代理人，现就本案发表代理意见。",
+  "chars": 31,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L349",
+  "who": "王女士",
+  "roleKey": "party-c7-ebike-a",
+  "text": "审判长，我方请求判令被告小宇的监护人赔偿医疗费等各项损失共计 11,925 元，已垫付的 1,000 元我方同意扣除。2026 年 3 月 12 日傍晚，小宇骑电动自行车在某路口右转，没有减速也没有观察，从右侧撞上同向步行的我，致我左腓骨骨折，住院 13 天。交警认定小宇负事故全部责任，我无责任。",
+  "chars": 149,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L350",
+  "who": "小宇",
+  "roleKey": "party-c7-ebike-b",
+  "text": "证五，垫付凭证与转账记录，事故当天我父母已向医院支付一千元；证六，车钥匙保管说明与家庭教育情况，钥匙平时收在鞋柜抽屉，父母多次口头禁止我骑车。",
+  "chars": 71,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L351",
+  "who": "王女士",
+  "roleKey": "party-c7-ebike-a",
+  "text": "对被告出示的证六，我方对证明目的有异议：钥匙放在鞋柜抽屉、口头说过\"不许骑\"，不等于尽到了监护职责——车辆没有上锁、钥匙随手可取，而且小宇此前已经骑过两次都没被发现。对\"我戴耳机、没有避让\"的说法，被告没有任何证据，监控清楚显示我正常行走，没有看手机也没有戴耳机。已垫付的 1,000 元我方认可，同意从赔偿款中扣除。",
+  "chars": 159,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L352",
+  "who": "王女士",
+  "roleKey": "party-c7-ebike-a",
+  "text": "我方出示四组证据：证一，道路交通事故认定书，认定小宇未满 16 周岁驾驶电动自行车、转弯未让行未观察，负全部责任；证二，病历、诊断证明与医疗费票据，证明左腓骨骨折、住院 13 天、医疗费 3,860 元，医嘱休养 43 天、留陪护一人、加强营养；证三，误工证明与工资发放记录，证明我月工资 2,400 元，住院和休养共 56 天被停发工资 4,480 元；证四，路口监控，能看清我走在人行道一侧、正常步行。",
+  "chars": 203,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L353",
+  "who": "小宇",
+  "roleKey": "party-c7-ebike-b",
+  "text": "对证一事故认定书，我方有异议：它认定的是行政上的责任划分，不能直接等同于民事赔偿的全部责任。对证三误工证明，我方要求有工资流水相互印证；对护理费、营养费，也请按实际天数和医嘱核定。",
+  "chars": 90,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L354",
+  "who": "小宇",
+  "roleKey": "party-c7-ebike-b",
+  "text": "那天我右手一拧就加速了，右转的时候没有减速，也没有回头看。撞到王阿姨我才看到前面有人，已经来不及刹了。",
+  "chars": 51,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L355",
+  "who": "小宇",
+  "roleKey": "party-c7-ebike-b",
+  "text": "钥匙在鞋柜抽屉里，我打开就拿走了。以前骑过两次，爸妈不知道；他们说过好多次不许我骑，可是车一直没有上锁。",
+  "chars": 52,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L356",
+  "who": "小宇",
+  "roleKey": "party-c7-ebike-b",
+  "text": "审判长，民法典第一千一百八十八条规定，监护人尽到监护职责的，可以减轻其侵权责任。我父母把钥匙收在抽屉、多次口头禁止，出事后第一时间垫付医药费，说明一直在管教；另外，原告走路时没有及时避让，依据第一千一百七十三条，也应当减轻我的责任。",
+  "chars": 116,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L357",
+  "who": "王女士",
+  "roleKey": "party-c7-ebike-a",
+  "text": "审判长，第一，根据道路交通安全法实施条例第七十二条，驾驶电动自行车必须年满 16 周岁，小宇 14 岁就上路，本身就违法；转弯未让直行、未观察，是事故发生的直接原因。第二，根据民法典第一千一百八十八条，限制民事行为能力人造成他人损害的，由监护人承担侵权责任，这是法定的替代责任，不以父母自己有没有过错为前提；\"尽到监护职责\"只是\"可以减轻\"，而且本案中车辆未锁、钥匙可取、孩子此前已骑过两次，被告并没有完成举证。第三，民法典第一千一百七十九条规定的人身损害赔偿项目，我方每一项都有票据和医嘱对应：医疗费 3,860 元、住院伙食补助费 650 元、误工费 4,480 元、护理费 1,950 元、营养费 900 元、交通费 85 元，合计 11,925 元，扣除已垫付的 1,000 元，还应赔偿 10,925 元。",
+  "chars": 358,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L358",
+  "who": "小宇",
+  "roleKey": "party-c7-ebike-b",
+  "text": "对方说父母没有尽到监护职责，但车钥匙收在抽屉里、父母多次明确禁止，这些证六都能证明；至于王女士戴耳机，我方希望法庭结合现场情况综合认定。",
+  "chars": 68,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L359",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "被告小宇，请作最后陈述。",
+  "chars": 12,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L360",
+  "who": "小宇",
+  "roleKey": "party-c7-ebike-b",
+  "text": "审判长，我十四岁，那天是我不懂事，偷偷拿了车钥匙。撞了王阿姨我很难受，也知道错了。恳请法庭在核定损失时扣除已垫付的一千元，并考虑我父母已经尽力管教的情节。",
+  "chars": 77,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L361",
+  "who": "王女士",
+  "roleKey": "party-c7-ebike-a",
+  "text": "审判长，我住院 13 天，出院还要休养 43 天，家里请人照顾我，工资也停了。撞我的是个 14 岁的孩子，但法律把赔偿责任交给了监护人。恳请法庭依法支持我方的诉讼请求，判令赔偿 10,925 元。",
+  "chars": 98,
+  "cases": [
+   "c7-ebike"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L362",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "本庭今天依法公开审理原告小杨与被告帅某名誉权纠纷一案。合议庭由三人组成，书记员担任记录，双方当事人及其法定代理人均已到庭核对身份，诉讼权利已书面告知。",
+  "chars": 75,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L363",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "本案第三人某中学经法庭通知到庭，其答辩意见与证据已提交法庭并记录在卷，本案一并审理。",
+  "chars": 42,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L364",
+  "who": "小杨",
+  "roleKey": "party-c8-nickname-a",
+  "text": "审判长，我不申请回避。",
+  "chars": 11,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L365",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在由原告小杨陈述诉讼请求及事实理由。",
+  "chars": 19,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L366",
+  "who": "小杨",
+  "roleKey": "party-c8-nickname-a",
+  "text": "审判长，我请求判令帅某及其监护人、第三人某中学向我赔礼道歉，并赔偿心理治疗费二千四百元、精神损害抚慰金一万元。从八年级开学起，帅某就当众叫我“肥猪”，还把照片做成表情包发到班级群，配文“谁转发谁是兄弟”。",
+  "chars": 102,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L367",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在由被告帅某进行答辩。",
+  "chars": 12,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L368",
+  "who": "委托诉讼代理人",
+  "roleKey": "attorney",
+  "text": "审判长，我是被告帅某的委托诉讼代理人，现就本案发表答辩意见。",
+  "chars": 30,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L369",
+  "who": "帅某",
+  "roleKey": "party-c8-nickname-b",
+  "text": "审判长，外号是我叫的，表情包也是我发的，这些我承认，我向小杨道歉。但我想说明：当时大家都这么开玩笑，我也没想把他怎么样，我才 15 岁；而且后来小杨也在群里骂我，把我的照片做成\"傻子\"表情包发出来，双方对骂了两天，他自己也有错；小杨主张的一万多元太高了，请求法庭依法核定。",
+  "chars": 136,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L370",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "本庭归纳本案争议焦点如下：（一）给同学起侮辱性外号、在班级群传播表情包，是\"开玩笑\"还是侵害名誉权？（二）帅某未满 16 周岁，赔偿责任由谁承担？（三）学校已经批评教育、开过班会，是否尽到了教育、管理职责？（四）小杨在群里回骂、制作表情包反击，对损害的扩大有没有过错？法庭调查和辩论将围绕上述焦点进行。",
+  "chars": 151,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L371",
+  "who": "小杨",
+  "roleKey": "party-c8-nickname-a",
+  "text": "证一，班级群聊天记录，帅某发布“肥猪出栏”表情包并鼓动转发，群里有四十八名同学和班主任；证二，同学证言，证明他在教室、走廊、食堂长期喊外号；证三，病历与治疗记录，证明我确诊焦虑抑郁状态，治疗十二次、支出二千四百元。",
+  "chars": 107,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L372",
+  "who": "帅某",
+  "roleKey": "party-c8-nickname-b",
+  "text": "对证三诊断证明，我方有异议：焦虑状态可能来自学习压力、家庭原因，不能直接证明是外号造成的。对证三的治疗费，12 次治疗、每次 200 元，是否都与本案有关、是否必要，请法庭审查。对一万余元精神抚慰金，我方认为明显过高，没有依据。",
+  "chars": 114,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L373",
+  "who": "帅某",
+  "roleKey": "party-c8-nickname-b",
+  "text": "我方出示两组证据：证五，我的悔过书和平时表现材料，我在老师谈话后写了道歉，在校没有其他违纪；证六，小杨回骂我的聊天记录和\"傻子\"表情包截图，证明他也在群里侮辱我、双方对骂，相关内容还被同学转发。",
+  "chars": 97,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L374",
+  "who": "小杨",
+  "roleKey": "party-c8-nickname-a",
+  "text": "对证六我回骂的记录，我承认我也骂了他、也做了表情包，这是我的不对，我方愿意承担相应部分，但这不能抹掉他先起外号、先发表情包的事实。对证四学校提交的材料来说，恰好证明学校只谈话、开班会后就没再管，没有通知家长，也没有启动认定。",
+  "chars": 112,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L375",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "第1问：起外号这件事从什么时候开始、持续了多久？在哪些场合发生过？",
+  "chars": 33,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L376",
+  "who": "小杨",
+  "roleKey": "party-c8-nickname-a",
+  "text": "从 2025 年 9 月开学起，差不多一直叫到今年，教室、走廊、食堂都喊过，还带着别的同学一起叫，后来又发到班级群里。",
+  "chars": 59,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L377",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "第2问：班主任有没有处理过？学校有没有通知双方家长、有没有留下书面记录？",
+  "chars": 36,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L378",
+  "who": "小杨",
+  "roleKey": "party-c8-nickname-a",
+  "text": "我向班主任反映过两次，老师找帅某谈过两次话，开过一次主题班会；但学校没有通知双方家长，也没有给我看过什么调查记录，情况还在继续。",
+  "chars": 64,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L379",
+  "who": "小杨",
+  "roleKey": "party-c8-nickname-a",
+  "text": "审判长，第一，“开玩笑”不是挡箭牌。持续一年多、当众喊侮辱性外号、把照片做成表情包在四十八人的群里传，这是贬损我的人格、降低我的社会评价，侵害了我的名誉权，依据是民法典第一千零二十四条。第二，我的损害是真实的，医院诊断为焦虑状态伴抑郁情绪。第三，帅某十五岁，侵权责任由监护人承担。第四，学校只谈话不处理，未通知家长、未启动认定，未尽教育管理职责。",
+  "chars": 173,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L380",
+  "who": "帅某",
+  "roleKey": "party-c8-nickname-b",
+  "text": "审判长，我承认起外号不对，也愿意道歉，但请法庭注意：第一，这确实是同学间长期存在的玩笑式称呼，我没有编造事实、没有诽谤，情节相对较轻；第二，小杨在群里回骂并制作我的表情包，对损害的扩大也有过错，依据民法典第一千一百七十三条，应当减轻我的责任；第三，学校作为第三人，两次处理后没有跟踪、没有通知家长，管理不到位，应当承担相应部分；第四，我是未成年人、初犯，已经道歉，请求法庭依法合理确定我承担的比例和数额。",
+  "chars": 202,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L381",
+  "who": "小杨",
+  "roleKey": "party-c8-nickname-a",
+  "text": "对方说焦虑可能来自学习压力，但时间很清楚：表情包是 3 月发的，我 4 月开始失眠，5 月才确诊。“可能”不能推翻有诊断和医嘱支持的损害。",
+  "chars": 69,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L382",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "原告小杨，请作最后陈述。",
+  "chars": 12,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L383",
+  "who": "小杨",
+  "roleKey": "party-c8-nickname-a",
+  "text": "我要的不是多少钱，是一句正式的道歉，和以后再也没有同学被这样叫。希望法庭依法支持我的请求，也让学校把学生欺凌防控制度真正用起来。",
+  "chars": 64,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L384",
+  "who": "帅某",
+  "roleKey": "party-c8-nickname-b",
+  "text": "审判长，对不起，小杨。我当时真的觉得只是个玩笑，没想到他那么难受。我以后不会再给别人起外号，也不会再在群里发这种东西。恳请法庭依法合理确定我的责任。",
+  "chars": 74,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L385",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在宣判。本院认为：关于行为性质：帅某长期、多次在教室、走廊、食堂当众呼喊侮辱性外号，并将小杨照片制作成\"肥猪出栏\"表情包在 48 人的班级群传播、鼓动转发，属于以侮辱方式贬损他人人格、降低他人社会评价，构成对小杨名誉权的侵害（民法典第一千零二十四条）。该行为具有持续性、公开性和煽动性，不属于同学间善意的玩笑。 关于损害与因果：小杨自 2026 年 4 月起出现入睡困难、拒学，2026 年 5 月被诊断为焦虑状态伴抑郁情绪，医嘱心理治疗并休息两周，时间与侵害行为的持续、升级相衔接；被告主张系学习压力所致，但未提交任何证据，本院不予采纳。心理治疗费 2,400 元有票据，予以确认。 关于精神损害抚慰金：帅某的行为持续一年有余、在班级群公开传播，对未成年人造成的精神痛苦明显。小杨请求 10,000 元偏高，本院根据侵权行为的持续时间、场合、传播范围及损害后果，酌情确定为 8,000 元。以上损失合计 10,400 元。 关于责任主体与比例：帅某 15 周岁，系限制民事行为能力人，其侵权责任由监护人承担（第一千一百八十八条）。帅某系直接侵权人，行为持续、主动，承担 60%；某中学作为教育机构，在两次被告知后仅口头谈话、召开班会，未通知双方家长，未按学生欺凌防控制度启动调查认定并留下记录，未尽到教育、管理职责（第一千二百条、未成年人保护法第三十九条），承担 20%；小杨在群内回骂并制作帅某的表情包，对损害的扩大有一定过错，依据第一千一百七十三条自行承担 20%。 关于责任方式与责任年龄：侵害名誉权的，应当承担赔礼道歉等民事责任；帅某及其监护人、某中学应向小杨赔礼道歉。帅某 15 周岁，未达相应刑事责任年龄，公安机关不予刑事立案、不予行政处罚，但不影响其民事责任的承担——不负刑事责任，不等于不承担民事赔偿。依照相关法律规定，判决如下——原告小杨因本案产生的合理损失合计 10,400 元，由被告帅某的监护人承担 60% 即 6,240 元，第三人某中学承担 20% 即 2,080 元，原告小杨自行承担 20% 即 2,080 元；被告帅某及其监护人向原告小杨书面赔礼道歉，第三人某中学向原告小杨书面致歉并整改；驳回原告的其他诉讼请求。",
+  "chars": 926,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L386",
+  "who": "帅某",
+  "roleKey": "party-c8-nickname-b",
+  "text": "审判长，我不申请回避。",
+  "chars": 11,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L387",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在由被告帅某进行答辩。你可以承认、部分承认或者否认原告的诉讼请求。",
+  "chars": 34,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L388",
+  "who": "帅某",
+  "roleKey": "party-c8-nickname-b",
+  "text": "审判长，外号是我叫的，表情包也是我发的，我承认，也向小杨道歉。但当时大家都当玩笑，我才十五岁；后来小杨也在群里骂我、把我做成“傻子”表情包，他自己也有错；一万多元的赔偿也明显过高，请法庭依法核定。",
+  "chars": 98,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L389",
+  "who": "委托诉讼代理人",
+  "roleKey": "attorney",
+  "text": "审判长，我是原告小杨的委托诉讼代理人，现就本案发表代理意见。",
+  "chars": 30,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L390",
+  "who": "小杨",
+  "roleKey": "party-c8-nickname-a",
+  "text": "审判长，我方请求判令被告帅某及其监护人、第三人某中学向我赔礼道歉，并赔偿心理治疗费 2,400 元、精神损害抚慰金 10,000 元。从 2025 年 9 月八年级开学起，帅某给我起侮辱性外号\"肥猪\"，在教室、走廊、食堂当众喊，还带着同学一起叫；2026 年 3 月，他把我的照片做成\"肥猪出栏\"的表情包发到班级群，配文\"谁转发谁是兄弟\"。我要求他删除，他说\"开个玩笑而已，你至于吗\"。",
+  "chars": 193,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L391",
+  "who": "帅某",
+  "roleKey": "party-c8-nickname-b",
+  "text": "证五，我的悔过书和平时表现材料，老师谈话后我写了道歉，在校没有其他违纪；证六，小杨回骂我的聊天记录和“傻子”表情包截图，证明他也在群里侮辱我，双方对骂了两天。",
+  "chars": 79,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L392",
+  "who": "小杨",
+  "roleKey": "party-c8-nickname-a",
+  "text": "对被告出示的证五悔过书，我方认为它只能证明帅某事后承认，不能否认侵权已经发生。对证六我回骂的记录，我承认当时情绪失控，回骂了他，也做了表情包，这是我的不对，我方愿意承担相应部分，但这不能抹掉他先起外号、先发群里的证据。对第三人提交的证四，恰恰证明学校只谈话、开班会后就没有再管，既没有通知家长，也没有按欺凌防控制度调查认定。",
+  "chars": 162,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L393",
+  "who": "小杨",
+  "roleKey": "party-c8-nickname-a",
+  "text": "我方出示三组证据：证一，班级微信群聊天记录，帅某发布表情包并鼓动转发，群内有 48 名同学和班主任；证二，同学证言，证明他在教室、走廊、食堂长期当众喊外号，我制止后他仍继续；证三，医院病历与心理治疗记录，证明我被诊断为焦虑状态伴抑郁情绪，医嘱心理治疗、休息两周，共治疗 12 次、支出 2,400 元。另外，我两次向班主任反映，第三人提交的证四谈话记录也能证明我说过这件事。",
+  "chars": 187,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L394",
+  "who": "帅某",
+  "roleKey": "party-c8-nickname-b",
+  "text": "对证三诊断证明，我方有异议：焦虑状态可能来自学习压力，不能直接证明是外号造成的。对治疗十二次、二千四百元，是否都与本案有关、是否必要，请法庭审查；精神抚慰金一万元，我方认为明显过高。",
+  "chars": 91,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L395",
+  "who": "帅某",
+  "roleKey": "party-c8-nickname-b",
+  "text": "大概是 2025 年 9 月开学不久开始的，教室、走廊、食堂都喊过，班里同学跟着叫，后来我做了表情包发到群里。",
+  "chars": 55,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L396",
+  "who": "帅某",
+  "roleKey": "party-c8-nickname-b",
+  "text": "老师找我谈过两次，开过一次班会，让我别叫了。学校没有通知我爸妈，也没有让我写过什么处理文书，我以为就是老师批评一下。",
+  "chars": 58,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L397",
+  "who": "帅某",
+  "roleKey": "party-c8-nickname-b",
+  "text": "审判长，我承认起外号不对，也愿意道歉，但请法庭考虑：第一，我没有编造事实，只是起了外号、发表情包，情节相对较轻；第二，小杨在群里回骂、做我的表情包，对损害的扩大也有过错，依据民法典第一千一百七十三条应当减轻我的责任；第三，学校两次处理后没有跟踪、没有通知家长，管理不到位，应承担相应部分；第四，我是未成年人、初犯，已经道歉。",
+  "chars": 162,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L398",
+  "who": "小杨",
+  "roleKey": "party-c8-nickname-a",
+  "text": "审判长，第一，\"开玩笑\"不是挡箭牌。帅某的行为持续一年多，当众喊侮辱性外号，还把照片做成表情包在近五十人的班级群传播，这不是同学间的一次玩笑，而是贬损他人人格、降低他人社会评价的侮辱行为，侵害了我的名誉权，依据是民法典第一千零二十四条。第二，损害是真实的：我睡不着、害怕上学，医院诊断为焦虑状态伴抑郁情绪，心理治疗 12 次、支出 2,400 元。第三，帅某 15 周岁，是限制民事行为能力人，其侵权责任由监护人承担，依据是第一千一百八十八条。第四，学校两次被告知、只谈话不处理，未通知家长、未启动认定程序，未尽到教育管理职责，依据是第一千二百条和未成年人保护法第三十九条。",
+  "chars": 287,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L399",
+  "who": "帅某",
+  "roleKey": "party-c8-nickname-b",
+  "text": "对方说我把责任往学校推，可我没有否认过自己起外号、发表情包，也写了悔过书；我争的是责任比例和数额，不是不认错。",
+  "chars": 55,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L400",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "被告帅某，请作最后陈述。",
+  "chars": 12,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L401",
+  "who": "帅某",
+  "roleKey": "party-c8-nickname-b",
+  "text": "对不起，小杨。我当时真的觉得只是个玩笑，没想到他那么难受。我以后不会再起外号，也不会在群里发这种东西。恳请法庭依法合理确定我的责任。",
+  "chars": 66,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L402",
+  "who": "小杨",
+  "roleKey": "party-c8-nickname-a",
+  "text": "审判长，我要的不是多少钱，我要的是一句正式的道歉，和以后再也没有同学被这样叫。那一年多，我每天早上都不想进教室。希望法庭依法支持我的请求，也让学校把学生欺凌防控制度真正用起来。",
+  "chars": 88,
+  "cases": [
+   "c8-nickname"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L403",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "本庭今天依法不公开审理被告人朱某某帮助信息网络犯罪活动罪一案。合议庭由三人组成，书记员担任记录，双方当事人及其法定代理人均已到庭核对身份，诉讼权利已书面告知。",
+  "chars": 79,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L404",
+  "who": "陈女士",
+  "roleKey": "party-c7-card-a",
+  "text": "审判长，我不申请回避。",
+  "chars": 11,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L405",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在由被害人陈女士就案件事实进行陈述。",
+  "chars": 19,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L406",
+  "who": "陈女士",
+  "roleKey": "party-c7-card-a",
+  "text": "审判长，2025 年 11 月我接到自称平台客服的电话，说要注销校园贷，我按对方说的转了六万八千元，其中三万二千元转进了朱某某名下的银行卡。后来警察告诉我，那是一个十六岁学生租给诈骗团伙的卡。",
+  "chars": 96,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L407",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在由被告人朱某某就起诉书指控的事实进行陈述。",
+  "chars": 23,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L408",
+  "who": "辩护人",
+  "roleKey": "attorney",
+  "text": "审判长，我是被告人朱某某的辩护人，现发表辩护意见。",
+  "chars": 25,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L409",
+  "who": "朱某某",
+  "roleKey": "party-c7-card-b",
+  "text": "审判长，三张卡是我办的、交给\"收米\"的，我也承认收了 6,800 元。但我想说：我真的不知道他们是搞诈骗的。\"收米\"说只是走账、做流水，我以为顶多是帮人刷单冲量，我没有骗过任何人，一分钱都没骗。我才 16 岁，是初犯。",
+  "chars": 109,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L410",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "本庭归纳本案争议焦点如下：（一）朱某某说\"我只知道是走账，不知道是诈骗\"，是否属于\"明知他人利用信息网络实施犯罪\"？（二）把银行卡租给他人\"走账\"，是生活上的出借，还是刑法上的\"帮助\"？本案是否达到\"情节严重\"？（三）朱某某 16 周岁，犯罪要负刑事责任吗？未成年人、退缴违法所得、认罪认罚应如何从宽？法庭调查和辩论将围绕上述焦点进行。",
+  "chars": 168,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L411",
+  "who": "陈女士",
+  "roleKey": "party-c7-card-a",
+  "text": "我的银行转账凭证和报警记录显示：三万二千元转入朱某某名下的一张银行卡，时间、金额与流水完全对应。控方证一的流水也显示，他三张卡两个月里单向流入五十五万余元，其中七万余元是包括我在内的六名被害人被诈骗的钱。",
+  "chars": 102,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L412",
+  "who": "朱某某",
+  "roleKey": "party-c7-card-b",
+  "text": "对流水 55 万元，我方对数额有异议：这 55 万里真正查明是诈骗来的只有 7 万余元，其余的钱是什么性质并没有查清，不能全部算在我头上。我也只是提供了卡，没有参与骗人，在整个过程里作用很小。",
+  "chars": 96,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L413",
+  "who": "朱某某",
+  "roleKey": "party-c7-card-b",
+  "text": "我方提交两组证据：证五，退缴凭证与认罪认罚具结书，案发后我让家里人把 6,800 元全部退缴，自愿认罪认罚；证六，年龄证明和在校表现材料，我案发时 16 周岁，在职校读书，之前没有受过任何处分，到案后把办卡、交卡、收钱的经过全部如实讲了。",
+  "chars": 119,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L414",
+  "who": "陈女士",
+  "roleKey": "party-c7-card-a",
+  "text": "他说不知道是诈骗。可“收米”一开始就说“卡是走账用的，别问钱从哪来，出了事你自己负责”；十一月银行还发了交易异常、已经止付的短信，他不但没停，还问要不要再办两张卡。",
+  "chars": 82,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L415",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "第1问：\"收米\"是怎么跟你说的？他有没有告诉你这些卡是用来做什么的？",
+  "chars": 34,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L416",
+  "who": "陈女士",
+  "roleKey": "party-c7-card-a",
+  "text": "对方自称平台客服，说我的账户要注销校园贷，不处理就会影响征信，让我把钱转到指定的账户。我当时很怕影响征信，就照着转了。",
+  "chars": 59,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L417",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "第2问：你一共办了几张卡、收了多少钱？11 月银行给你发提示短信后，你为什么还问要不要再办卡？",
+  "chars": 47,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L418",
+  "who": "陈女士",
+  "roleKey": "party-c7-card-a",
+  "text": "我不知道这些卡是谁的，我的钱是转到其中一个叫朱某某的账户里才不见的。我只希望钱能追回来。",
+  "chars": 44,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L419",
+  "who": "陈女士",
+  "roleKey": "party-c7-card-a",
+  "text": "审判长，我的钱是转到他的卡里才不见的。他把卡交给陌生人走账、收租金，就是给诈骗的人递了工具。依据刑法第二百八十七条之二，明知他人利用信息网络实施犯罪，提供支付结算帮助，情节严重的，就构成帮助信息网络犯罪活动罪。他的卡流入了五十五万余元，远超过二十万元的标准。",
+  "chars": 129,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L420",
+  "who": "朱某某",
+  "roleKey": "party-c7-card-b",
+  "text": "审判长，我承认我错了，但请法庭考虑：第一，我不是诈骗的实行者，只是提供了卡，作用次要；第二，我案发时 16 周岁，依据刑法第十七条，未成年人犯罪应当从轻或者减轻处罚；第三，我如实供述、自愿认罪认罚，家属已退缴全部违法所得 6,800 元；第四，我是初犯、在校学生。请求法庭对我从轻处罚并适用缓刑，给我一次继续读书的机会。",
+  "chars": 160,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L421",
+  "who": "陈女士",
+  "roleKey": "party-c7-card-a",
+  "text": "对方说五十五万里只有七万查明是诈骗，但“情节严重”看的是支付结算金额，五十五万已经超过二十万元的标准；查明七万只是说明危害后果，不是在给犯罪数额打折。",
+  "chars": 75,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L422",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "被害人陈女士，请作最后陈述。",
+  "chars": 14,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L423",
+  "who": "陈女士",
+  "roleKey": "party-c7-card-a",
+  "text": "那六万八千元是我攒了两年、准备给孩子交学费的钱。我只希望法庭依法处理，也希望和我孩子一样大的学生知道：银行卡不能借、不能卖。",
+  "chars": 62,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L424",
+  "who": "朱某某",
+  "roleKey": "party-c7-card-b",
+  "text": "审判长，我真的知道错了。为了每个月几百块钱，把卡借给不认识的人，害得别人被骗，也把自己送上了被告席。我愿意退钱、愿意认罪认罚。恳请法庭给我一次改过的机会，让我回去把书读完。",
+  "chars": 86,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L425",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在宣判。本院认为：关于\"明知\"：帮助信息网络犯罪活动罪要求\"明知他人利用信息网络实施犯罪\"，明知包括确切知道和应当知道。朱某某在交卡时已被明确告知\"卡是走账用、别问钱从哪来、出事你自己负责\"；其在收到银行交易异常、资金止付的提示后仍继续询问办卡，结合其一次性办理 3 张银行卡连同 U 盾、手机卡交付他人并收取报酬等明显异常情形，应当认定其明知他人利用信息网络实施犯罪，其\"不知道是诈骗\"的辩解不能成立。 关于帮助行为与情节严重：提供银行卡、U 盾、手机卡给他人用于资金支付结算，属于刑法第二百八十七条之二规定的\"提供支付结算帮助\"。其三张卡单向流入资金 55 万余元，支付结算金额在二十万元以上，依照\"两高\"《关于办理非法利用信息网络、帮助信息网络犯罪活动等刑事案件适用法律若干问题的解释》第十二条，属于\"情节严重\"；其中已查明涉诈资金 7 万余元，本院在量刑时一并考量。 关于责任年龄：朱某某犯罪时已满十六周岁，应当负刑事责任（刑法第十七条）；其系未成年人，依法应当从轻或者减轻处罚。 关于量刑：朱某某系未成年人、在校学生、初犯，到案后如实供述，自愿认罪认罚（刑事诉讼法第十五条），家属已退缴全部违法所得，依法从宽处罚；综合其犯罪情节与悔罪表现，宣告缓刑对其所居住社区没有重大不良影响，依法适用缓刑（刑法第七十二条）。违法所得依法予以追缴（刑法第六十四条）。 附注：未成年人涉帮信犯罪，实践中大量通过附条件不起诉、不起诉等方式处理（刑事诉讼法第二百八十二条）。本案为课堂庭审改编，以判决方式呈现，意在说明\"出租两卡\"的法律后果，并非对真实案例处理结果的复述。依照相关法律规定，判决如下——被告人朱某某犯帮助信息网络犯罪活动罪，判处有期徒刑六个月，缓刑一年，并处罚金人民币二千元；违法所得人民币 6,800 元予以追缴（已退缴），上缴国库。",
+  "chars": 772,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 2
+ },
+ {
+  "id": "L426",
+  "who": "朱某某",
+  "roleKey": "party-c7-card-b",
+  "text": "审判长，我不申请回避。",
+  "chars": 11,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L427",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "被告人朱某某，现在由你就起诉书指控的事实进行陈述。你可以承认，也可以提出异议，但必须如实陈述。",
+  "chars": 47,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L428",
+  "who": "朱某某",
+  "roleKey": "party-c7-card-b",
+  "text": "审判长，三张卡是我办的、交给“收米”的，六千八百元我也收了。但我真的不知道他们是搞诈骗的，我以为只是帮人走账刷流水，我一分钱都没骗。我才十六岁，是初犯。",
+  "chars": 76,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L429",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "现在由被害人陈女士就案件事实陈述意见。",
+  "chars": 19,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L430",
+  "who": "诉讼代理人",
+  "roleKey": "attorney",
+  "text": "审判长，我是被害人陈女士的诉讼代理人，现发表代理意见。",
+  "chars": 27,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L431",
+  "who": "陈女士",
+  "roleKey": "party-c7-card-a",
+  "text": "审判长，2025 年 11 月我接到一个自称\"平台客服\"的电话，说我的账户要注销校园贷，不处理就会影响征信。我按对方说的转了 6.8 万元，其中 3.2 万元转进了朱某某名下的银行卡。后来警察告诉我，那张卡是一个 16 岁的学生租给诈骗团伙的。",
+  "chars": 122,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L432",
+  "who": "朱某某",
+  "roleKey": "party-c7-card-b",
+  "text": "证五，退缴凭证与认罪认罚具结书，我让家里人把六千八百元全部退缴，自愿认罪认罚；证六，年龄证明和在校表现材料，我案发时十六周岁，在职校读书，之前没有受过任何处分。",
+  "chars": 80,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L433",
+  "who": "陈女士",
+  "roleKey": "party-c7-card-a",
+  "text": "朱某某说他不知道是诈骗。可\"收米\"一开始就说\"卡是走账用的，别问钱从哪来，出了事你自己负责\"；11 月银行还给他发了交易异常和止付的短信，他不但没停，还问要不要再办两张卡。三张卡、两个月、收了 6,800 元，这不像朋友间借卡，更像一门生意。",
+  "chars": 121,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L434",
+  "who": "陈女士",
+  "roleKey": "party-c7-card-a",
+  "text": "我提交银行转账凭证和报警记录：我的 3.2 万元转入了朱某某名下的一张银行卡，收款时间、金额与流水完全对应。控方出示的证一流水也显示，朱某某的三张卡在两个月里单向流入 55 万余元，其中 7 万余元是包括我在内的 6 名被害人被诈骗的钱。",
+  "chars": 119,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L435",
+  "who": "朱某某",
+  "roleKey": "party-c7-card-b",
+  "text": "对五十五万余元的流水，我方有异议：其中真正查明是诈骗来的只有七万余元，其余资金性质并未查清，不能全部算在我头上。我也只是提供了卡，没有参与骗人。",
+  "chars": 72,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L436",
+  "who": "朱某某",
+  "roleKey": "party-c7-card-b",
+  "text": "“收米”说只是走账，每张卡每月给我六百元，还让我别问钱从哪来，说出事我自己负责。我当时贪图这几百块，就没有多问。",
+  "chars": 56,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L437",
+  "who": "朱某某",
+  "roleKey": "party-c7-card-b",
+  "text": "我一共办了三张卡，前后拿到六千八百元。十一月银行发了交易异常、已经止付的短信，我心里有点慌，但又问了“收米”还要不要办卡。",
+  "chars": 61,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L438",
+  "who": "朱某某",
+  "roleKey": "party-c7-card-b",
+  "text": "审判长，我承认我错了，但请法庭考虑：第一，我不是诈骗的实行者，只是提供了卡，作用次要；第二，我案发时十六周岁，依据刑法第十七条，未成年人犯罪应当从轻或者减轻处罚；第三，我如实供述、自愿认罪认罚，家属已经退缴全部违法所得六千八百元；第四，我是初犯、在校学生。请求对我从轻处罚并适用缓刑。",
+  "chars": 142,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L439",
+  "who": "陈女士",
+  "roleKey": "party-c7-card-a",
+  "text": "审判长，我不懂法律，但我想说：我的钱是转到他的卡里才不见的。他把卡交给陌生人走账、收租金，就是给诈骗的人递了工具。依据刑法第二百八十七条之二，明知他人利用信息网络实施犯罪，为其提供支付结算帮助，情节严重的，就构成帮助信息网络犯罪活动罪。他的卡流入了 55 万余元，远远超过司法解释规定的标准。",
+  "chars": 146,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L440",
+  "who": "朱某某",
+  "roleKey": "party-c7-card-b",
+  "text": "对方说我“明知”。我承认“收米”说过来路不正，可我真的以为只是做流水，没有想过会是骗来的钱。",
+  "chars": 46,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L441",
+  "who": "审判长",
+  "roleKey": "judge",
+  "text": "被告人朱某某，依照法律规定，你有最后陈述的权利。你可以就案件事实、自己的认识以及对处理的请求作最后陈述。",
+  "chars": 52,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L442",
+  "who": "朱某某",
+  "roleKey": "party-c7-card-b",
+  "text": "审判长，我真的知道错了。为了每个月几百块钱，把卡借给不认识的人，害得别人被骗，也把自己送上了被告席。恳请法庭给我一次改过的机会，让我回去把书读完。",
+  "chars": 73,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 1
+ },
+ {
+  "id": "L443",
+  "who": "陈女士",
+  "roleKey": "party-c7-card-a",
+  "text": "审判长，那 6.8 万元是我攒了两年准备给孩子交学费的钱。我只希望法庭依法处理，也希望和我孩子一样大的学生知道：银行卡不能借、不能卖，借出去就可能成了骗子的工具。",
+  "chars": 81,
+  "cases": [
+   "c7-card"
+  ],
+  "count": 1
+ }
+]
