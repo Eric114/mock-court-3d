@@ -23,6 +23,7 @@
 
 | 场景 | 正确做法 |
 | --- | --- |
+| 想直接看源码 / 在线打开 | **GitHub 仓库**：<https://github.com/Eric114/mock-court-3d>；**GitHub Pages 在线版**：<https://eric114.github.io/mock-court-3d/>（用 Chrome / Edge 打开，资源相对路径加载，与本地版功能一致） |
 | 只要一个链接、什么都不用传 | **在线版**：<https://mock-court-3d.app.workbuddy.host/?sharecode=WRATKEJWXI> 用 Chrome / Edge 打开即可，功能与本地版完全一致（资源从同一域名加载，路径同样是相对路径） |
 | 发给其他老师、最简单 | 发送 `模拟法庭3D互动课件_单文件版.html`（约 47 MB，CSS / JS / 语音已全部内嵌），对方下载后**双击用 Chrome / Edge 打开**即可，无需其他文件 |
 | 需要可编辑源码 | 发送 `模拟法庭3D互动课件_完整包.zip`，**整个压缩包发送**，对方**先完整解压**（不要直接在压缩包里双击），再双击解压后文件夹里的 `模拟法庭3D互动课件.html` |
@@ -40,6 +41,7 @@ assets/audio/                   466 个 .mp3 + clips.js 索引（467）
 ```
 
 - `assets/audio/clips.js` 是台词→mp3 的索引，`js/voice/clips.js` 按 `assets/audio/` 相对目录拼路径；**索引与 mp3 必须同目录**。
+- 根目录的 `index.html` 与 `模拟法庭3D互动课件.html` 内容完全相同，只为 GitHub Pages（`https://eric114.github.io/mock-court-3d/`）提供默认首页；修改主 HTML 后请同步复制一份到 `index.html`。
 - 非运行必需：`README.md`、`assets/audio/manifest.json`（TTS 构建元数据）、`scripts/`（配音稿与音色表）、`tools/`（构建与测试脚本）、`稿本/`（文字稿、试听、分发成品）。完整包 ZIP 就是上面这套最小集合本身，**489 个文件**，解开即可用，不额外夹带构建产物。
 - 全部引用均为**相对路径**，无盘符、无 `file:///`、无 CDN；不依赖任何本机软件、字体或环境变量。
 
