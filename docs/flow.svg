@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 136" width="1180" height="136">
+  <defs>
+    <marker id="ar" viewBox="0 0 8 8" refX="6.4" refY="4" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M1.2 1.2L6.4 4 1.2 6.8" fill="none" stroke="#c9a45c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <style>
+      .n { fill: #1d1310; stroke: #c9a45c; stroke-opacity: .48; }
+      .k { fill: #f1e4ce; font: 600 17px 'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif; letter-spacing: 1px; }
+      .s { fill: #c9a45c; font: 11.5px 'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif; letter-spacing: .5px; }
+      .a { stroke: #c9a45c; stroke-opacity: .7; stroke-width: 1.4; marker-end: url(#ar); }
+    </style>
+  </defs>
+
+  <rect width="1180" height="136" rx="14" fill="#140d0b"/>
+
+  <rect class="n" x="50"  y="26" width="130" height="64" rx="11"/>
+  <rect class="n" x="222" y="26" width="130" height="64" rx="11"/>
+  <rect class="n" x="394" y="26" width="130" height="64" rx="11"/>
+  <rect class="n" x="566" y="26" width="150" height="64" rx="11"/>
+  <rect x="758" y="26" width="190" height="64" rx="11" fill="#281512" stroke="#c9a45c" stroke-opacity=".85"/>
+  <rect class="n" x="990" y="26" width="140" height="64" rx="11"/>
+
+  <text class="k" x="115" y="53" text-anchor="middle">首页</text>
+  <text class="s" x="115" y="72" text-anchor="middle">进入模拟法庭</text>
+
+  <text class="k" x="287" y="53" text-anchor="middle">选案例</text>
+  <text class="s" x="287" y="72" text-anchor="middle">9 宗 · 按年级筛选</text>
+
+  <text class="k" x="459" y="53" text-anchor="middle">选角色</text>
+  <text class="s" x="459" y="72" text-anchor="middle">原告方 / 被告方</text>
+
+  <text class="k" x="641" y="53" text-anchor="middle">庭前准备</text>
+  <text class="s" x="641" y="72" text-anchor="middle">案情 · 焦点 · 证据</text>
+
+  <text class="k" x="853" y="53" text-anchor="middle">开庭审理</text>
+  <text class="s" x="853" y="72" text-anchor="middle">8 个环节 · 逐轮评分</text>
+
+  <text class="k" x="1060" y="53" text-anchor="middle">学习报告</text>
+  <text class="s" x="1060" y="72" text-anchor="middle">五维素养 · 判决说理</text>
+
+  <path class="a" d="M186 58h28"/>
+  <path class="a" d="M358 58h28"/>
+  <path class="a" d="M530 58h28"/>
+  <path class="a" d="M722 58h28"/>
+  <path class="a" d="M954 58h28"/>
+</svg>

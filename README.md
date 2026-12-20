@@ -1,10 +1,22 @@
 # 法槌之下 · 初中模拟法庭 3D 交互课件
 
+<p align="center">
+  <img src="docs/banner.svg" alt="法槌之下 · 走进一间会回应你的法庭" width="100%">
+</p>
+
+<p align="center">
+  <img src="docs/badges/cases.svg" alt="9 宗案例">
+  <img src="docs/badges/stages.svg" alt="8 个庭审环节">
+  <img src="docs/badges/laws.svg" alt="49 条法条">
+  <img src="docs/badges/audio.svg" alt="439 条离线配音">
+  <img src="docs/badges/offline.svg" alt="零依赖 · 可离线">
+</p>
+
 面向初中七、八、九年级的模拟法庭交互课件。学生在还原的三维法庭中选案、选角、开庭，通过**语音或文字**完成陈述、举证、质证、辩论、最后陈述，系统自动推进庭审流程、推送法条讲解、实时评分并生成学习报告。
 
 ---
 
-## 一、运行环境
+## <img src="docs/icons/monitor.svg" width="22" height="22" alt=""> 一、运行环境
 
 | 项目 | 要求 |
 | --- | --- |
@@ -48,7 +60,7 @@ assets/audio/                   439 个 .mp3 + clips.js 索引（440）
 
 ---
 
-## 二、功能结构
+## <img src="docs/icons/layers.svg" width="22" height="22" alt=""> 二、功能结构
 
 ```
 模拟法庭课件
@@ -80,11 +92,15 @@ assets/audio/                   439 个 .mp3 + clips.js 索引（440）
 
 ---
 
-## 三、课堂主流程
+## <img src="docs/icons/clipboard.svg" width="22" height="22" alt=""> 三、课堂主流程
 
 ```
 首页 → 选案例 → 选角色 → 选难度 → 庭前准备 → 进入法庭 → 8 环节庭审 → 学习报告
 ```
+
+<p align="center">
+  <img src="docs/flow.svg" alt="课堂主流程：首页 → 选案例 → 选角色 → 庭前准备 → 开庭审理 → 学习报告" width="96%">
+</p>
 
 | 步骤 | 学生要做的事 | 系统提供什么 |
 | --- | --- | --- |
@@ -95,9 +111,21 @@ assets/audio/                   439 个 .mp3 + clips.js 索引（440）
 | 5 开庭 | 按环节语音/文字作答，可请求提示 | 3D 场景、机位切换、字幕、知识窗、即时评分 |
 | 6 报告 | 看得分与遗漏，导出 CSV | 五维素养、逐环节记录、判决说理、知识点 |
 
+<p align="center">
+  <img src="docs/shots/01-home.webp" alt="首页" width="88%">
+  <br>
+  <sub>首页 · 一屏交代 9 宗案例、8 个庭审环节与 3 档难度；右侧案卷卡提示今日开庭的案例、立场与核心争议</sub>
+</p>
+
+<p align="center">
+  <img src="docs/shots/04-briefing.webp" alt="庭前准备" width="88%">
+  <br>
+  <sub>庭前准备 · 三栏六节（以《持续了一年多的外号》原告方为例）：左栏案情、争议焦点与法庭纪律，中栏任务与六份证据，右栏相关法条；开审前一次读全</sub>
+</p>
+
 ---
 
-## 四、庭审角色与环节
+## <img src="docs/icons/users.svg" width="22" height="22" alt=""> 四、庭审角色与环节
 
 ### 4.1 角色配置
 
@@ -114,6 +142,12 @@ assets/audio/                   439 个 .mp3 + clips.js 索引（440）
 
 学生的**对方当事人**由系统扮演：台词写在案例数据的 `ai` 字段中，按角色自动镜像——学生演原告，系统就以被告口吻答辩；反之亦然。
 
+<p align="center">
+  <img src="docs/shots/03-role.webp" alt="选择你的角色" width="88%">
+  <br>
+  <sub>选角色 · 同一宗案件两种立场：左为原告方小杨，右为被告方帅某，各自标明本环节任务与举证责任；下方三档难度决定脚手架的密度</sub>
+</p>
+
 ### 4.2 八个环节
 
 | # | 环节 | 主持 | 学生动作 | 三维机位 |
@@ -128,6 +162,12 @@ assets/audio/                   439 个 .mp3 + clips.js 索引（440）
 | 8 | 评议宣判 | 审判长 | 听判、看说理、进入报告 | 审判席 |
 
 > 民事案件含"是否申请回避"的程序选择；刑事案件开庭时由审判长说明不公开审理与法定代理人到庭，体现少年法庭的特殊程序保护。
+
+<p align="center">
+  <img src="docs/shots/07-evidence.webp" alt="举证质证：从证据袋里选出要出示的证据" width="88%">
+  <br>
+  <sub>第 4 环节 · 举证质证：六份证据平铺成卡，选满 2 件才能提交；卡片只写证据形式与摘要，能证明什么留给学生自己说</sub>
+</p>
 
 ### 4.3 每环节的内部结构
 
@@ -147,7 +187,7 @@ assets/audio/                   439 个 .mp3 + clips.js 索引（440）
 
 ---
 
-## 五、语音引导与应答机制
+## <img src="docs/icons/mic.svg" width="22" height="22" alt=""> 五、语音引导与应答机制
 
 ### 5.1 输入链路
 
@@ -179,6 +219,12 @@ assets/audio/                   439 个 .mp3 + clips.js 索引（440）
 
 **「听一句示范」的音色与内容**：示范句按「案例 × 立场 × 环节」逐条写定，九案两立场共 162 条，全部带当事人姓名、金额、证据编号与关键事实，不使用省略号占位；「听一遍」播放的是**该立场当事人自己的预录音频**（`party-<案例>-<立场>` 音轨），不再回落浏览器合成音。示范内容存在 `js/data/hint-demos.js`，改文案后需重跑 `tools/harvest.js` 与 TTS 才能保持一致。
 
+<p align="center">
+  <img src="docs/shots/06-assist.webp" alt="发言助手：要点勾选与示范句" width="88%">
+  <br>
+  <sub>发言助手 · 轮到自己时自动展开：勾选要点可连成提纲，关键词点一下进输入框，另给一句可直接改的示范句；右侧常驻法条与术语知识窗</sub>
+</p>
+
 难度直接决定脚手架的密度：入门档给出全部三个区块，进阶档只给关键词与要点方向，挑战档仅给任务目标、需自行组织论证并应对法官追问。
 
 ### 5.3 不假思索也能点对：六条交互约定
@@ -195,6 +241,12 @@ assets/audio/                   439 个 .mp3 + clips.js 索引（440）
 | ⑥ | **案情随时可查** | 场景顶栏常驻「查看案情」按钮，庭审任意环节都能点开当前案例的基本案情、事实经过、争议焦点与自己所扮演的角色，关掉即回到原进度，不打断流程 |
 
 提示胶囊的位置不是写死的坐标，而是每次显示时量一遍「左栏右边界 → 环节牌 → 发言助手左边界 → 右栏左边界」，取中间空白带的中心，窄屏带宽不足时退回整屏居中，所以换分辨率不会压住面板。
+
+<p align="center">
+  <img src="docs/shots/10-casefile.webp" alt="庭审中随时查看案情" width="88%">
+  <br>
+  <sub>查看案情 · 庭审任意环节点顶栏「查看案情」，弹层给出基本案情与事实经过，关闭即回到原进度，不打断流程</sub>
+</p>
 
 ### 5.4 异常与降级
 
@@ -234,7 +286,7 @@ assets/audio/                   439 个 .mp3 + clips.js 索引（440）
 
 ---
 
-## 六、评分与反馈
+## <img src="docs/icons/chart.svg" width="22" height="22" alt=""> 六、评分与反馈
 
 ### 6.1 评分构成
 
@@ -255,6 +307,12 @@ assets/audio/                   439 个 .mp3 + clips.js 索引（440）
 
 提交后弹出：本回合得分（按高中低着色）、已说到的要点（绿）、还可以补充的要点（橙）、1–3 条改进建议（如"没有引用法律依据""质证要指明具体证据"）。
 
+<p align="center">
+  <img src="docs/shots/08-feedback.webp" alt="即时反馈卡" width="88%">
+  <br>
+  <sub>即时反馈卡 · 低分也不跳过：写明已说到与还可以补充的要点，给出改进建议，并保留「再试一次」</sub>
+</p>
+
 ### 6.3 五维学习报告
 
 | 维度 | 反映什么 | 数据来源 |
@@ -269,9 +327,15 @@ assets/audio/                   439 个 .mp3 + clips.js 索引（440）
 
 > 评分定位为**形成性评价**，用于课堂反馈与自我改进，不作为排名或甄别依据。
 
+<p align="center">
+  <img src="docs/shots/09-report.webp" alt="学习报告" width="88%">
+  <br>
+  <sub>学习报告 · 综合得分、五维素养、判决结果与说理（示范）；逐环节记录与 CSV 导出在页面下方</sub>
+</p>
+
 ---
 
-## 七、法律知识讲解
+## <img src="docs/icons/book.svg" width="22" height="22" alt=""> 七、法律知识讲解
 
 三层设计，随环节自动出现：
 
@@ -283,7 +347,7 @@ assets/audio/                   439 个 .mp3 + clips.js 索引（440）
 
 ---
 
-## 八、难度分级
+## <img src="docs/icons/gauge.svg" width="22" height="22" alt=""> 八、难度分级
 
 | 档位 | 对应年级 | 提示起始级别 | 要点清单 | 关键词胶囊 | 合格线 |
 | --- | --- | --- | --- | --- | --- |
@@ -295,7 +359,7 @@ assets/audio/                   439 个 .mp3 + clips.js 索引（440）
 
 ---
 
-## 九、三维法庭场景
+## <img src="docs/icons/courthouse.svg" width="22" height="22" alt=""> 九、三维法庭场景
 
 - **Three.js 实时 3D 渲染**：基于 Three.js r155（`js/lib/three.min.js`，本地文件，无 CDN 请求），WebGL 实时光照 + 阴影（`PCFSoftShadowMap`）+ 距离雾，`court3d.js` 全程序化构建场景。
 - **完全程序化构建**：墙体、立柱、审判台、国徽、栏杆、席位家具与人物（圆柱躯干 + 球头 + 长袍镶边）均由几何体生成，不依赖任何外部模型或贴图文件。
@@ -307,9 +371,21 @@ assets/audio/                   439 个 .mp3 + clips.js 索引（440）
 - **法槌反馈**：宣判/闭庭时法槌落下，配合程序化音效。
 - **降级**：渲染器初始化失败时显示提示层，庭审互动功能不受影响。
 
+<p align="center">
+  <img src="docs/shots/05-court.webp" alt="三维法庭场景" width="88%">
+  <br>
+  <sub>三维法庭 · 程序化构建的审判庭：国徽、审判台、实体铭牌、法警与旁听席；左栏为本案信息、庭审流程与现场席位，右栏为法律知识窗，底部为当前发言人卡片</sub>
+</p>
+
 ---
 
-## 十、案例库
+## <img src="docs/icons/folder.svg" width="22" height="22" alt=""> 十、案例库
+
+<p align="center">
+  <img src="docs/shots/02-cases.webp" alt="选案页：9 宗案例" width="88%">
+  <br>
+  <sub>选案页 · 9 宗案例按年级与类型筛选；带「统编版（2024）」定位的 3 宗新增案例单独标注教材课次</sub>
+</p>
 
 案例共 9 宗（民事 5 / 刑事 4，覆盖七至九年级）。前 6 宗移植自参考项目「法槌之下」案例库（教学虚构）；后 3 宗（`c7-ebike` / `c8-nickname` / `c7-card`）为按统编版（2024）教材定位新增，取自法院、检察院公开的未成年人权益保护典型案例并作教学改编：
 
@@ -338,12 +414,19 @@ assets/audio/                   439 个 .mp3 + clips.js 索引（440）
 
 ---
 
-## 十一、文件结构
+## <img src="docs/icons/doc.svg" width="22" height="22" alt=""> 十一、文件结构
 
 ```
 模拟法庭交互课件/
 ├── 模拟法庭3D互动课件.html  页面骨架与脚本装配顺序
 ├── README.md               本说明
+├── index.html              GitHub Pages 首页（主 HTML 的同内容副本）
+├── docs/                   README 配图与装饰（非运行必需）
+│   ├── banner.svg          顶部横幅
+│   ├── flow.svg            课堂主流程示意
+│   ├── icons/              16 个章节线条图标
+│   ├── badges/             5 个数据徽章
+│   └── shots/              10 张界面截图（无损 WebP）
 ├── css/
 │   ├── base.css            设计变量、重置、通用控件
 │   ├── layout.css          顶栏 / 三栏工作区 / 控制台 / 全屏页
@@ -368,11 +451,13 @@ assets/audio/                   439 个 .mp3 + clips.js 索引（440）
         └── report.js       学习报告渲染、导出
 ```
 
+- README 配图全部取自真实运行页面，位于 `docs/`，不属于课件运行必需文件；重出方法见「十二、二次开发」。
+
 **零外部请求**：Three.js（r155 UMD）与全部音效、语音调度均本地化打包；无 CDN、无构建步骤、完全离线可用。
 
 ---
 
-## 十二、二次开发
+## <img src="docs/icons/code.svg" width="22" height="22" alt=""> 十二、二次开发
 
 ### 加一宗案例
 
@@ -408,9 +493,24 @@ assets/audio/                   439 个 .mp3 + clips.js 索引（440）
 
 `js/core/evaluator.js` 顶部的 `STRUCT / POLITE / TERMS / LITERACY` 四个词表控制加分项，`evaluate` 中的权重（60/15/15/10）与字数阈值可整体调整。
 
+### 重截 README 配图
+
+配图由真实运行页面截取，不手绘、不拼贴。改动界面后按下列步骤重出：
+
+```bash
+# 7 = 选案页第 8 张卡《持续了一年多的外号》，0 = 原告方立场；停在「发言助手展开」这一屏
+node tools/shot.js "file:///…/index.html#7-0:assist" docs/shots/06-assist.png --w=1600 --h=900 --script=tools/tour.js
+# 选案页要完整容纳 9 张案例卡，视口加高到 1180
+node tools/shot.js "file:///…/index.html#0-0:cases" docs/shots/02-cases.png --w=1600 --h=1180 --script=tools/tour.js
+# PNG 转无损 WebP（体积约为 PNG 的十分之一，文字保持像素级清晰）
+ffmpeg -i docs/shots/06-assist.png -c:v libwebp -lossless 1 -compression_level 6 docs/shots/06-assist.webp
+```
+
+`tools/tour.js` 的 hash 写作「案例序号-立场序号:目标屏」，目标屏可取 `home / cases / role / brief / court / casefile / ask / assist / pick / fb / report`；不写 hash 段默认 `0-0:home`。
+
 ---
 
-## 十三、教学建议
+## <img src="docs/icons/cap.svg" width="22" height="22" alt=""> 十三、教学建议
 
 | 课时 | 安排 |
 | --- | --- |
@@ -422,7 +522,7 @@ assets/audio/                   439 个 .mp3 + clips.js 索引（440）
 
 ---
 
-## 十四、说明与边界
+## <img src="docs/icons/shield.svg" width="22" height="22" alt=""> 十四、说明与边界
 
 1. 本课件为教学工具，案例均为改编，判决为示范性结论，**不能作为处理真实纠纷或案件的依据**。
 2. 三维场景为示意性还原，不对应任何特定法院的实际审判庭。
