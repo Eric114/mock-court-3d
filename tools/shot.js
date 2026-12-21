@@ -2,12 +2,12 @@
  * 用法:
  *   node tools/shot.js <url> <out.png> [--w=1600] [--h=900] [--script=file.js] [--wait=800]
  * --script 指定的 JS 会在页面 load 之后、截图之前执行（可在里面点击按钮推进流程）
+ * 浏览器：自动查找本机 Chrome / Edge / Chromium；也可用 --chrome=<路径> 或环境变量 CHROME_PATH 指定
  */
 const { spawn } = require('child_process');
 const fs = require('fs');
 const path = require('path');
 
-const CHROME = 'C:/Users/Administrator/AppData/Local/ms-playwright/chromium-1248/chrome-win64/chrome.exe';
 const PORT = 9333 + (parseInt(process.env.SHOT_PORT_OFFSET || '0', 10));
 
 function arg(name, def) {
@@ -26,6 +26,39 @@ const dsf = parseFloat(arg('dsf', '1'));
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
+/* 浏览器路径不写死：优先 --chrome= / CHROME_PATH，其次按系统常见安装位置查找 */
+function findChrome() {
+  const explicit = arg('chrome', '') || process.env.CHROME_PATH || process.env.CHROME_BIN || '';
+  if (explicit) {
+    if (!fs.existsSync(explicit)) { console.error('指定的浏览器不存在：' + explicit); process.exit(2); }
+    return explicit;
+  }
+  const list = ({
+    win32: [
+      'C:/Program Files/Google/Chrome/Application/chrome.exe',
+      'C:/Program Files (x86)/Google/Chrome/Application/chrome.exe',
+      'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',
+      'C:/Program Files/Microsoft/Edge/Application/msedge.exe',
+      process.env.LOCALAPPDATA ? path.join(process.env.LOCALAPPDATA, 'Google/Chrome/Application/chrome.exe') : '',
+    ],
+    darwin: [
+      '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
+      '/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge',
+      '/Applications/Chromium.app/Contents/MacOS/Chromium',
+    ],
+    linux: [
+      '/usr/bin/google-chrome', '/usr/bin/google-chrome-stable',
+      '/usr/bin/chromium', '/usr/bin/chromium-browser', '/usr/bin/microsoft-edge',
+    ],
+  }[process.platform] || []);
+  return list.find(p => p && fs.existsSync(p)) || '';
+}
+const CHROME = findChrome();
+if (!CHROME) {
+  console.error('未找到 Chrome / Edge / Chromium。请用 --chrome=<浏览器可执行文件路径>，或设置环境变量 CHROME_PATH 后重试。');
+  process.exit(2);
+}
+
 (async () => {
   const chrome = spawn(CHROME, [
     '--headless=new', '--disable-gpu', '--no-sandbox', '--hide-scrollbars',
@@ -36,6 +69,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
     '--user-data-dir=' + path.join(require('os').tmpdir(), 'shot-profile-' + PORT + '-' + Date.now()),
     'about:blank'
   ], { stdio: 'ignore' });
+  chrome.on('error', e => { console.error('无法启动浏览器：' + CHROME + '（' + e.message + '）'); process.exit(2); });
 
   let ws, id = 0;
   const pending = new Map();

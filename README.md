@@ -56,7 +56,7 @@ assets/audio/                   439 个 .mp3 + clips.js 索引（440）
 - 根目录的 `index.html` 与 `模拟法庭3D互动课件.html` 内容完全相同，只为 GitHub Pages（`https://eric114.github.io/mock-court-3d/`）提供默认首页；修改主 HTML 后请同步复制一份到 `index.html`。
 - 非运行必需：`README.md`、`assets/audio/manifest.json`（TTS 构建元数据）、`scripts/`（配音稿与音色表）、`tools/`（构建与测试脚本）、`稿本/`（文字稿、试听、分发成品）。完整包 ZIP 就是上面这套最小集合本身，**462 个文件**，解开即可用，不额外夹带构建产物。
 - 全部引用均为**相对路径**，无盘符、无 `file:///`、无 CDN；不依赖任何本机软件、字体或环境变量。
-- 语音缺口：计划 466 条，实际 439 条（缺《借出去的银行卡》末段 9 条台词与 6 个新角色的 18 条收束句，因语音合成账户余额用尽未生成）。这 27 处播放时自动回落浏览器合成音，流程与评分不受影响；补齐方式见「配音」相关章节，充值后重跑 `tools/tts_gen.py --mode lines/closing` 与 `tools/build-clips.js` 即可。
+- 语音缺口：计划 466 条，实际 439 条（缺《借出去的银行卡》末段 9 条台词与 6 个新角色的 18 条收束句，因语音合成额度所限未生成）。这 27 处播放时自动回落浏览器合成音，流程与评分不受影响；补齐方式见「十二、二次开发 · 重配语音」，用你自己的 API Key 重跑 `tools/tts_gen.py --mode lines/closing` 与 `tools/build-clips.js` 即可。
 
 ---
 
@@ -493,6 +493,23 @@ assets/audio/                   439 个 .mp3 + clips.js 索引（440）
 
 `js/core/evaluator.js` 顶部的 `STRUCT / POLITE / TERMS / LITERACY` 四个词表控制加分项，`evaluate` 中的权重（60/15/15/10）与字数阈值可整体调整。
 
+### 重配语音（自备 API Key）
+
+`tools/tts_gen.py` 只按 `scripts/` 里的配音稿批量调用语音合成接口，**不内置任何密钥、也不依赖本机其它工具**，使用前先设置自己的环境变量：
+
+```bash
+export MINIMAX_API_KEY="你的 Key"        # Windows PowerShell：$env:MINIMAX_API_KEY = "你的 Key"
+python tools/tts_gen.py --mode lines   --out assets/audio --dry-run   # 只看请求体，不联网、不扣额度
+python tools/tts_gen.py --mode lines   --out assets/audio             # 生成缺少的台词
+python tools/tts_gen.py --mode closing --out assets/audio             # 生成收束句
+node tools/build-clips.js                                             # 重建 assets/audio/clips.js 索引
+```
+
+- 未设置 `MINIMAX_API_KEY` 时脚本只打印配置提示并退出（退出码 2），不会发出任何请求。
+- 可选环境变量：`MINIMAX_BASE_URL`（默认 `https://api.minimax.cn`）、`MINIMAX_TTS_MODEL`（默认 `speech-2.8-hd`）。
+- 换用其它厂商：改写 `tools/tts_gen.py` 的 `request_tts()`（请求地址与报文）即可，其余流程不变；`scripts/voice-cast.json`、`scripts/role-voice-map.json` 里的音色名是 MiniMax 的预置音色 ID，换厂商后改成对方可用的音色。
+- 已有 mp3 默认跳过；`--force` 覆盖重生成，`--only`、`--role` 可只处理部分条目。
+
 ### 重截 README 配图
 
 配图由真实运行页面截取，不手绘、不拼贴。改动界面后按下列步骤重出：
@@ -507,6 +524,8 @@ ffmpeg -i docs/shots/06-assist.png -c:v libwebp -lossless 1 -compression_level 6
 ```
 
 `tools/tour.js` 的 hash 写作「案例序号-立场序号:目标屏」，目标屏可取 `home / cases / role / brief / court / casefile / ask / assist / pick / fb / report`；不写 hash 段默认 `0-0:home`。
+
+`tools/shot.js` 会自动查找本机的 Chrome / Edge / Chromium；找不到时按提示用 `--chrome=<可执行文件路径>` 或环境变量 `CHROME_PATH` 指定，不依赖固定安装路径。
 
 ---
 
